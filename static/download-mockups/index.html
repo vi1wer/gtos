@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Макеты «Скачать» — GT/OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #f4f7f5;
+      --dim: rgba(244,247,245,.7);
+      --void: #061018;
+      --accent: #3be182;
+      --accent-ink: #04170c;
+      --line: rgba(255,255,255,.1);
+      --display: "Syne", sans-serif;
+      --sans: "Sora", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--sans);
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(59,225,130,.18), transparent 55%),
+        var(--void);
+      padding: clamp(32px, 6vw, 72px) clamp(20px, 4vw, 48px);
+    }
+    .mark {
+      font-family: var(--display);
+      font-weight: 800;
+      letter-spacing: -.03em;
+      font-size: 1.15rem;
+      margin-bottom: 28px;
+    }
+    .mark span { color: var(--accent); }
+    h1 {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: -.04em;
+      line-height: 1.05;
+      margin: 0 0 12px;
+      max-width: 16ch;
+    }
+    .lead {
+      color: var(--dim);
+      max-width: 42ch;
+      margin: 0 0 48px;
+      font-size: 1.05rem;
+    }
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      max-width: 1100px;
+    }
+    a.card {
+      display: block;
+      padding: 28px 26px 32px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(10, 20, 28, .72);
+      color: inherit;
+      text-decoration: none;
+      transition: border-color .2s, transform .2s, background .2s;
+    }
+    a.card:hover {
+      border-color: rgba(59,225,130,.45);
+      background: rgba(14, 28, 36, .9);
+      transform: translateY(-2px);
+    }
+    .num {
+      font-family: var(--display);
+      font-weight: 800;
+      color: var(--accent);
+      font-size: .9rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    a.card h2 {
+      font-family: var(--display);
+      font-size: 1.45rem;
+      margin: 0 0 10px;
+      letter-spacing: -.02em;
+    }
+    a.card p {
+      margin: 0;
+      color: var(--dim);
+      font-size: .95rem;
+      line-height: 1.45;
+    }
+    .note {
+      margin-top: 40px;
+      color: rgba(244,247,245,.45);
+      font-size: .85rem;
+    }
+  </style>
+</head>
+<body>
+  <p class="mark">GT<span>/</span>OS · макеты</p>
+  <h1>Три варианта страницы скачивания</h1>
+  <p class="lead">Не подключены к сайту — только статика для выбора направления. Откройте любой вариант.</p>
+  <div class="grid">
+    <a class="card" href="v1-one-shot.html">
+      <div class="num">Вариант A</div>
+      <h2>Один главный удар</h2>
+      <p>Крупная кнопка текущего ISO сразу в первом экране. Архив свёрнут. Шаги USB — ниже, коротко.</p>
+    </a>
+    <a class="card" href="v2-guided.html">
+      <div class="num">Вариант B</div>
+      <h2>Ведомый путь</h2>
+      <p>Три шага сверху вниз: выбрать → скачать → записать. Архив как отдельная ветка «нужна старая».</p>
+    </a>
+    <a class="card" href="v3-picker.html">
+      <div class="num">Вариант C</div>
+      <h2>Пикер выпусков</h2>
+      <p>Горизонтальные чипы версий, живая карточка файла и липкая панель «Скачать / SHA256».</p>
+    </a>
+  </div>
+  <p class="note">Пути: <code>/static/download-mockups/</code> · бренд GT/OS без общей навигации сайта</p>
+</body>
+</html>

@@ -3,7 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="GT/OS — настольная операционная система от Glukhov Mikhail. Скачайте официальный образ.">
+  
+  <meta name="description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
+  <meta name="theme-color" content="#061018">
+  <meta property="og:site_name" content="GT/OS">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Блог GT/OS">
+  <meta property="og:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
+  <meta property="og:url" content="http://localhost/blog">
+  <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Блог GT/OS">
+  <meta name="twitter:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
+  <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
+  <link rel="canonical" href="http://localhost/blog">
   <title>Блог GT/OS</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
@@ -13,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/gtos/static/css/site.css?v=home6">
+  <link rel="stylesheet" href="/gtos/static/css/site.css?v=home7">
 </head>
 <body class="page-blog">
   <header class="nav-shell" data-nav>
@@ -64,20 +78,20 @@
       <h1>Живые записи о системе</h1>
       <p class="blog-deck">Рассказы о выпусках и решениях — не сухой список изменений. Читайте целиком, а журнал версий смотрите в <a href="/gtos/changes">Изменениях</a>.</p>
     </div>
-    <p class="blog-count">81 постов</p>
+    <p class="blog-count">84 постов</p>
   </header>
 
   
-  <a class="blog-feature reveal" href="/gtos/blog/wine-icon-404-fix">
+  <a class="blog-feature reveal" href="/gtos/blog/try-gtos-16-star">
     
     <figure class="blog-feature-cover">
       <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="">
     </figure>
     
     <div class="blog-feature-copy">
-      <p class="blog-kicker">Свежий пост · <time datetime="2026-11-18">18 ноября 2026</time></p>
-      <h2>Ошибка иконки Wine в магазине</h2>
-      <p>В журнале QML сыпался 404 на wine.png — иконка Wine тянулась с CDN, где её просто нет. Починили URL и заодно путь установки Wine.</p>
+      <p class="blog-kicker">Свежий пост · <time datetime="2026-11-29">29 ноября 2026</time></p>
+      <h2>Попробуйте GT/OS 1.6.2 — и поставьте звезду, если зашло</h2>
+      <p>Не дистрибутив «с красивой темой», а целый рабочий стол со своим ISO. Короткий путь: скачать → QEMU или флешка → рассказать, что не так.</p>
       <span class="blog-more">Читать полностью →</span>
     </div>
   </a>
@@ -88,6 +102,45 @@
   <section class="blog-rest">
     <h2 class="blog-rest-title reveal">Ещё записи</h2>
     <div class="blog-grid">
+      
+      <a class="blog-card reveal" href="/gtos/blog/icons-docs-maps-vscode">
+        
+        <figure class="blog-card-cover">
+          <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="">
+        </figure>
+        
+        <div class="blog-card-body">
+          <p class="blog-card-meta"><time datetime="2026-11-27">27 ноября 2026</time> · 1.6.2</p>
+          <h3>Починили странные иконки Document Viewer, Maps и VS Code</h3>
+          <p>Вместо PDF и карты подтягивались чужие фавиконки с docs.org и maps.org. Убрали угадывание id.org и вернули нормальные значки.</p>
+        </div>
+      </a>
+      
+      <a class="blog-card reveal" href="/gtos/blog/start-power-menu-clicks">
+        
+        <figure class="blog-card-cover">
+          <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="">
+        </figure>
+        
+        <div class="blog-card-body">
+          <p class="blog-card-meta"><time datetime="2026-11-27">27 ноября 2026</time> · 1.6.2</p>
+          <h3>Выключение из Пуска снова нажимается</h3>
+          <p>Кнопка питания в Пуске открывала «Перезагрузка» и «Выключить», но ткнуть в пункты было нельзя — меню рисовалось поверх сетки приложений, а клики уходили под него.</p>
+        </div>
+      </a>
+      
+      <a class="blog-card reveal" href="/gtos/blog/wine-icon-404-fix">
+        
+        <figure class="blog-card-cover">
+          <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="">
+        </figure>
+        
+        <div class="blog-card-body">
+          <p class="blog-card-meta"><time datetime="2026-11-18">18 ноября 2026</time> · 1.6.2</p>
+          <h3>Ошибка иконки Wine в магазине</h3>
+          <p>В журнале QML сыпался 404 на wine.png — иконка Wine тянулась с CDN, где её просто нет. Починили URL и заодно путь установки Wine.</p>
+        </div>
+      </a>
       
       <a class="blog-card reveal" href="/gtos/blog/daily-driver-pack">
         

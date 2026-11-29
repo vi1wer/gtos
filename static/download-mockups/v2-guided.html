@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B · Ведомый путь — GT/OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #f4f7f5;
+      --dim: rgba(244,247,245,.7);
+      --faint: rgba(244,247,245,.42);
+      --void: #061018;
+      --panel: #0b1520;
+      --accent: #3be182;
+      --accent-ink: #04170c;
+      --line: rgba(255,255,255,.1);
+      --display: "Syne", sans-serif;
+      --sans: "Sora", system-ui, sans-serif;
+      --ease: cubic-bezier(.22,1,.36,1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: var(--sans);
+      background: var(--void);
+      min-height: 100vh;
+    }
+    .shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+      min-height: 100vh;
+    }
+    @media (max-width: 900px) {
+      .shell { grid-template-columns: 1fr; }
+      .visual { min-height: 42vh; }
+    }
+
+    .visual {
+      position: relative;
+      background:
+        linear-gradient(135deg, rgba(6,16,24,.2), rgba(6,16,24,.75)),
+        url("../img/gtos-desktop-shot.jpg") center / cover no-repeat;
+      overflow: hidden;
+    }
+    .visual::after {
+      content: "";
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, transparent 40%, rgba(6,16,24,.55) 100%);
+    }
+    .visual-caption {
+      position: absolute;
+      z-index: 1;
+      left: clamp(20px, 4vw, 40px);
+      bottom: clamp(20px, 4vw, 40px);
+      max-width: 28ch;
+    }
+    .visual-caption .brand {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      letter-spacing: -.04em;
+      line-height: .95;
+      margin: 0 0 10px;
+    }
+    .visual-caption .brand span { color: var(--accent); }
+    .visual-caption p { margin: 0; color: var(--dim); }
+
+    .panel {
+      background: var(--panel);
+      border-left: 1px solid var(--line);
+      padding: clamp(28px, 5vw, 56px) clamp(22px, 4vw, 48px);
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .progress {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .progress b {
+      width: 28px; height: 28px; border-radius: 50%;
+      display: grid; place-items: center;
+      font-size: .75rem;
+      font-family: var(--display);
+      background: rgba(255,255,255,.06);
+      color: var(--faint);
+      border: 1px solid var(--line);
+    }
+    .progress b.on {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: transparent;
+    }
+    .progress span {
+      width: 28px; height: 2px;
+      background: var(--line);
+    }
+    .progress span.on { background: rgba(59,225,130,.5); }
+
+    h1 {
+      font-family: var(--display);
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      letter-spacing: -.03em;
+      margin: 0 0 8px;
+    }
+    .lead { margin: 0; color: var(--dim); }
+
+    .block {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      background: rgba(255,255,255,.02);
+      animation: rise .5s var(--ease) both;
+    }
+    .block[data-step="2"] { animation-delay: .06s; }
+    .block[data-step="3"] { animation-delay: .12s; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: none; }
+    }
+    .block h2 {
+      margin: 0 0 12px;
+      font-size: .78rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .seg {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .seg button {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      border-radius: 14px;
+      padding: 14px 12px;
+      text-align: left;
+      cursor: pointer;
+      font-family: var(--sans);
+      transition: border-color .15s, background .15s;
+    }
+    .seg button strong { display: block; font-size: .95rem; margin-bottom: 4px; }
+    .seg button small { color: var(--faint); font-size: .8rem; }
+    .seg button.active {
+      border-color: rgba(59,225,130,.55);
+      background: rgba(59,225,130,.1);
+    }
+
+    .fileline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      align-items: baseline;
+      margin-bottom: 14px;
+    }
+    .fileline code {
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: .9rem;
+    }
+    .fileline .tag {
+      font-size: .75rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(59,225,130,.15);
+      color: var(--accent);
+    }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 20px; border-radius: 12px;
+      border: 0; font-weight: 600; font-family: var(--sans);
+      text-decoration: none; cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-secondary {
+      background: transparent; color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
+    .howto ol { margin: 0; padding-left: 1.15rem; color: var(--dim); }
+    .howto li { margin-bottom: 8px; }
+    .howto a { color: var(--accent); }
+
+    .archive-link {
+      margin-top: auto;
+      padding-top: 8px;
+      color: var(--faint);
+      font-size: .9rem;
+    }
+    .archive-link button {
+      appearance: none; border: 0; background: none;
+      color: var(--dim); font: inherit; cursor: pointer;
+      text-decoration: underline; text-underline-offset: 3px;
+      padding: 0;
+    }
+
+    #archivePane {
+      display: none;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+    #archivePane.open { display: block; }
+    #archivePane select {
+      width: 100%;
+      margin-bottom: 12px;
+      background: #08121a;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      font: inherit;
+    }
+
+    .back {
+      position: fixed; top: 16px; left: 16px; z-index: 5;
+      font-size: .85rem; color: var(--faint); text-decoration: none;
+      padding: 8px 12px; border-radius: 999px;
+      background: rgba(6,16,24,.6); border: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <a class="back" href="index.html">← макеты</a>
+  <div class="shell">
+    <aside class="visual">
+      <div class="visual-caption">
+        <p class="brand">GT<span>/</span>OS</p>
+        <p>Скачать → записать → установить. Без лишнего выбора на старте.</p>
+      </div>
+    </aside>
+
+    <main class="panel">
+      <div class="progress" aria-hidden="true">
+        <b class="on">1</b><span class="on"></span>
+        <b class="on">2</b><span class="on"></span>
+        <b class="on">3</b>
+      </div>
+
+      <header>
+        <h1>Скачать образ</h1>
+        <p class="lead">Три шага на одной панели. Текущий выпуск уже выбран.</p>
+      </header>
+
+      <section class="block" data-step="1">
+        <h2>Шаг 1 · Кому</h2>
+        <div class="seg" role="group" aria-label="Назначение">
+          <button type="button" class="active" id="pathNew" data-path="new">
+            <strong>Поставить сейчас</strong>
+            <small>Актуальный 1.6.2</small>
+          </button>
+          <button type="button" id="pathOld" data-path="old">
+            <strong>Нужна старая</strong>
+            <small>Архив ISO</small>
+          </button>
+        </div>
+        <div id="archivePane">
+          <label for="oldVer" class="lead" style="display:block;margin-bottom:8px;font-size:.85rem">Выпуск</label>
+          <select id="oldVer">
+            <option>1.6.1 — архив</option>
+            <option>1.6 — архив</option>
+            <option>1.5.6 — архив</option>
+            <option>1.4 — архив</option>
+            <option>1.3 — архив</option>
+            <option>1.2 — архив</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="block" data-step="2">
+        <h2>Шаг 2 · Файл</h2>
+        <div class="fileline">
+          <code id="fileName">GTOS-1.6.2-x86_64.iso</code>
+          <span class="tag" id="fileTag">текущий · ~1,0 ГБ</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="dlIso" href="https://github.com/vi1wer/gtos/releases/download/v1.6.2/GTOS-1.6.2-x86_64.iso">Скачать ISO</a>
+          <a class="btn btn-secondary" id="dlSha" href="https://github.com/vi1wer/gtos/releases/download/v1.6.2/GTOS-1.6.2-x86_64.iso.sha256">Проверка SHA256</a>
+        </div>
+      </section>
+
+      <section class="block howto" data-step="3">
+        <h2>Шаг 3 · На ПК</h2>
+        <ol>
+          <li>Запишите ISO на флешку через <strong>Ventoy</strong> (или Rufus DD).</li>
+          <li>Загрузитесь с USB → живой стол GT/OS.</li>
+          <li>Пуск → <strong>Установка GT/OS</strong> → диск и пользователь.</li>
+        </ol>
+      </section>
+
+      <p class="archive-link">Макет · не в навигации сайта</p>
+    </main>
+  </div>
+
+  <script>
+    const pathNew = document.getElementById("pathNew");
+    const pathOld = document.getElementById("pathOld");
+    const archivePane = document.getElementById("archivePane");
+    const fileName = document.getElementById("fileName");
+    const fileTag = document.getElementById("fileTag");
+
+    function setPath(which) {
+      const isOld = which === "old";
+      pathNew.classList.toggle("active", !isOld);
+      pathOld.classList.toggle("active", isOld);
+      archivePane.classList.toggle("open", isOld);
+      if (!isOld) {
+        fileName.textContent = "GTOS-1.6.2-x86_64.iso";
+        fileTag.textContent = "текущий · ~1,0 ГБ";
+      } else {
+        fileName.textContent = "GTOS-1.6.1-x86_64.iso";
+        fileTag.textContent = "архив · выберите выпуск";
+      }
+    }
+    pathNew.addEventListener("click", () => setPath("new"));
+    pathOld.addEventListener("click", () => setPath("old"));
+  </script>
+</body>
+</html>
