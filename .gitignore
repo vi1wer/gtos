@@ -10,6 +10,10 @@ website/data/community.db
 website/data/*.db-journal
 .vscode/
 .idea/
+.cursor/rules/
+.cursor/rules/**
+.cursors/rules/
+.cursors/rules/**
 *.qcow2
 .DS_Store
 Thumbs.db
