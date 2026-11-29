@@ -134,6 +134,13 @@ def main() -> int:
         shutil.copy2(ico, DIST / "favicon.ico")
         print("  favicon.ico (root)")
 
+    # robots + sitemap в корне Pages (не только /static/)
+    for name in ("robots.txt", "sitemap.xml"):
+        src = ROOT / "static" / name
+        if src.is_file():
+            shutil.copy2(src, DIST / name)
+            print(f"  {name} (root)")
+
     print("OK", DIST)
     return 0
 
