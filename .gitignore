@@ -19,5 +19,5 @@ website/data/*.db-journal
 Thumbs.db
 
 website/site-dist/
-
-website/site-dist/
+_gh-pages/
+_pages_publish/
