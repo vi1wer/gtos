@@ -9,15 +9,16 @@
   <meta property="og:site_name" content="GT/OS">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="Блог GT/OS">
   <meta property="og:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
-  <meta property="og:url" content="http://localhost/blog">
+  <meta property="og:url" content="http://localhost/blog?lang=ru">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Блог GT/OS">
   <meta name="twitter:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
-  <link rel="canonical" href="http://localhost/blog">
+  <link rel="canonical" href="http://localhost/blog?lang=ru">
   <title>Блог GT/OS</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
@@ -27,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/gtos/static/css/site.css?v=home7">
+  <link rel="stylesheet" href="/gtos/static/css/site.css?v=home9">
 </head>
 <body class="page-blog">
   <header class="nav-shell" data-nav>
@@ -63,6 +64,14 @@
       </div>
       <a class="nav-cta nav-cta-mobile" href="/gtos/download">Скачать GT/OS</a>
     </nav>
+    <div class="nav-lang" aria-label="Language">
+      
+      
+      
+      <a class="nav-lang-btn is-active" href="/gtos/blog">RU</a>
+      <a class="nav-lang-btn " href="/gtos/en/blog">EN</a>
+      
+    </div>
     <a class="nav-cta nav-cta-desktop" href="/gtos/download">Скачать GT/OS</a>
     <button class="nav-toggle" type="button" aria-label="Меню" data-nav-toggle>
       <span></span><span></span>
@@ -78,20 +87,20 @@
       <h1>Живые записи о системе</h1>
       <p class="blog-deck">Рассказы о выпусках и решениях — не сухой список изменений. Читайте целиком, а журнал версий смотрите в <a href="/gtos/changes">Изменениях</a>.</p>
     </div>
-    <p class="blog-count">85 постов</p>
+    <p class="blog-count">87 постов</p>
   </header>
 
   
-  <a class="blog-feature reveal" href="/gtos/blog/stars-come-from-people">
+  <a class="blog-feature reveal" href="/gtos/blog/site-language-server-side">
     
     <figure class="blog-feature-cover">
       <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="">
     </figure>
     
     <div class="blog-feature-copy">
-      <p class="blog-kicker">Свежий пост · <time datetime="2026-11-29">29 ноября 2026</time></p>
-      <h2>Звёзды на GitHub не появляются из sitemap</h2>
-      <p>SEO и красивый README не заменяют один пост туда, где сидят люди. Коротко: куда нести GT/OS и что писать.</p>
+      <p class="blog-kicker">Свежий пост · <time datetime="2026-11-30">30 ноября 2026</time></p>
+      <h2>Язык сайта больше не прыгает скриптом</h2>
+      <p>Русский и английский теперь собираются на сервере: открыли страницу — сразу свой язык. Без словарей в JavaScript.</p>
       <span class="blog-more">Читать полностью →</span>
     </div>
   </a>
@@ -102,6 +111,32 @@
   <section class="blog-rest">
     <h2 class="blog-rest-title reveal">Ещё записи</h2>
     <div class="blog-grid">
+      
+      <a class="blog-card reveal" href="/gtos/blog/auto-language-ru-en">
+        
+        <figure class="blog-card-cover">
+          <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="">
+        </figure>
+        
+        <div class="blog-card-body">
+          <p class="blog-card-meta"><time datetime="2026-11-30">30 ноября 2026</time> · 1.6.2</p>
+          <h3>Сайт и рабочий стол сами говорят на языке системы</h3>
+          <p>Русская Windows или браузер — русский интерфейс. Английская система — English. Переключатель RU/EN на сайте остаётся под рукой.</p>
+        </div>
+      </a>
+      
+      <a class="blog-card reveal" href="/gtos/blog/stars-come-from-people">
+        
+        <figure class="blog-card-cover">
+          <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="">
+        </figure>
+        
+        <div class="blog-card-body">
+          <p class="blog-card-meta"><time datetime="2026-11-29">29 ноября 2026</time> · сообщество</p>
+          <h3>Звёзды на GitHub не появляются из sitemap</h3>
+          <p>SEO и красивый README не заменяют один пост туда, где сидят люди. Коротко: куда нести GT/OS и что писать.</p>
+        </div>
+      </a>
       
       <a class="blog-card reveal" href="/gtos/blog/try-gtos-16-star">
         
@@ -1207,7 +1242,9 @@
           <img class="logo-clover" src="/gtos/static/img/gtos-clover.png?v=2" width="56" height="56" alt="">
           <div>
             <strong>GT/OS</strong>
+            
             <p>Рабочий стол, в котором всё на своих местах — как в Windows, на своём ядре.</p>
+            
           </div>
         </div>
         <div class="footer-cta-wrap">
@@ -1247,6 +1284,6 @@
     </div>
   </footer>
 
-  <script src="/gtos/static/js/site.js"></script>
+  <script src="/gtos/static/js/site.js?v=home9"></script>
 </body>
 </html>

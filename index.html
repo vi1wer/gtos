@@ -9,15 +9,16 @@
   <meta property="og:site_name" content="GT/OS">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="GT/OS — официальный сайт">
   <meta property="og:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
-  <meta property="og:url" content="http://localhost/">
+  <meta property="og:url" content="http://localhost/?lang=ru">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GT/OS — официальный сайт">
   <meta name="twitter:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
-  <link rel="canonical" href="http://localhost/">
+  <link rel="canonical" href="http://localhost/?lang=ru">
   <title>GT/OS — официальный сайт</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
@@ -27,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/gtos/static/css/site.css?v=home7">
+  <link rel="stylesheet" href="/gtos/static/css/site.css?v=home9">
 </head>
 <body class="page-home">
   <header class="nav-shell" data-nav>
@@ -63,6 +64,14 @@
       </div>
       <a class="nav-cta nav-cta-mobile" href="/gtos/download">Скачать GT/OS</a>
     </nav>
+    <div class="nav-lang" aria-label="Language">
+      
+      
+      
+      <a class="nav-lang-btn is-active" href="/gtos/">RU</a>
+      <a class="nav-lang-btn " href="/gtos/en/">EN</a>
+      
+    </div>
     <a class="nav-cta nav-cta-desktop" href="/gtos/download">Скачать GT/OS</a>
     <button class="nav-toggle" type="button" aria-label="Меню" data-nav-toggle>
       <span></span><span></span>
@@ -82,12 +91,14 @@
       <img src="/gtos/static/img/gtos-clover.png" width="80" height="80" alt="">
       <span>GT/OS</span>
     </p>
+    
     <h1 class="nh-title">Рабочий стол,<br>который чувствуется своим.</h1>
     <p class="nh-lead">Повседневная ОС: сеть, файлы, браузер, почта и привычный стол — без лишнего шума.</p>
     <div class="nh-cta">
       <a class="btn btn-primary" href="/gtos/download">Скачать GT/OS 1.6.2</a>
       <a class="btn btn-quiet" href="/gtos/product">Узнать больше</a>
     </div>
+    
   </div>
 
   <div class="nh-stage">
@@ -115,10 +126,12 @@
 
 <section class="marquee" aria-hidden="true">
   <div class="marquee-track">
+    
     <span>Рабочий стол</span><span>Пуск</span><span>Проводник</span><span>Браузер</span>
     <span>Уведомления</span><span>Магазин GT</span><span>Медиаплеер</span><span>Параметры</span>
     <span>Рабочий стол</span><span>Пуск</span><span>Проводник</span><span>Браузер</span>
     <span>Уведомления</span><span>Магазин GT</span><span>Медиаплеер</span><span>Параметры</span>
+    
   </div>
 </section>
 
@@ -160,6 +173,7 @@
   </div>
   <div class="split-stage term-stage">
     <div class="fake-window">
+      
       <div class="fake-bar"><i></i><i></i><i></i><span>Терминал</span></div>
       <pre class="fake-term">misha@gt-os:~$ neofetch
    ██████╗ ████████╗   Система: GT/OS 1.6.2
@@ -169,6 +183,7 @@
   ╚██████╔╝   ██║
    ╚═════╝    ╚═╝
 misha@gt-os:~$ <span class="blink">█</span></pre>
+      
     </div>
   </div>
 </section>
@@ -186,6 +201,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
   </div>
   <div class="split-stage files-stage">
     <div class="fake-window">
+      
       <div class="fake-bar"><i></i><i></i><i></i><span>Файлы</span></div>
       <div class="fake-files">
         <aside>
@@ -202,6 +218,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
           <div><s></s>Проекты</div>
         </div>
       </div>
+      
     </div>
   </div>
 </section>
@@ -310,54 +327,20 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
     <p class="apps-lead">Двенадцать своих приложений из коробки — и Магазин GT, если нужно больше: от пакетов Alpine до Cursor.</p>
   </div>
   <div class="apps-grid">
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/files.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Файлы</b><small>Папки, корзина и быстрый поиск</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/browser.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>GT Браузер</b><small>Свой браузер с вкладками</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/term.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Терминал</b><small>Shell с баннером и историей</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/store.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Магазин GT</b><small>Alpine, AppImage и Cursor</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/settings.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Параметры</b><small>Экран, сеть, учётки, обновления</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/mail.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Почта</b><small>Входящие без лишнего шума</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/notes.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Заметки</b><small>Быстрые записи под рукой</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/cal.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Календарь</b><small>Дни, события, напоминания</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/music.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Медиаплеер</b><small>Музыка и видео</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/photos.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Галерея</b><small>Фото и слайд-шоу</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/weather.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Погода</b><small>Город, ветер, влажность</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="/gtos/static/img/desk-icons/monitor.png" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Диспетчер задач</b><small>Процессы, память и сеть</small></span>
-    </div>
+    
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/files.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Файлы</b><small>Папки, корзина и быстрый поиск</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/browser.png" width="40" height="40" alt=""><span class="app-chip-text"><b>GT Браузер</b><small>Свой браузер с вкладками</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/term.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Терминал</b><small>Shell с баннером и историей</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/store.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Магазин GT</b><small>Alpine, AppImage и Cursor</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/settings.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Параметры</b><small>Экран, сеть, учётки, обновления</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/mail.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Почта</b><small>Входящие без лишнего шума</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/notes.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Заметки</b><small>Быстрые записи под рукой</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/cal.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Календарь</b><small>Дни, события, напоминания</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/music.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Медиаплеер</b><small>Музыка и видео</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/photos.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Галерея</b><small>Фото и слайд-шоу</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/weather.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Погода</b><small>Город, ветер, влажность</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="/gtos/static/img/desk-icons/monitor.png" width="40" height="40" alt=""><span class="app-chip-text"><b>Диспетчер задач</b><small>Процессы, память и сеть</small></span></div>
+    
   </div>
 </section>
 
@@ -368,6 +351,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
     <p class="day-lead">Не список «есть / нет» — живой сценарий: от включения до спокойного вечера.</p>
   </div>
   <div class="day-grid">
+    
     <article class="day-card reveal">
       <span class="day-time">Утро</span>
       <h3>Сели и поехали</h3>
@@ -383,12 +367,14 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
       <h3>Свой ритм</h3>
       <p>Музыка в медиаплеере, спокойные уведомления, блокировка экрана — и всё ещё ваш стол GT.</p>
     </article>
+    
   </div>
 </section>
 
 <section class="cta-panel reveal">
   <div class="cta-panel-inner">
     <div class="cta-panel-copy">
+      
       <p class="band-kicker">Готово к установке</p>
       <h2>Поставьте GT/OS и сядьте за свой стол.</h2>
       <p>Образ 1.6.2 уже собран: запишите на флешку, загрузитесь с USB и пройдите короткий установщик. Через пару минут — Пуск, файлы и привычный рабочий стол.</p>
@@ -396,6 +382,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
         <a class="btn btn-primary" href="/gtos/download">Скачать GT/OS 1.6.2</a>
         <a class="btn btn-quiet" href="/gtos/product">Смотреть возможности</a>
       </div>
+      
     </div>
     <div class="cta-panel-side" aria-hidden="true">
       <div class="cta-pack">
@@ -421,6 +408,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
     <p class="band-kicker">FAQ · 1.6.2</p>
     <h2>Коротко по делу.</h2>
   </div>
+  
   <details class="reveal">
     <summary>Как установить GT/OS на компьютер?</summary>
     <p>Скачайте ISO 1.6.2, запишите на USB через Ventoy или Rufus (режим&nbsp;DD), загрузитесь с флешки и откройте «Установка GT/OS».</p>
@@ -437,6 +425,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
     <summary>Где бэкапы и Bluetooth?</summary>
     <p>Бэкапы — Контрольный центр → «Бэкапы». Bluetooth — Параметры → «Bluetooth и устройства». Больше ответов — в <a href="/gtos/support">поддержке</a>.</p>
   </details>
+  
 </section>
 
 <section class="closer reveal">
@@ -456,7 +445,9 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
           <img class="logo-clover" src="/gtos/static/img/gtos-clover.png?v=2" width="56" height="56" alt="">
           <div>
             <strong>GT/OS</strong>
+            
             <p>Рабочий стол, в котором всё на своих местах — как в Windows, на своём ядре.</p>
+            
           </div>
         </div>
         <div class="footer-cta-wrap">
@@ -496,6 +487,6 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
     </div>
   </footer>
 
-  <script src="/gtos/static/js/site.js"></script>
+  <script src="/gtos/static/js/site.js?v=home9"></script>
 </body>
 </html>
