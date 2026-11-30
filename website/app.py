@@ -27,8 +27,11 @@ from flask import (
     render_template,
     request,
     send_from_directory,
-    url_for,
 )
+from flask import url_for as flask_url_for
+
+# В Python-коде — обычный url_for Flask
+url_for = flask_url_for
 from markupsafe import Markup, escape
 
 ROOT = Path(__file__).resolve().parent
@@ -241,9 +244,31 @@ def _bind_lang() -> None:
 @app.context_processor
 def _inject_lang():
     lang = getattr(g, "lang", "ru")
+
+    def template_url_for(endpoint: str, **values):
+        """На GitHub Pages английские страницы живут под /en/…"""
+        path = flask_url_for(endpoint, **values)
+        if not (
+            SITE_PUBLIC
+            and lang == "en"
+            and endpoint != "static"
+            and not values.get("_external")
+            and isinstance(path, str)
+            and path.startswith("/")
+            and not path.startswith("//")
+            and not path.startswith("/en")
+            and not path.startswith("/static")
+            and not path.startswith("/api")
+        ):
+            return path
+        if path == "/":
+            return "/en/"
+        return "/en" + path
+
     return {
         "lang": lang,
         "en": lang == "en",
+        "url_for": template_url_for,
         "meta_description_default": (
             "GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI)."
             if lang == "en"

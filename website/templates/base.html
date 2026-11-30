@@ -67,8 +67,9 @@
     <div class="nav-lang" aria-label="Language">
       {% if SITE_PUBLIC %}
       {% set bare = request.path if request is defined else '/' %}
-      <a class="nav-lang-btn {{ 'is-active' if not en else '' }}" href="{{ bare }}">RU</a>
-      <a class="nav-lang-btn {{ 'is-active' if en else '' }}" href="{{ '/en' if bare == '/' else '/en' ~ bare }}">EN</a>
+      {% if bare == '/en' %}{% set bare = '/' %}{% elif bare.startswith('/en/') %}{% set bare = bare[3:] %}{% endif %}
+      <a class="nav-lang-btn {{ 'is-active' if not en else '' }}" href="{{ bare if bare else '/' }}">RU</a>
+      <a class="nav-lang-btn {{ 'is-active' if en else '' }}" href="{{ '/en/' if bare in ['', '/'] else '/en' ~ bare }}">EN</a>
       {% else %}
       <a class="nav-lang-btn {{ 'is-active' if not en else '' }}" href="{{ url_for('set_lang', code='ru', next=request.full_path if request else '/') }}">RU</a>
       <a class="nav-lang-btn {{ 'is-active' if en else '' }}" href="{{ url_for('set_lang', code='en', next=request.full_path if request else '/') }}">EN</a>
