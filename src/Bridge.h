@@ -34,6 +34,8 @@ public:
     Q_INVOKABLE QString processList();
     Q_INVOKABLE QString fetchPage(const QString &url);
     Q_INVOKABLE QString listDisks();
+    /** "ru" или "en" — по системной локали (LANG / QLocale). */
+    Q_INVOKABLE QString systemUiLang() const;
 
 signals:
     void refreshed();

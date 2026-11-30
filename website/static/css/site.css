@@ -88,6 +88,38 @@ code {
 }
 .logo-text { font-size: 1.15rem; }
 
+.nav-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+  margin-right: 8px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.22);
+}
+.nav-lang-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: rgba(244, 247, 248, 0.55);
+  font: 600 0.72rem/1 var(--sans, Montserrat, sans-serif);
+  letter-spacing: 0.04em;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.nav-lang-btn.is-active {
+  color: #061018;
+  background: var(--accent);
+}
+@media (max-width: 900px) {
+  .nav-lang { margin-left: 0; order: 3; }
+}
+
 /* фиксированная шапка читаема на блог / сообщество / разработчикам */
 .page-blog .nav-shell,
 .page-community .nav-shell,

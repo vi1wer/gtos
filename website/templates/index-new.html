@@ -11,12 +11,21 @@
       <img src="{{ url_for('static', filename='img/gtos-clover.png') }}" width="80" height="80" alt="">
       <span>GT/OS</span>
     </p>
+    {% if en %}
+    <h1 class="nh-title">A desktop<br>that feels like yours.</h1>
+    <p class="nh-lead">A daily-driver OS: network, files, browser, mail and a familiar desktop — without the noise.</p>
+    <div class="nh-cta">
+      <a class="btn btn-primary" href="{{ url_for('download') }}">Download GT/OS {{ release.id }}</a>
+      <a class="btn btn-quiet" href="{{ url_for('product') }}">Learn more</a>
+    </div>
+    {% else %}
     <h1 class="nh-title">Рабочий стол,<br>который чувствуется своим.</h1>
     <p class="nh-lead">Повседневная ОС: сеть, файлы, браузер, почта и привычный стол — без лишнего шума.</p>
     <div class="nh-cta">
       <a class="btn btn-primary" href="{{ url_for('download') }}">Скачать GT/OS {{ release.id }}</a>
       <a class="btn btn-quiet" href="{{ url_for('product') }}">Узнать больше</a>
     </div>
+    {% endif %}
   </div>
 
   <div class="nh-stage">
@@ -44,51 +53,69 @@
 
 <section class="marquee" aria-hidden="true">
   <div class="marquee-track">
+    {% if en %}
+    <span>Desktop</span><span>Start</span><span>Files</span><span>Browser</span>
+    <span>Notifications</span><span>GT Store</span><span>Media</span><span>Settings</span>
+    <span>Desktop</span><span>Start</span><span>Files</span><span>Browser</span>
+    <span>Notifications</span><span>GT Store</span><span>Media</span><span>Settings</span>
+    {% else %}
     <span>Рабочий стол</span><span>Пуск</span><span>Проводник</span><span>Браузер</span>
     <span>Уведомления</span><span>Магазин GT</span><span>Медиаплеер</span><span>Параметры</span>
     <span>Рабочий стол</span><span>Пуск</span><span>Проводник</span><span>Браузер</span>
     <span>Уведомления</span><span>Магазин GT</span><span>Медиаплеер</span><span>Параметры</span>
+    {% endif %}
   </div>
 </section>
 
 <section class="band">
   <div class="band-inner reveal">
-    <p class="band-kicker">Почему GT/OS</p>
-    <h2>Система целиком — не картинка поверх пустоты.</h2>
+    <p class="band-kicker">{{ 'Why GT/OS' if en else 'Почему GT/OS' }}</p>
+    <h2>{{ 'A whole system — not a picture over empty space.' if en else 'Система целиком — не картинка поверх пустоты.' }}</h2>
   </div>
 </section>
 
 <section class="home-pillars">
   <article class="home-pillar reveal">
     <div class="home-pillar-mark" aria-hidden="true">01</div>
-    <h3>Настоящая система</h3>
-    <p>Под рабочим столом — полноценная ОС: файлы остаются на месте, сеть работает, терминал отвечает по‑честному.</p>
+    <h3>{{ 'A real system' if en else 'Настоящая система' }}</h3>
+    <p>{{ 'Under the desktop sits a full OS: files stay put, the network works, the terminal answers for real.' if en else 'Под рабочим столом — полноценная ОС: файлы остаются на месте, сеть работает, терминал отвечает по‑честному.' }}</p>
   </article>
   <article class="home-pillar reveal">
     <div class="home-pillar-mark" aria-hidden="true">02</div>
-    <h3>Свой интерфейс</h3>
-    <p>Пуск, док, параметры и магазин собраны специально для GT/OS — плавно, понятно, со своим зелёным акцентом.</p>
+    <h3>{{ 'Our own UI' if en else 'Свой интерфейс' }}</h3>
+    <p>{{ 'Start, dock, Settings and Store are built for GT/OS — smooth, clear, with our green accent.' if en else 'Пуск, док, параметры и магазин собраны специально для GT/OS — плавно, понятно, со своим зелёным акцентом.' }}</p>
   </article>
   <article class="home-pillar reveal">
     <div class="home-pillar-mark" aria-hidden="true">03</div>
-    <h3>Привычный вход</h3>
-    <p>Свой пользователь, уведомления, документы и приложения — как за обычным компьютером, а не в демо‑окне.</p>
+    <h3>{{ 'Familiar login' if en else 'Привычный вход' }}</h3>
+    <p>{{ 'Your user, notifications, documents and apps — like a normal PC, not a demo window.' if en else 'Свой пользователь, уведомления, документы и приложения — как за обычным компьютером, а не в демо‑окне.' }}</p>
   </article>
 </section>
 
 <section class="split reveal">
   <div class="split-copy">
-    <p class="band-kicker">Терминал</p>
-    <h2>Терминал показывает, что система живая.</h2>
-    <p>Команды выполняются по‑настоящему: версия системы, время работы, имя компьютера — без подделок.</p>
+    <p class="band-kicker">{{ 'Terminal' if en else 'Терминал' }}</p>
+    <h2>{{ 'The terminal shows the system is alive.' if en else 'Терминал показывает, что система живая.' }}</h2>
+    <p>{{ 'Commands run for real: OS version, uptime, hostname — no fakes.' if en else 'Команды выполняются по‑настоящему: версия системы, время работы, имя компьютера — без подделок.' }}</p>
     <ul class="tick-list">
-      <li>Обычные команды в привычной строке</li>
-      <li>Тёмная тема в стиле GT</li>
-      <li>Компьютер называется GT-Desktop</li>
+      <li>{{ 'Normal commands in a familiar prompt' if en else 'Обычные команды в привычной строке' }}</li>
+      <li>{{ 'Dark theme in GT style' if en else 'Тёмная тема в стиле GT' }}</li>
+      <li>{{ 'The computer is named GT-Desktop' if en else 'Компьютер называется GT-Desktop' }}</li>
     </ul>
   </div>
   <div class="split-stage term-stage">
     <div class="fake-window">
+      {% if en %}
+      <div class="fake-bar"><i></i><i></i><i></i><span>Terminal</span></div>
+      <pre class="fake-term">misha@gt-os:~$ neofetch
+   ██████╗ ████████╗   System: GT/OS {{ release.id }}
+  ██╔════╝ ╚══██╔══╝   Host: GT-Desktop
+  ██║  ███╗   ██║      Desk: GT Desktop
+  ██║   ██║   ██║      Terminal: ready
+  ╚██████╔╝   ██║
+   ╚═════╝    ╚═╝
+misha@gt-os:~$ <span class="blink">█</span></pre>
+      {% else %}
       <div class="fake-bar"><i></i><i></i><i></i><span>Терминал</span></div>
       <pre class="fake-term">misha@gt-os:~$ neofetch
    ██████╗ ████████╗   Система: GT/OS {{ release.id }}
@@ -98,23 +125,42 @@
   ╚██████╔╝   ██║
    ╚═════╝    ╚═╝
 misha@gt-os:~$ <span class="blink">█</span></pre>
+      {% endif %}
     </div>
   </div>
 </section>
 
 <section class="split split-flip reveal">
   <div class="split-copy">
-    <p class="band-kicker">Проводник</p>
-    <h2>Файлы как дома — боковая панель и живые папки.</h2>
-    <p>Домашняя, Документы, Загрузки, Изображения. Назад, вперёд, вверх, поиск и превью.</p>
+    <p class="band-kicker">{{ 'Files' if en else 'Проводник' }}</p>
+    <h2>{{ 'Files feel at home — sidebar and live folders.' if en else 'Файлы как дома — боковая панель и живые папки.' }}</h2>
+    <p>{{ 'Home, Documents, Downloads, Pictures. Back, forward, up, search and preview.' if en else 'Домашняя, Документы, Загрузки, Изображения. Назад, вперёд, вверх, поиск и превью.' }}</p>
     <ul class="tick-list">
-      <li>Ваши папки в домашнем каталоге</li>
-      <li>Свободное место на диске</li>
-      <li>Удобная сетка с иконками</li>
+      <li>{{ 'Your folders in the home directory' if en else 'Ваши папки в домашнем каталоге' }}</li>
+      <li>{{ 'Free disk space' if en else 'Свободное место на диске' }}</li>
+      <li>{{ 'A handy icon grid' if en else 'Удобная сетка с иконками' }}</li>
     </ul>
   </div>
   <div class="split-stage files-stage">
     <div class="fake-window">
+      {% if en %}
+      <div class="fake-bar"><i></i><i></i><i></i><span>Files</span></div>
+      <div class="fake-files">
+        <aside>
+          <b class="on">Home</b>
+          <span>Documents</span>
+          <span>Downloads</span>
+          <span>Pictures</span>
+          <em>Free 2.1 GB</em>
+        </aside>
+        <div class="fake-grid">
+          <div><s></s>Documents</div>
+          <div><s></s>Downloads</div>
+          <div><s></s>Media</div>
+          <div><s></s>Projects</div>
+        </div>
+      </div>
+      {% else %}
       <div class="fake-bar"><i></i><i></i><i></i><span>Файлы</span></div>
       <div class="fake-files">
         <aside>
@@ -131,35 +177,36 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
           <div><s></s>Проекты</div>
         </div>
       </div>
+      {% endif %}
     </div>
   </div>
 </section>
 
 <section class="gallery">
   <div class="gallery-head reveal">
-    <p class="band-kicker">Рабочий стол</p>
-    <h2>Детали, из которых складывается ощущение ОС.</h2>
+    <p class="band-kicker">{{ 'Desktop' if en else 'Рабочий стол' }}</p>
+    <h2>{{ 'Details that make it feel like an OS.' if en else 'Детали, из которых складывается ощущение ОС.' }}</h2>
   </div>
   <div class="home-feature-grid">
     <article class="home-feature reveal">
       <div class="home-feature-icon hf-dock" aria-hidden="true"></div>
-      <h3>Док GT</h3>
-      <p>Выезжает при старте. Пуск открывается только с зелёной кнопки.</p>
+      <h3>{{ 'GT Dock' if en else 'Док GT' }}</h3>
+      <p>{{ 'Slides in at start. Start opens only from the green button.' if en else 'Выезжает при старте. Пуск открывается только с зелёной кнопки.' }}</p>
     </article>
     <article class="home-feature reveal">
       <div class="home-feature-icon hf-notify" aria-hidden="true"></div>
-      <h3>Уведомления</h3>
-      <p>Сообщения справа: сеть, обновления, установка из магазина.</p>
+      <h3>{{ 'Notifications' if en else 'Уведомления' }}</h3>
+      <p>{{ 'Messages on the right: network, updates, Store installs.' if en else 'Сообщения справа: сеть, обновления, установка из магазина.' }}</p>
     </article>
     <article class="home-feature reveal">
       <div class="home-feature-icon hf-settings" aria-hidden="true"></div>
-      <h3>Параметры</h3>
-      <p>Система, сеть, оформление, пароль и блокировка — простым языком.</p>
+      <h3>{{ 'Settings' if en else 'Параметры' }}</h3>
+      <p>{{ 'System, network, look, password and lock — in plain language.' if en else 'Система, сеть, оформление, пароль и блокировка — простым языком.' }}</p>
     </article>
     <article class="home-feature reveal">
       <div class="home-feature-icon hf-store" aria-hidden="true"></div>
-      <h3>Магазин</h3>
-      <p>Карточки приложений и установка в один клик.</p>
+      <h3>{{ 'Store' if en else 'Магазин' }}</h3>
+      <p>{{ 'App cards and one-click install.' if en else 'Карточки приложений и установка в один клик.' }}</p>
     </article>
   </div>
 </section>
@@ -167,136 +214,132 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
 <section class="home-stats reveal">
   <div class="home-stat">
     <strong>{{ release.id }}</strong>
-    <span>Текущая версия</span>
+    <span>{{ 'Current version' if en else 'Текущая версия' }}</span>
   </div>
   <div class="home-stat">
     <strong>Full HD</strong>
-    <span>Комфортный экран</span>
+    <span>{{ 'Comfortable display' if en else 'Комфортный экран' }}</span>
   </div>
   <div class="home-stat">
-    <strong>Свой стол</strong>
-    <span>Не чужая оболочка</span>
+    <strong>{{ 'Our desktop' if en else 'Свой стол' }}</strong>
+    <span>{{ "Not someone else's shell" if en else 'Не чужая оболочка' }}</span>
   </div>
   <div class="home-stat">
     <strong>USB</strong>
-    <span>Установка с флешки</span>
+    <span>{{ 'USB install' if en else 'Установка с флешки' }}</span>
   </div>
 </section>
 
 <section class="home-journey">
   <div class="home-journey-head reveal">
-    <p class="band-kicker">Как это работает</p>
-    <h2>От включения до рабочего стола — понятный путь.</h2>
+    <p class="band-kicker">{{ 'How it works' if en else 'Как это работает' }}</p>
+    <h2>{{ 'From power-on to desktop — a clear path.' if en else 'От включения до рабочего стола — понятный путь.' }}</h2>
   </div>
   <ol class="home-journey-list">
     <li class="reveal">
       <strong>1</strong>
       <div>
-        <h3>Загрузка</h3>
-        <p>Система стартует с образа и готовит рабочий стол.</p>
+        <h3>{{ 'Boot' if en else 'Загрузка' }}</h3>
+        <p>{{ 'The system starts from the image and prepares the desktop.' if en else 'Система стартует с образа и готовит рабочий стол.' }}</p>
       </div>
     </li>
     <li class="reveal">
       <strong>2</strong>
       <div>
-        <h3>Экран</h3>
-        <p>Картинка на весь монитор, удобное разрешение Full HD.</p>
+        <h3>{{ 'Display' if en else 'Экран' }}</h3>
+        <p>{{ 'Full-screen picture, comfortable Full HD.' if en else 'Картинка на весь монитор, удобное разрешение Full HD.' }}</p>
       </div>
     </li>
     <li class="reveal">
       <strong>3</strong>
       <div>
-        <h3>Ваш пользователь</h3>
-        <p>Создаётся обычная учётная запись с домашней папкой.</p>
+        <h3>{{ 'Your user' if en else 'Ваш пользователь' }}</h3>
+        <p>{{ 'A normal account with a home folder is created.' if en else 'Создаётся обычная учётная запись с домашней папкой.' }}</p>
       </div>
     </li>
     <li class="reveal">
       <strong>4</strong>
       <div>
-        <h3>Рабочий стол</h3>
-        <p>Пуск, док, окна и привычные действия мышью.</p>
+        <h3>{{ 'Desktop' if en else 'Рабочий стол' }}</h3>
+        <p>{{ 'Start, dock, windows and familiar mouse actions.' if en else 'Пуск, док, окна и привычные действия мышью.' }}</p>
       </div>
     </li>
     <li class="reveal">
       <strong>5</strong>
       <div>
-        <h3>Приложения</h3>
-        <p>Файлы, браузер, почта, настройки, магазин и другое.</p>
+        <h3>{{ 'Apps' if en else 'Приложения' }}</h3>
+        <p>{{ 'Files, browser, mail, settings, Store and more.' if en else 'Файлы, браузер, почта, настройки, магазин и другое.' }}</p>
       </div>
     </li>
   </ol>
 </section>
 
 <section class="quote-block reveal">
-  <blockquote>«Свой стол. Своя система. Свой ритм.»</blockquote>
-  <p>Философия GT/OS</p>
+  <blockquote>{{ '“Your desk. Your system. Your rhythm.”' if en else '«Свой стол. Своя система. Свой ритм.»' }}</blockquote>
+  <p>{{ 'GT/OS philosophy' if en else 'Философия GT/OS' }}</p>
 </section>
 
 <section class="apps-band">
   <div class="apps-head reveal">
-    <p class="band-kicker">Приложения</p>
-    <h2>Всё нужное уже на столе.</h2>
-    <p class="apps-lead">Двенадцать своих приложений из коробки — и Магазин GT, если нужно больше: от пакетов Alpine до Cursor.</p>
+    <p class="band-kicker">{{ 'Apps' if en else 'Приложения' }}</p>
+    <h2>{{ 'Everything you need is already on the desk.' if en else 'Всё нужное уже на столе.' }}</h2>
+    <p class="apps-lead">{{ 'Twelve built-in apps out of the box — and GT Store when you need more: from Alpine packages to Cursor.' if en else 'Двенадцать своих приложений из коробки — и Магазин GT, если нужно больше: от пакетов Alpine до Cursor.' }}</p>
   </div>
   <div class="apps-grid">
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/files.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Файлы</b><small>Папки, корзина и быстрый поиск</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/browser.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>GT Браузер</b><small>Свой браузер с вкладками</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/term.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Терминал</b><small>Shell с баннером и историей</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/store.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Магазин GT</b><small>Alpine, AppImage и Cursor</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/settings.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Параметры</b><small>Экран, сеть, учётки, обновления</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/mail.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Почта</b><small>Входящие без лишнего шума</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/notes.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Заметки</b><small>Быстрые записи под рукой</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/cal.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Календарь</b><small>Дни, события, напоминания</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/music.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Медиаплеер</b><small>Музыка и видео</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/photos.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Галерея</b><small>Фото и слайд-шоу</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/weather.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Погода</b><small>Город, ветер, влажность</small></span>
-    </div>
-    <div class="app-chip reveal">
-      <img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/monitor.png') }}" width="40" height="40" alt="">
-      <span class="app-chip-text"><b>Диспетчер задач</b><small>Процессы, память и сеть</small></span>
-    </div>
+    {% if en %}
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/files.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Files</b><small>Folders, trash and quick search</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/browser.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>GT Browser</b><small>Our browser with tabs</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/term.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Terminal</b><small>Shell with banner and history</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/store.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>GT Store</b><small>Alpine, AppImage and Cursor</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/settings.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Settings</b><small>Display, network, accounts, updates</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/mail.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Mail</b><small>Inbox without the noise</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/notes.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Notes</b><small>Quick notes at hand</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/cal.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Calendar</b><small>Days, events, reminders</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/music.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Media Player</b><small>Music and video</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/photos.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Gallery</b><small>Photos and slideshow</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/weather.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Weather</b><small>City, wind, humidity</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/monitor.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Task Manager</b><small>Processes, memory and network</small></span></div>
+    {% else %}
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/files.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Файлы</b><small>Папки, корзина и быстрый поиск</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/browser.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>GT Браузер</b><small>Свой браузер с вкладками</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/term.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Терминал</b><small>Shell с баннером и историей</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/store.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Магазин GT</b><small>Alpine, AppImage и Cursor</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/settings.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Параметры</b><small>Экран, сеть, учётки, обновления</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/mail.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Почта</b><small>Входящие без лишнего шума</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/notes.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Заметки</b><small>Быстрые записи под рукой</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/cal.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Календарь</b><small>Дни, события, напоминания</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/music.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Медиаплеер</b><small>Музыка и видео</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/photos.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Галерея</b><small>Фото и слайд-шоу</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/weather.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Погода</b><small>Город, ветер, влажность</small></span></div>
+    <div class="app-chip reveal"><img class="os-desk-ico" src="{{ url_for('static', filename='img/desk-icons/monitor.png') }}" width="40" height="40" alt=""><span class="app-chip-text"><b>Диспетчер задач</b><small>Процессы, память и сеть</small></span></div>
+    {% endif %}
   </div>
 </section>
 
 <section class="day-band">
   <div class="day-head reveal">
-    <p class="band-kicker">Обычный день</p>
-    <h2>Как выглядит работа за GT/OS.</h2>
-    <p class="day-lead">Не список «есть / нет» — живой сценарий: от включения до спокойного вечера.</p>
+    <p class="band-kicker">{{ 'A normal day' if en else 'Обычный день' }}</p>
+    <h2>{{ 'What working in GT/OS looks like.' if en else 'Как выглядит работа за GT/OS.' }}</h2>
+    <p class="day-lead">{{ 'Not a feature checklist — a live scenario from power-on to a quiet evening.' if en else 'Не список «есть / нет» — живой сценарий: от включения до спокойного вечера.' }}</p>
   </div>
   <div class="day-grid">
+    {% if en %}
+    <article class="day-card reveal">
+      <span class="day-time">Morning</span>
+      <h3>Sit down and go</h3>
+      <p>Power on, sign into your profile, open mail and documents. The desktop is already there.</p>
+    </article>
+    <article class="day-card reveal">
+      <span class="day-time">Day</span>
+      <h3>Several windows at once</h3>
+      <p>Browser next to files, notes on the side, Win+S search — no jumping through foreign menus.</p>
+    </article>
+    <article class="day-card reveal">
+      <span class="day-time">Evening</span>
+      <h3>Your own rhythm</h3>
+      <p>Music in the media player, calm notifications, lock screen — and it’s still your GT desk.</p>
+    </article>
+    {% else %}
     <article class="day-card reveal">
       <span class="day-time">Утро</span>
       <h3>Сели и поехали</h3>
@@ -312,12 +355,22 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
       <h3>Свой ритм</h3>
       <p>Музыка в медиаплеере, спокойные уведомления, блокировка экрана — и всё ещё ваш стол GT.</p>
     </article>
+    {% endif %}
   </div>
 </section>
 
 <section class="cta-panel reveal">
   <div class="cta-panel-inner">
     <div class="cta-panel-copy">
+      {% if en %}
+      <p class="band-kicker">Ready to install</p>
+      <h2>Install GT/OS and sit down at your desk.</h2>
+      <p>Image {{ release.id }} is built: write it to a USB stick, boot from USB and walk through the short installer. In a couple of minutes — Start, files and a familiar desktop.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="{{ url_for('download') }}">Download GT/OS {{ release.id }}</a>
+        <a class="btn btn-quiet" href="{{ url_for('product') }}">See what’s inside</a>
+      </div>
+      {% else %}
       <p class="band-kicker">Готово к установке</p>
       <h2>Поставьте GT/OS и сядьте за свой стол.</h2>
       <p>Образ {{ release.id }} уже собран: запишите на флешку, загрузитесь с USB и пройдите короткий установщик. Через пару минут — Пуск, файлы и привычный рабочий стол.</p>
@@ -325,6 +378,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
         <a class="btn btn-primary" href="{{ url_for('download') }}">Скачать GT/OS {{ release.id }}</a>
         <a class="btn btn-quiet" href="{{ url_for('product') }}">Смотреть возможности</a>
       </div>
+      {% endif %}
     </div>
     <div class="cta-panel-side" aria-hidden="true">
       <div class="cta-pack">
@@ -332,7 +386,7 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
           <span class="cta-iso-mark">GT</span>
           <strong>GT/OS {{ release.id }}</strong>
           <em>ISO · x86_64</em>
-          <small>официальный образ</small>
+          <small>{{ 'official image' if en else 'официальный образ' }}</small>
         </div>
         <div class="cta-key">
           <span class="cta-key-head"></span>
@@ -348,8 +402,26 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
 <section class="faq">
   <div class="faq-head reveal">
     <p class="band-kicker">FAQ · {{ release.id }}</p>
-    <h2>Коротко по делу.</h2>
+    <h2>{{ 'Short and clear.' if en else 'Коротко по делу.' }}</h2>
   </div>
+  {% if en %}
+  <details class="reveal">
+    <summary>How do I install GT/OS on a PC?</summary>
+    <p>Download ISO {{ release.id }}, write it to USB with Ventoy or Rufus (DD mode), boot from the stick and open “Install GT/OS”.</p>
+  </details>
+  <details class="reveal">
+    <summary>What’s new in {{ release.id }}?</summary>
+    <p>GT Media Player, Bluetooth in Settings, backups in Control Center and window frames matching the shell. More in <a href="{{ url_for('whats_new') }}">What’s new</a>.</p>
+  </details>
+  <details class="reveal">
+    <summary>Is there a real browser?</summary>
+    <p>Yes — Firefox from the Store and the built-in shell browser. Firefox opens as its own window on the desktop.</p>
+  </details>
+  <details class="reveal">
+    <summary>Where are backups and Bluetooth?</summary>
+    <p>Backups — Control Center → “Backups”. Bluetooth — Settings → “Bluetooth & devices”. More answers in <a href="{{ url_for('support') }}">Support</a>.</p>
+  </details>
+  {% else %}
   <details class="reveal">
     <summary>Как установить GT/OS на компьютер?</summary>
     <p>Скачайте ISO {{ release.id }}, запишите на USB через Ventoy или Rufus (режим&nbsp;DD), загрузитесь с флешки и откройте «Установка GT/OS».</p>
@@ -366,13 +438,14 @@ misha@gt-os:~$ <span class="blink">█</span></pre>
     <summary>Где бэкапы и Bluetooth?</summary>
     <p>Бэкапы — Контрольный центр → «Бэкапы». Bluetooth — Параметры → «Bluetooth и устройства». Больше ответов — в <a href="{{ url_for('support') }}">поддержке</a>.</p>
   </details>
+  {% endif %}
 </section>
 
 <section class="closer reveal">
   <div class="closer-copy">
-    <h2>Готовы сесть за стол GT?</h2>
-    <p>Скачайте образ {{ release.id }} и установите на свой компьютер.</p>
+    <h2>{{ 'Ready to sit at the GT desk?' if en else 'Готовы сесть за стол GT?' }}</h2>
+    <p>{{ 'Download image ' ~ release.id ~ ' and install it on your PC.' if en else 'Скачайте образ ' ~ release.id ~ ' и установите на свой компьютер.' }}</p>
   </div>
-  <a class="btn btn-primary" href="{{ url_for('download') }}">Скачать GT/OS</a>
+  <a class="btn btn-primary" href="{{ url_for('download') }}">{{ 'Download GT/OS' if en else 'Скачать GT/OS' }}</a>
 </section>
 {% endblock %}

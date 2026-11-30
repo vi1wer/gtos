@@ -5,40 +5,48 @@
     <div class="prod-hero-bg" style="background-image:url('{{ url_for('static', filename='img/wallpaper.jpg') }}')" aria-hidden="true"></div>
     <div class="prod-hero-veil" aria-hidden="true"></div>
     <div class="prod-hero-inner reveal">
-      <p class="prod-kicker">Продукт · {{ release.id }}</p>
+      <p class="prod-kicker">{{ 'Product' if en else 'Продукт' }} · {{ release.id }}</p>
+      {% if en %}
+      <h1>GT/OS — a desktop<br>that feels like yours.</h1>
+      <p class="prod-lead">
+        An operating environment by <strong>Glukhov Mikhail</strong>: Start, dock, Settings, Store,
+        media and system care — not a browser shell on top.
+      </p>
+      {% else %}
       <h1>GT/OS — рабочий стол,<br>который ощущается своим.</h1>
       <p class="prod-lead">
         Операционная среда <strong>Glukhov Mikhail</strong>: Пуск, док, Параметры, магазин,
         медиа и обслуживание системы — без браузерной оболочки поверх.
       </p>
+      {% endif %}
     </div>
   </header>
 
   <section class="prod-section">
     <div class="prod-section-inner reveal">
-      <p class="prod-kicker">Внутри GT/OS</p>
-      <h2 class="prod-h2">Из чего состоит система</h2>
+      <p class="prod-kicker">{{ 'Inside GT/OS' if en else 'Внутри GT/OS' }}</p>
+      <h2 class="prod-h2">{{ 'What the system is made of' if en else 'Из чего состоит система' }}</h2>
 
       <div class="prod-stack" role="list">
         <article class="prod-layer" role="listitem">
-          <h3>Рабочий стол GT</h3>
+          <h3>{{ 'GT Desktop' if en else 'Рабочий стол GT' }}</h3>
           <div class="prod-rule" aria-hidden="true"></div>
-          <p>Пуск, док, виртуальные столы, уведомления и привычные жесты Win — как у большой ОС, на своём UI.</p>
+          <p>{{ 'Start, dock, virtual desktops, notifications and familiar Win gestures — like a full OS, on our UI.' if en else 'Пуск, док, виртуальные столы, уведомления и привычные жесты Win — как у большой ОС, на своём UI.' }}</p>
         </article>
         <article class="prod-layer" role="listitem">
-          <h3>Окна оболочки и внешние программы</h3>
+          <h3>{{ 'Shell windows and external apps' if en else 'Окна оболочки и внешние программы' }}</h3>
           <div class="prod-rule" aria-hidden="true"></div>
-          <p>Встроенные приложения — с chrome GT/OS. Firefox и другие X11‑окна получают ту же тёмную рамку, а не «чужой Linux».</p>
+          <p>{{ 'Built-in apps use GT/OS chrome. Firefox and other X11 windows get the same dark frame — not a “foreign Linux”.' if en else 'Встроенные приложения — с chrome GT/OS. Firefox и другие X11‑окна получают ту же тёмную рамку, а не «чужой Linux».' }}</p>
         </article>
         <article class="prod-layer" role="listitem">
-          <h3>Параметры и Контрольный центр</h3>
+          <h3>{{ 'Settings & Control Center' if en else 'Параметры и Контрольный центр' }}</h3>
           <div class="prod-rule" aria-hidden="true"></div>
-          <p>Сеть, питание, Bluetooth, безопасность, обновления — в Параметрах. Устройства, диагностика, Recovery и бэкапы — в Контрольном центре.</p>
+          <p>{{ 'Network, power, Bluetooth, security, updates — in Settings. Devices, diagnostics, Recovery and backups — in Control Center.' if en else 'Сеть, питание, Bluetooth, безопасность, обновления — в Параметрах. Устройства, диагностика, Recovery и бэкапы — в Контрольном центре.' }}</p>
         </article>
         <article class="prod-layer" role="listitem">
-          <h3>Настоящая основа</h3>
+          <h3>{{ 'A real base' if en else 'Настоящая основа' }}</h3>
           <div class="prod-rule" aria-hidden="true"></div>
-          <p>Под столом — Linux и Qt 6: файлы, сеть, apk‑магазин и постоянный том пользователя между перезапусками.</p>
+          <p>{{ 'Under the desk — Linux and Qt 6: files, network, apk store and a persistent user volume between reboots.' if en else 'Под столом — Linux и Qt 6: файлы, сеть, apk‑магазин и постоянный том пользователя между перезапусками.' }}</p>
         </article>
       </div>
     </div>
@@ -46,20 +54,60 @@
 
   <section class="prod-section prod-section-alt">
     <div class="prod-section-inner reveal">
-      <p class="prod-kicker">Философия</p>
+      <p class="prod-kicker">{{ 'Philosophy' if en else 'Философия' }}</p>
+      {% if en %}
+      <h2 class="prod-h2">Not copying someone else’s system,<br>but building your own habit.</h2>
+      <p class="prod-copy">
+        GT/OS grows by releases: first the desk and Start, then PC care, then daily tools —
+        media, wireless, backups. Changelog stays a journal; the blog stays a story for people.
+      </p>
+      {% else %}
       <h2 class="prod-h2">Не копировать чужую систему,<br>а собирать свою привычку.</h2>
       <p class="prod-copy">
         GT/OS растёт выпусками: сначала стол и Пуск, потом обслуживание ПК, затем повседневные инструменты —
         медиа, беспроводные устройства, бэкапы. Changelog остаётся журналом, блог — рассказом для людей.
       </p>
+      {% endif %}
     </div>
   </section>
 
   <section class="prod-section">
     <div class="prod-section-inner reveal">
       <p class="prod-kicker">GT/OS {{ release.id }}</p>
-      <h2 class="prod-h2">Что важно в текущем выпуске</h2>
+      <h2 class="prod-h2">{{ 'What matters in this release' if en else 'Что важно в текущем выпуске' }}</h2>
       <div class="prod-stack" role="list">
+        {% if en %}
+        <article class="prod-layer" role="listitem">
+          <h3>GT Media Player</h3>
+          <div class="prod-rule" aria-hidden="true"></div>
+          <p>Audio and video: play, pause, stop, seek, volume, duration. Open files from Files.</p>
+        </article>
+        <article class="prod-layer" role="listitem">
+          <h3>Bluetooth</h3>
+          <div class="prod-rule" aria-hidden="true"></div>
+          <p>Settings → Bluetooth: scan, pair, connect and a device list. No adapter — an honest status, no silent lies.</p>
+        </article>
+        <article class="prod-layer" role="listitem">
+          <h3>Backups</h3>
+          <div class="prod-rule" aria-hidden="true"></div>
+          <p>Control Center → Backups: user-data copies and restore. Recovery stays next door for system points.</p>
+        </article>
+        <article class="prod-layer" role="listitem">
+          <h3>Store & Firefox</h3>
+          <div class="prod-rule" aria-hidden="true"></div>
+          <p>Third-party apps with their own icons. Firefox starts reliably; after reboot missing packages refill from cache.</p>
+        </article>
+        <article class="prod-layer" role="listitem">
+          <h3>Power & network</h3>
+          <div class="prod-rule" aria-hidden="true"></div>
+          <p>GT Power Manager in Settings → Power. Network: Wi‑Fi/Ethernet, IP/DNS, diagnostics — no separate “cabinet”.</p>
+        </article>
+        <article class="prod-layer" role="listitem">
+          <h3>PC care</h3>
+          <div class="prod-rule" aria-hidden="true"></div>
+          <p>Update Engine with rollback, Security, diagnostics, archives and fonts — tools you use, not a showcase.</p>
+        </article>
+        {% else %}
         <article class="prod-layer" role="listitem">
           <h3>GT Media Player</h3>
           <div class="prod-rule" aria-hidden="true"></div>
@@ -90,40 +138,41 @@
           <div class="prod-rule" aria-hidden="true"></div>
           <p>Update Engine с откатом, Security, диагностика, архивы и шрифты — инструменты, которыми пользуются, а не витрина.</p>
         </article>
+        {% endif %}
       </div>
     </div>
   </section>
 
   <section class="prod-section">
     <div class="prod-section-inner reveal">
-      <p class="prod-kicker">Развитие GT/OS</p>
-      <h2 class="prod-h2">История выпусков</h2>
+      <p class="prod-kicker">{{ 'GT/OS growth' if en else 'Развитие GT/OS' }}</p>
+      <h2 class="prod-h2">{{ 'Release history' if en else 'История выпусков' }}</h2>
 
       <ol class="prod-timeline">
         <li class="prod-tl-item is-past">
           <span class="prod-tl-ver">1.0</span>
           <span class="prod-tl-dot" aria-hidden="true"></span>
-          <span class="prod-tl-label">Первый<br>ISO</span>
+          <span class="prod-tl-label">{{ 'First<br>ISO' if en else 'Первый<br>ISO' }}</span>
         </li>
         <li class="prod-tl-item is-past">
           <span class="prod-tl-ver">1.2</span>
           <span class="prod-tl-dot" aria-hidden="true"></span>
-          <span class="prod-tl-label">Жесты<br>как в Windows</span>
+          <span class="prod-tl-label">{{ 'Windows-like<br>gestures' if en else 'Жесты<br>как в Windows' }}</span>
         </li>
         <li class="prod-tl-item is-past">
           <span class="prod-tl-ver">1.5</span>
           <span class="prod-tl-dot" aria-hidden="true"></span>
-          <span class="prod-tl-label">Магазин<br>и панель</span>
+          <span class="prod-tl-label">{{ 'Store<br>& panel' if en else 'Магазин<br>и панель' }}</span>
         </li>
         <li class="prod-tl-item is-past">
           <span class="prod-tl-ver">1.5.2</span>
           <span class="prod-tl-dot" aria-hidden="true"></span>
-          <span class="prod-tl-label">Питание,<br>сеть, архивы</span>
+          <span class="prod-tl-label">{{ 'Power,<br>net, archives' if en else 'Питание,<br>сеть, архивы' }}</span>
         </li>
         <li class="prod-tl-item is-now">
           <span class="prod-tl-ver">{{ release.id }}</span>
           <span class="prod-tl-dot" aria-hidden="true"></span>
-          <span class="prod-tl-label">Медиа,<br>BT, бэкапы</span>
+          <span class="prod-tl-label">{{ 'Media,<br>BT, backups' if en else 'Медиа,<br>BT, бэкапы' }}</span>
         </li>
       </ol>
     </div>
@@ -135,11 +184,11 @@
         <span class="logo-mark">GT</span>
         <div>
           <strong>GT/OS {{ release.id }}</strong>
-          <p>Скачайте образ и сядьте за свой стол.</p>
+          <p>{{ 'Download the image and sit at your desk.' if en else 'Скачайте образ и сядьте за свой стол.' }}</p>
         </div>
       </div>
       <p class="prod-footer-co">Glukhov Mikhail</p>
-      <a class="btn btn-primary" href="{{ url_for('download') }}">Скачать GT/OS</a>
+      <a class="btn btn-primary" href="{{ url_for('download') }}">{{ 'Download GT/OS' if en else 'Скачать GT/OS' }}</a>
     </div>
   </section>
 </div>

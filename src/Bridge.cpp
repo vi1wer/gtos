@@ -4,6 +4,7 @@
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QLocale>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QUrl>
@@ -539,4 +540,28 @@ QString Bridge::listDisks() {
     if (!process.waitForFinished(5000))
         return {};
     return QString::fromUtf8(process.readAllStandardOutput()).trimmed();
+}
+
+QString Bridge::systemUiLang() const {
+    const auto isRu = [](const QString &s) -> bool {
+        const QString t = s.trimmed().toLower();
+        return t.startsWith(QStringLiteral("ru")) || t.contains(QStringLiteral("ru_ru"))
+            || t.contains(QStringLiteral("russian"));
+    };
+    const QByteArray langEnv = qgetenv("LANG");
+    if (!langEnv.isEmpty() && isRu(QString::fromLocal8Bit(langEnv)))
+        return QStringLiteral("ru");
+    const QByteArray lcAll = qgetenv("LC_ALL");
+    if (!lcAll.isEmpty() && isRu(QString::fromLocal8Bit(lcAll)))
+        return QStringLiteral("ru");
+    const QByteArray lcMessages = qgetenv("LC_MESSAGES");
+    if (!lcMessages.isEmpty() && isRu(QString::fromLocal8Bit(lcMessages)))
+        return QStringLiteral("ru");
+    const QLocale loc = QLocale::system();
+    if (loc.language() == QLocale::Russian)
+        return QStringLiteral("ru");
+    // На хосте Windows/QEMU часто LANG=C — смотрим на язык интерфейса Qt
+    if (isRu(loc.name()) || isRu(loc.bcp47Name()))
+        return QStringLiteral("ru");
+    return QStringLiteral("en");
 }

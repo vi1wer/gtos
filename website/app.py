@@ -22,6 +22,7 @@ from flask import (
     flash,
     g,
     jsonify,
+    make_response,
     redirect,
     render_template,
     request,
@@ -208,6 +209,60 @@ def format_when(ts: str) -> str:
 app.jinja_env.globals["avatar_letter"] = avatar_letter
 app.jinja_env.globals["format_when"] = format_when
 app.jinja_env.globals["render_blog_body"] = render_blog_body
+app.jinja_env.globals["SITE_PUBLIC"] = SITE_PUBLIC
+
+
+def detect_lang() -> str:
+    """ru | en — cookie, иначе Accept-Language браузера/системы."""
+    forced = (os.environ.get("GTOS_FORCE_LANG") or "").strip().lower()
+    if forced in ("ru", "en"):
+        return forced
+    cookie = (request.cookies.get("gtos_lang") or "").strip().lower()
+    if cookie in ("ru", "en"):
+        return cookie
+    # ?lang= для статической сборки / отладки
+    q = (request.args.get("lang") or "").strip().lower()
+    if q in ("ru", "en"):
+        return q
+    header = (request.accept_languages.best or "en").lower()
+    if header.startswith("ru"):
+        return "ru"
+    for code, _q in request.accept_languages:
+        if str(code).lower().startswith("ru"):
+            return "ru"
+    return "en"
+
+
+@app.before_request
+def _bind_lang() -> None:
+    g.lang = detect_lang()
+
+
+@app.context_processor
+def _inject_lang():
+    lang = getattr(g, "lang", "ru")
+    return {
+        "lang": lang,
+        "en": lang == "en",
+        "meta_description_default": (
+            "GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI)."
+            if lang == "en"
+            else "GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI)."
+        ),
+    }
+
+
+@app.route("/set-lang/<code>")
+def set_lang(code: str):
+    code = "en" if code == "en" else "ru"
+    nxt = request.args.get("next") or request.referrer or url_for("home")
+    # только относительные / локальные редиректы
+    if not nxt.startswith("/") and "127.0.0.1" not in nxt and "localhost" not in nxt:
+        if "vi1wer.github.io" not in nxt:
+            nxt = url_for("home")
+    resp = make_response(redirect(nxt))
+    resp.set_cookie("gtos_lang", code, max_age=365 * 24 * 3600, samesite="Lax")
+    return resp
 
 RELEASES = [
     {
@@ -333,6 +388,8 @@ CHANGELOG = [
         "changes": [
             "Сайт и GitHub: превью при шаринге (Open Graph), sitemap/robots, Discussions, шаблоны issues — проще найти и обсудить GT/OS",
             "Описание репозитория на английском; убран топик opensource (лицензия оболочки — all rights reserved, чтобы не вводить в заблуждение)",
+            "Язык сайта: русский или английский рендерится на сервере (Jinja), без JS-словарей; выбор по языку браузера и кнопкам RU/EN",
+            "Оболочка GT/OS сама выбирает русский или английский по языку системы (можно переключить)",
             "Иконки: GT Document Viewer снова PDF‑лист (не фавикон docs.org); Maps — OpenStreetMap; VS Code — нормальный логотип; убран опасный fallback id.org",
             "Пуск: меню питания (Перезагрузка / Выключить) снова нажимается — раньше всплывало поверх сетки приложений и клики проходили сквозь него",
             "Скачать: размер ISO от 1000 МБ и выше показывается в гигабайтах (например 1,0 ГБ вместо 1022,7 МБ)",
@@ -903,7 +960,7 @@ def home():
     return render_template(
         "index-new.html",
         page="home",
-        title="GT/OS — официальный сайт",
+        title=("GT/OS — official site" if getattr(g, "lang", "ru") == "en" else "GT/OS — официальный сайт"),
         release=current_release(),
         iso=current_release(),
         releases=all_releases(),
@@ -928,7 +985,7 @@ def product():
     return render_template(
         "product.html",
         page="product",
-        title="GT/OS — продукт",
+        title=("GT/OS — product" if getattr(g, "lang", "ru") == "en" else "GT/OS — продукт"),
         release=current_release(),
     )
 
@@ -940,7 +997,7 @@ def download():
     return render_template(
         "download.html",
         page="download",
-        title="Скачать GT/OS",
+        title=("Download GT/OS" if getattr(g, "lang", "ru") == "en" else "Скачать GT/OS"),
         release=current,
         releases=releases,
         archives=archives(),

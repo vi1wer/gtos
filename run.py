@@ -148,7 +148,32 @@ def main() -> int:
     accel_args, accel_label = pick_accel(qemu)
     gpu_args, gpu_label, virgl = pick_display_gpu()
 
+    # Язык UI гостя = язык хоста, пока пользователь сам не сохранит другой
+    host_lang = "en"
+    try:
+        loc = (os.environ.get("LANG") or os.environ.get("LC_ALL") or "").lower()
+        if loc.startswith("ru"):
+            host_lang = "ru"
+        else:
+            import locale as _locale
+
+            for cand in (
+                _locale.getlocale()[0] if _locale.getlocale() else None,
+                getattr(_locale, "getdefaultlocale", lambda: (None,))()[0],
+            ):
+                if cand and str(cand).lower().startswith("ru"):
+                    host_lang = "ru"
+                    break
+            if host_lang == "en" and sys.platform == "win32":
+                import ctypes
+
+                if (ctypes.windll.kernel32.GetUserDefaultUILanguage() & 0x3FF) == 0x19:
+                    host_lang = "ru"
+    except Exception:
+        host_lang = "ru" if sys.platform == "win32" else "en"
+
     append = "console=tty0 console=ttyS0,115200 rdinit=/init quiet loglevel=2 video=1920x1080"
+    append += f" gtos.lang={host_lang}"
     # noapic оставляем только для TCG (на WHPX мешает)
     if accel_label == "TCG":
         append += " noapic"

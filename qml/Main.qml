@@ -39,6 +39,9 @@ Window {
     property int zseq: 10
     // раскладка: ru/en — X11 setxkbmap + запасной remap в полях
     property string inputLang: "ru"
+    // язык интерфейса оболочки (отдельно от раскладки): ru / en
+    property string uiLang: "ru"
+    readonly property bool uiEn: uiLang !== "ru"
     property bool langMenuOpen: false
     property bool langOsdOpen: false
     property bool xkbReady: false
@@ -634,12 +637,24 @@ Window {
     property string installSizeText: "…"
     property string installNeedText: "…"
 
-    readonly property var months: ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+    readonly property var monthsRu: ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+    readonly property var monthsEn: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    readonly property var months: uiEn ? monthsEn : monthsRu
 
-    readonly property var weekdaysShort: ["вс", "пн", "вт", "ср", "чт", "пт", "сб"]
-    readonly property var monthsShort: ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"]
+    readonly property var weekdaysShortRu: ["вс", "пн", "вт", "ср", "чт", "пт", "сб"]
+    readonly property var weekdaysShortEn: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    readonly property var weekdaysShort: uiEn ? weekdaysShortEn : weekdaysShortRu
+    readonly property var monthsShortRu: ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"]
+    readonly property var monthsShortEn: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    readonly property var monthsShort: uiEn ? monthsShortEn : monthsShortRu
+
+    function tr(ruText, enText) {
+        return uiEn ? (enText !== undefined ? enText : ruText) : ruText
+    }
 
     function dateLine() {
+        if (uiEn)
+            return months[now.getMonth()] + " " + now.getDate() + ", " + now.getFullYear()
         return now.getDate() + " " + months[now.getMonth()] + "  " + now.getFullYear() + " года"
     }
 
@@ -707,7 +722,7 @@ Window {
         settingsSection = sec || "home"
         if (sec === "updates" && updateStatus.indexOf("GT/OS " + osVersion) !== 0)
             updateStatus = "GT/OS " + osVersion + " · готово к проверке"
-        launch("settings", "Параметры")
+        launch("settings", trAppName("settings", "Параметры"))
         // Тяжёлые опросы — после открытия окна, иначе весь UI встаёт
         if (sec === "storage")
             settingsHeavySoon.kind = "storage"
@@ -784,7 +799,7 @@ Window {
                 windows.setProperty(i, "hidden", false)
                 windows.setProperty(i, "z", ++zseq)
                 showDesktopActive = false
-                if (appId === "settings" && title === "Параметры")
+                if (appId === "settings" && (title === "Параметры" || title === "Settings" || title === trAppName("settings", "Параметры")))
                     windows.setProperty(i, "z", zseq)
                 if (appId === "control")
                     controlRefreshSoon.restart()
@@ -1147,26 +1162,26 @@ Window {
 
     function allLauncherApps() {
         var out = [
-            { id: "browser", name: "Браузер", kind: "browser", color: "#3d7dd6", cats: ["internet"] },
-            { id: "files", name: "Файлы", kind: "files", color: "#3d6b4a", cats: ["office", "tools"] },
-            { id: "store", name: "Магазин", kind: "store", color: "#2563eb", cats: ["internet", "tools"] },
-            { id: "music", name: "Медиаплеер", kind: "music", color: "#b83280", cats: ["media"] },
-            { id: "video", name: "Медиаплеер", kind: "video", color: "#6a3ad8", cats: ["media"] },
-            { id: "photos", name: "Галерея", kind: "photos", color: "#0ea5e9", cats: ["media"] },
-            { id: "weather", name: "Погода", kind: "weather", color: "#38bdf8", cats: ["tools", "internet"] },
-            { id: "docs", name: "GT Document Viewer", kind: "pdf", color: "#dc2626", cats: ["office", "tools"] },
-            { id: "draw", name: "Графика", kind: "draw", color: "#5c54c4", cats: ["media"] },
-            { id: "notes", name: "Блокнот", kind: "notes", color: "#c9a227", cats: ["office"] },
-            { id: "mail", name: "Почта", kind: "mail", color: "#5b8fa8", cats: ["internet", "office"] },
-            { id: "term", name: "Терминал", kind: "term", color: "#1f6a3c", cats: ["system", "tools"] },
-            { id: "settings", name: "Параметры", kind: "settings", color: "#4a5560", cats: ["system"] },
-            { id: "calc", name: "Калькулятор", kind: "calc", color: "#3b78e6", cats: ["tools", "office"] },
-            { id: "cal", name: "Календарь", kind: "cal", color: "#4a7c59", cats: ["office"] },
-            { id: "monitor", name: "Диспетчер", kind: "monitor", color: "#0ea5e9", cats: ["system"] },
-            { id: "control", name: "Контрольный центр", kind: "control", color: "#546e7a", cats: ["system", "tools"] },
-            { id: "archive", name: "GT Archive Manager", kind: "files", color: "#f59e0b", cats: ["tools", "office"] },
-            { id: "fonts", name: "GT Font Manager", kind: "notes", color: "#a855f7", cats: ["tools"] },
-            { id: "install", name: "Установка", kind: "install", color: "#0f766e", cats: ["system"] }
+            { id: "browser", name: trAppName("browser", "Браузер"), kind: "browser", color: "#3d7dd6", cats: ["internet"] },
+            { id: "files", name: trAppName("files", "Файлы"), kind: "files", color: "#3d6b4a", cats: ["office", "tools"] },
+            { id: "store", name: trAppName("store", "Магазин"), kind: "store", color: "#2563eb", cats: ["internet", "tools"] },
+            { id: "music", name: trAppName("music", "Медиаплеер"), kind: "music", color: "#b83280", cats: ["media"] },
+            { id: "video", name: trAppName("video", "Медиаплеер"), kind: "video", color: "#6a3ad8", cats: ["media"] },
+            { id: "photos", name: trAppName("photos", "Галерея"), kind: "photos", color: "#0ea5e9", cats: ["media"] },
+            { id: "weather", name: trAppName("weather", "Погода"), kind: "weather", color: "#38bdf8", cats: ["tools", "internet"] },
+            { id: "docs", name: trAppName("docs", "GT Document Viewer"), kind: "pdf", color: "#dc2626", cats: ["office", "tools"] },
+            { id: "draw", name: trAppName("draw", "Графика"), kind: "draw", color: "#5c54c4", cats: ["media"] },
+            { id: "notes", name: trAppName("notes", "Блокнот"), kind: "notes", color: "#c9a227", cats: ["office"] },
+            { id: "mail", name: trAppName("mail", "Почта"), kind: "mail", color: "#5b8fa8", cats: ["internet", "office"] },
+            { id: "term", name: trAppName("term", "Терминал"), kind: "term", color: "#1f6a3c", cats: ["system", "tools"] },
+            { id: "settings", name: trAppName("settings", "Параметры"), kind: "settings", color: "#4a5560", cats: ["system"] },
+            { id: "calc", name: trAppName("calc", "Калькулятор"), kind: "calc", color: "#3b78e6", cats: ["tools", "office"] },
+            { id: "cal", name: trAppName("cal", "Календарь"), kind: "cal", color: "#4a7c59", cats: ["office"] },
+            { id: "monitor", name: trAppName("monitor", "Диспетчер"), kind: "monitor", color: "#0ea5e9", cats: ["system"] },
+            { id: "control", name: trAppName("control", "Контрольный центр"), kind: "control", color: "#546e7a", cats: ["system", "tools"] },
+            { id: "archive", name: trAppName("archive", "GT Archive Manager"), kind: "files", color: "#f59e0b", cats: ["tools", "office"] },
+            { id: "fonts", name: trAppName("fonts", "GT Font Manager"), kind: "notes", color: "#a855f7", cats: ["tools"] },
+            { id: "install", name: trAppName("install", "Установка"), kind: "install", color: "#0f766e", cats: ["system"] }
         ]
         var seen = {}
         for (var i = 0; i < out.length; ++i)
@@ -1633,7 +1648,7 @@ Window {
         if (!item)
             return
         if (item.app === "settings") {
-            launch("settings", "Параметры")
+            launch("settings", trAppName("settings", "Параметры"))
             return
         }
         if (item.path === "thispc") {
@@ -2013,7 +2028,7 @@ Window {
         if (ow === "cal") { launch("cal", "Календарь"); return }
         if (ow === "mail") { launch("mail", "Почта"); return }
         if (ow === "weather") { launch("weather", "Погода"); return }
-        if (ow === "settings") { launch("settings", "Параметры"); return }
+        if (ow === "settings") { launch("settings", trAppName("settings", "Параметры")); return }
         if (ow === "control") { launch("control", "Контрольный центр"); return }
         if (ow === "monitor") { launch("monitor", "Диспетчер"); return }
         if (ow === "store") { launch("store", "Магазин"); return }
@@ -3041,7 +3056,12 @@ Window {
         saveDesktop()
         // умный док: если часто открывают незакреплённое в этот час
         if (pinnedApps.indexOf(appId) < 0 && log[key] >= 3 && !dockSuggestVisible) {
-            var names = { files: "Файлы", browser: "Браузер", notes: "Заметки", term: "Терминал", settings: "Параметры", mail: "Почту", store: "Магазин", calc: "Калькулятор" }
+            var names = {
+                files: trAppName("files", "Файлы"), browser: trAppName("browser", "Браузер"),
+                notes: trAppName("notes", "Заметки"), term: trAppName("term", "Терминал"),
+                settings: trAppName("settings", "Параметры"), mail: trAppName("mail", "Почту"),
+                store: trAppName("store", "Магазин"), calc: trAppName("calc", "Калькулятор")
+            }
             dockSuggestApp = appId
             dockSuggest = "Вы часто открываете «" + (names[appId] || appId) + "» около " + hour + ":00 — закрепить в доке?"
             dockSuggestVisible = true
@@ -4290,8 +4310,69 @@ Window {
         if (raw === "en" || raw === "ru")
             inputLang = raw
         else
-            inputLang = "ru"
+            inputLang = uiLang === "en" ? "en" : "ru"
         applyInputLang()
+    }
+
+    function applyUiLang() {
+        var lang = (uiLang === "en") ? "en" : "ru"
+        uiLang = lang
+        sys.writeFile("/var/lib/gtos/ui-lang", lang + "\n")
+        if (installLang !== lang)
+            installLang = lang
+    }
+
+    function loadUiLang() {
+        var raw = sys.readFile("/var/lib/gtos/ui-lang").trim()
+        if (raw === "en" || raw === "ru") {
+            uiLang = raw
+            installLang = raw
+            return
+        }
+        var installed = sys.readFile("/var/lib/gtos/lang").trim()
+        if (installed === "en" || installed === "ru") {
+            uiLang = installed
+            installLang = installed
+            sys.writeFile("/var/lib/gtos/ui-lang", uiLang + "\n")
+            return
+        }
+        var cmd = sys.readFile("/proc/cmdline")
+        if (cmd.indexOf("gtos.lang=en") >= 0) {
+            uiLang = "en"
+            installLang = "en"
+            sys.writeFile("/var/lib/gtos/ui-lang", "en\n")
+            return
+        }
+        if (cmd.indexOf("gtos.lang=ru") >= 0) {
+            uiLang = "ru"
+            installLang = "ru"
+            sys.writeFile("/var/lib/gtos/ui-lang", "ru\n")
+            return
+        }
+        var sysLang = "ru"
+        try {
+            if (typeof sys.systemUiLang === "function")
+                sysLang = String(sys.systemUiLang()).trim()
+            else if (sys.systemUiLang !== undefined)
+                sysLang = String(sys.systemUiLang).trim()
+        } catch (e) { sysLang = "ru" }
+        uiLang = (sysLang === "en") ? "en" : "ru"
+        installLang = uiLang
+        sys.writeFile("/var/lib/gtos/ui-lang", uiLang + "\n")
+    }
+
+    function trAppName(id, ruName) {
+        if (!uiEn)
+            return ruName
+        var en = {
+            browser: "Browser", files: "Files", store: "Store", music: "Media Player",
+            video: "Media Player", photos: "Gallery", weather: "Weather",
+            docs: "GT Document Viewer", draw: "Draw", notes: "Notepad", mail: "Mail",
+            term: "Terminal", settings: "Settings", calc: "Calculator", cal: "Calendar",
+            monitor: "Task Manager", control: "Control Center", archive: "GT Archive Manager",
+            fonts: "GT Font Manager", install: "Install GT/OS"
+        }
+        return en[id] || ruName
     }
 
     function mapRuKey(event) {
@@ -6585,7 +6666,7 @@ Window {
                 showPropsFor(ctxTargetPath, selectedName, ctxTargetDir)
             }
         }
-        else if (action === "settings") launch("settings", "Параметры")
+        else if (action === "settings") launch("settings", trAppName("settings", "Параметры"))
         else if (action === "controlcenter") {
             launch("control", "Контрольный центр")
             refreshControlCenter()
@@ -6648,7 +6729,7 @@ Window {
                 notify("Рабочий стол", "Скопировано: " + copyItem.label, "ok")
             }
         }
-        else if (action === "wallpaper") { settingsSection = "personalize"; launch("settings", "Параметры") }
+        else if (action === "wallpaper") { settingsSection = "personalize"; launch("settings", trAppName("settings", "Параметры")) }
         else if (action === "shot") takeScreenshot()
         else if (action === "desk") toggleShowDesktop()
         else if (action === "clip") { clipHistOpen = true }
@@ -7098,7 +7179,7 @@ Window {
         } else if (id === "settings") {
             closeSecureDesk()
             settingsSection = "accounts"
-            launch("settings", "Параметры")
+            launch("settings", trAppName("settings", "Параметры"))
         } else if (id === "safeboot") {
             rebootToSafeMode()
         } else if (id === "reboot") {
@@ -7115,11 +7196,11 @@ Window {
         } else if (id === "network") {
             closeSecureDesk()
             settingsSection = "network"
-            launch("settings", "Параметры")
+            launch("settings", trAppName("settings", "Параметры"))
         } else if (id === "a11y") {
             closeSecureDesk()
             settingsSection = "system"
-            launch("settings", "Параметры")
+            launch("settings", trAppName("settings", "Параметры"))
         }
     }
 
@@ -12326,6 +12407,7 @@ Window {
         loadOsUsers()
         loadUpdateChannel()
         loadCalNotes()
+        loadUiLang()
         loadInputLang()
         applySystemVolume()
         lidPollTimer.start()
@@ -12794,7 +12876,7 @@ Window {
                     anchors.margins: 12
                     spacing: 6
                     Text {
-                        text: "Раскладка клавиатуры"
+                        text: root.tr("Раскладка клавиатуры", "Keyboard layout")
                         color: "#ffffff"
                         font.pixelSize: 14
                         font.family: root.uiFontBold
@@ -13298,7 +13380,7 @@ Window {
                     width: parent.width - 36
                     spacing: 2
                     Text {
-                        text: "Рабочие пространства"
+                        text: root.tr("Рабочие пространства", "Workspaces")
                         color: "#e8eef2"
                         font.pixelSize: 15
                         font.bold: true
@@ -13503,7 +13585,7 @@ Window {
                                 }
                                 Text {
                                     anchors.horizontalCenter: parent.horizontalCenter
-                                    text: "Новый стол"
+                                    text: root.tr("Новый стол", "New desk")
                                     color: "#c5d0d8"
                                     font.pixelSize: 12
                                     font.family: root.uiFont
@@ -13553,7 +13635,7 @@ Window {
                     color: addWsBtnH.containsMouse ? Qt.lighter(root.accentColor, 1.08) : root.accentColor
                     Text {
                         anchors.centerIn: parent
-                        text: "Создать"
+                        text: root.tr("Создать", "Create")
                         color: "#06210f"
                         font.pixelSize: 12
                         font.bold: true
@@ -13736,7 +13818,7 @@ Window {
             Row {
                 width: parent.width
                 Text {
-                    text: "Быстрые настройки"
+                    text: root.tr("Быстрые настройки", "Quick settings")
                     color: "#f4f7f8"
                     font.pixelSize: 16
                     font.family: root.uiFontBold
@@ -13753,7 +13835,7 @@ Window {
                     Text {
                         id: settTxt
                         anchors.centerIn: parent
-                        text: "Параметры"
+                        text: root.tr("Параметры", "Settings")
                         color: root.accentColor
                         font.pixelSize: 12
                         font.family: root.uiFont
@@ -14119,7 +14201,7 @@ Window {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: 1
                         Text {
-                            text: "Сеть и Интернет"
+                            text: root.tr("Сеть и Интернет", "Network & Internet")
                             color: "#f4f7f8"
                             font.pixelSize: 15
                             font.family: root.uiFontBold
@@ -14296,7 +14378,7 @@ Window {
                         color: root.accentColor
                         Text {
                             anchors.centerIn: parent
-                            text: "Подключить"
+                            text: root.tr("Подключить", "Connect")
                             color: "#06210f"
                             font.pixelSize: 13
                             font.family: root.uiFontBold
@@ -14317,7 +14399,7 @@ Window {
                     border.color: "#243038"
                     Text {
                         anchors.centerIn: parent
-                        text: "Все настройки сети"
+                        text: root.tr("Все настройки сети", "All network settings")
                         color: "#c5d0d8"
                         font.pixelSize: 12
                         font.family: root.uiFont
@@ -14486,7 +14568,7 @@ Rectangle {
                             }
                             MouseArea {
                                 id: setSideH; anchors.fill: parent; hoverEnabled: true
-                                onClicked: { root.startOpen = false; root.launch("settings", "Параметры") }
+                                onClicked: { root.startOpen = false; root.launch("settings", root.trAppName("settings", "Параметры")) }
                             }
                         }
                     }
@@ -14568,7 +14650,7 @@ Rectangle {
                             spacing: 14
 
                             Text {
-                                text: "Часто используемое"
+                                text: root.tr("Часто используемое", "Frequently used")
                                 color: "#ffffff"
                                 font.pixelSize: 15
                                 font.family: root.uiFontBold
@@ -14624,7 +14706,7 @@ Rectangle {
 
                             Text {
                                 topPadding: 6
-                                text: "Недавно установленное"
+                                text: root.tr("Недавно установленное", "Recently installed")
                                 color: "#ffffff"
                                 font.pixelSize: 15
                                 font.family: root.uiFontBold
@@ -14726,13 +14808,13 @@ Rectangle {
                             Rectangle {
                                 width: parent.width; height: 36; radius: 8
                                 color: pReb.containsMouse ? "#3be18222" : "transparent"
-                                Text { anchors.left: parent.left; anchors.leftMargin: 12; anchors.verticalCenter: parent.verticalCenter; text: "Перезагрузка"; color: "#e8eef2"; font.pixelSize: 13; font.family: root.uiFont }
+                                Text { anchors.left: parent.left; anchors.leftMargin: 12; anchors.verticalCenter: parent.verticalCenter; text: root.tr("Перезагрузка", "Restart"); color: "#e8eef2"; font.pixelSize: 13; font.family: root.uiFont }
                                 MouseArea { id: pReb; anchors.fill: parent; hoverEnabled: true; onClicked: { launcher.powerMenu = false; root.startOpen = false; root.powerAction("reboot") } }
                             }
                             Rectangle {
                                 width: parent.width; height: 36; radius: 8
                                 color: pOff.containsMouse ? "#7f1d1d" : "transparent"
-                                Text { anchors.left: parent.left; anchors.leftMargin: 12; anchors.verticalCenter: parent.verticalCenter; text: "Выключить"; color: "#fecaca"; font.pixelSize: 13; font.family: root.uiFont }
+                                Text { anchors.left: parent.left; anchors.leftMargin: 12; anchors.verticalCenter: parent.verticalCenter; text: root.tr("Выключить", "Shut down"); color: "#fecaca"; font.pixelSize: 13; font.family: root.uiFont }
                                 MouseArea { id: pOff; anchors.fill: parent; hoverEnabled: true; onClicked: { launcher.powerMenu = false; root.startOpen = false; root.powerAction("off") } }
                             }
                         }
@@ -14789,7 +14871,7 @@ Rectangle {
                     Text {
                         anchors.left: parent.left; anchors.leftMargin: 38
                         anchors.verticalCenter: parent.verticalCenter
-                        text: "Поиск"
+                        text: root.tr("Поиск", "Search")
                         color: "#6b7785"; font.pixelSize: 14; font.family: root.uiFont
                         visible: search.text.length === 0 && !search.activeFocus
                     }
@@ -14859,7 +14941,7 @@ Rectangle {
     }
 
 
-    Text { id: appsLabel; visible: false; text: "Приложения"; font.family: root.uiFont; font.pixelSize: 14; font.bold: true }
+    Text { id: appsLabel; visible: false; text: root.tr("Приложения", "Apps"); font.family: root.uiFont; font.pixelSize: 14; font.bold: true }
 
     Repeater {
         model: windows
@@ -15566,7 +15648,7 @@ Rectangle {
                     width: parent.width - 220
                     spacing: 4
                     Text {
-                        text: "Умный док"
+                        text: root.tr("Умный док", "Smart dock")
                         color: root.accentColor
                         font.pixelSize: 11
                         font.family: root.uiFontBold
@@ -15587,7 +15669,7 @@ Rectangle {
                     spacing: 8
                     Rectangle {
                         width: 108; height: 34; radius: 10; color: root.accentColor
-                        Text { anchors.centerIn: parent; text: "Закрепить"; color: "#06210f"; font.family: root.uiFontBold; font.pixelSize: 12 }
+                        Text { anchors.centerIn: parent; text: root.tr("Закрепить", "Pin"); color: "#06210f"; font.family: root.uiFontBold; font.pixelSize: 12 }
                         MouseArea { anchors.fill: parent; onClicked: root.acceptDockSuggest() }
                     }
                     Rectangle {
@@ -15666,7 +15748,7 @@ Rectangle {
                     Text {
                         id: startTip
                         anchors.centerIn: parent
-                        text: "Меню Пуск"
+                        text: root.tr("Меню Пуск", "Start menu")
                         color: "#e8eef2"
                         font.pixelSize: 11
                         font.family: root.uiFont
@@ -16176,7 +16258,7 @@ Rectangle {
                     Text {
                         id: deskTip
                         anchors.centerIn: parent
-                        text: "Рабочие пространства"
+                        text: root.tr("Рабочие пространства", "Workspaces")
                         color: "#e8eef2"
                         font.pixelSize: 11
                         font.family: root.uiFont
@@ -16750,7 +16832,7 @@ Rectangle {
                     width: parent.width - 160
                     spacing: 2
                     Text {
-                        text: "Уведомления"
+                        text: root.tr("Уведомления", "Notifications")
                         color: "#f4f7f8"
                         font.pixelSize: 17
                         font.family: root.uiFontBold
@@ -16776,7 +16858,7 @@ Rectangle {
                     opacity: root.notifyHistory.length ? 1 : 0.4
                     Text {
                         anchors.centerIn: parent
-                        text: "Очистить"
+                        text: root.tr("Очистить", "Clear")
                         color: "#d7e0e6"
                         font.pixelSize: 12
                         font.family: root.uiFont
@@ -16990,7 +17072,7 @@ Rectangle {
                             Text {
                                 width: parent.width
                                 horizontalAlignment: Text.AlignHCenter
-                                text: "Всё спокойно"
+                                text: root.tr("Всё спокойно", "All quiet")
                                 color: "#e8eef2"
                                 font.pixelSize: 16
                                 font.family: root.uiFontBold
@@ -16999,7 +17081,8 @@ Rectangle {
                                 width: parent.width
                                 horizontalAlignment: Text.AlignHCenter
                                 wrapMode: Text.WordWrap
-                                text: "Новые сообщения о системе, сети и приложениях появятся здесь"
+                                text: root.tr("Новые сообщения о системе, сети и приложениях появятся здесь",
+                                              "New messages about system, network and apps will show up here")
                                 color: "#7e8b96"
                                 font.pixelSize: 13
                                 font.family: root.uiFont
@@ -17009,7 +17092,7 @@ Rectangle {
 
                     Text {
                         visible: root.notifications.length > 0
-                        text: "Сейчас"
+                        text: root.tr("Сейчас", "Now")
                         color: root.accentColor
                         font.pixelSize: 11
                         font.family: root.uiFontBold
@@ -17235,16 +17318,16 @@ Rectangle {
                 Text {
                     width: parent.width
                     horizontalAlignment: Text.AlignHCenter
-                    text: root.setupStep === 0 ? "Создание пользователя"
-                        : (root.setupStep === 1 ? "Язык и раскладка"
-                        : (root.setupStep === 2 ? "Сеть" : "Почти готово"))
+                    text: root.setupStep === 0 ? root.tr("Создание пользователя", "Create your account")
+                        : (root.setupStep === 1 ? root.tr("Язык и раскладка", "Language & keyboard")
+                        : (root.setupStep === 2 ? root.tr("Сеть", "Network") : root.tr("Почти готово", "Almost done")))
                     color: "#f4f7f8"
                     font.pixelSize: 24; font.bold: true; font.family: root.uiFont
                 }
                 Text {
                     width: parent.width
                     horizontalAlignment: Text.AlignHCenter
-                    text: "Шаг " + (root.setupStep + 1) + " из 4 · GT/OS " + root.osVersion
+                    text: root.tr("Шаг ", "Step ") + (root.setupStep + 1) + root.tr(" из 4 · GT/OS ", " of 4 · GT/OS ") + root.osVersion
                     color: "#6b7785"; font.pixelSize: 12
                 }
                 Text {
@@ -17252,12 +17335,16 @@ Rectangle {
                     horizontalAlignment: Text.AlignHCenter
                     wrapMode: Text.WordWrap
                     text: root.setupStep === 0
-                          ? "Укажите имя и при желании пароль — данные сохранятся на постоянном томе."
+                          ? root.tr("Укажите имя и при желании пароль — данные сохранятся на постоянном томе.",
+                                    "Enter a display name and optional password — saved on the persistent volume.")
                           : (root.setupStep === 1
-                             ? "Выберите раскладку клавиатуры. Позже смените через Win+Пробел или Ctrl+Пробел."
+                             ? root.tr("Выберите язык интерфейса и раскладку. Раскладку позже смените через Win+Пробел.",
+                                       "Choose UI language and keyboard layout. Switch layout later with Win+Space.")
                              : (root.setupStep === 2
-                                ? "Подключите сеть: Ethernet поднимается сам, Wi‑Fi — из быстрых настроек."
-                                : "Включите бэкапы по желанию. Обновления можно проверить сразу после входа."))
+                                ? root.tr("Подключите сеть: Ethernet поднимается сам, Wi‑Fi — из быстрых настроек.",
+                                          "Connect to a network: Ethernet comes up automatically; Wi‑Fi is in Quick Settings.")
+                                : root.tr("Включите бэкапы по желанию. Обновления можно проверить сразу после входа.",
+                                          "Optional backups. You can check for updates right after sign-in.")))
                     color: "#9aa7b2"
                     font.pixelSize: 13; font.family: root.uiFont
                 }
@@ -17311,21 +17398,25 @@ Rectangle {
                     }
                 }
 
-                // step 1 — language
+                // step 1 — language (UI + keyboard)
                 Column {
                     width: parent.width
                     spacing: 8
                     visible: root.setupStep === 1
+                    Text {
+                        text: root.tr("Язык интерфейса и раскладка", "UI language & keyboard")
+                        color: "#7a8a98"; font.pixelSize: 12
+                    }
                     Repeater {
                         model: [
-                            { id: "ru", title: "Русский", sub: "РУС" },
-                            { id: "en", title: "English (US)", sub: "ENG" }
+                            { id: "ru", title: "Русский", sub: "РУС · UI + keyboard" },
+                            { id: "en", title: "English (US)", sub: "ENG · UI + keyboard" }
                         ]
                         delegate: Rectangle {
                             width: parent.width; height: 52; radius: 12
-                            color: root.inputLang === modelData.id ? "#1a2a24" : "#0c1216"
+                            color: root.uiLang === modelData.id ? "#1a2a24" : "#0c1216"
                             border.width: 1
-                            border.color: root.inputLang === modelData.id ? root.accentColor : "#2a3842"
+                            border.color: root.uiLang === modelData.id ? root.accentColor : "#2a3842"
                             Column {
                                 anchors.left: parent.left; anchors.leftMargin: 14
                                 anchors.verticalCenter: parent.verticalCenter; spacing: 2
@@ -17334,7 +17425,12 @@ Rectangle {
                             }
                             MouseArea {
                                 anchors.fill: parent
-                                onClicked: { root.inputLang = modelData.id; root.applyInputLang() }
+                                onClicked: {
+                                    root.uiLang = modelData.id
+                                    root.applyUiLang()
+                                    root.inputLang = modelData.id
+                                    root.applyInputLang()
+                                }
                             }
                         }
                     }
@@ -17737,7 +17833,7 @@ Rectangle {
             spacing: 4
             opacity: Math.min(1, ucv.appear * 1.4)
             Text {
-                text: "Центр обновлений"
+                        text: root.tr("Центр обновлений", "Update Center")
                 color: "#ffffff"
                 font.pixelSize: 26
                 font.family: root.uiFontBold
@@ -36569,7 +36665,7 @@ Rectangle {
     Shortcut { sequence: "Ctrl+Meta+D"; onActivated: root.toggleShowDesktop() }
     Shortcut { sequence: "Meta+L"; onActivated: root.lockSession() }
     Shortcut { sequence: "Meta+E"; onActivated: root.launch("files", "Файлы") }
-    Shortcut { sequence: "Meta+I"; onActivated: { root.settingsSection = "home"; root.launch("settings", "Параметры") } }
+    Shortcut { sequence: "Meta+I"; onActivated: { root.settingsSection = "home"; root.launch("settings", root.trAppName("settings", "Параметры")) } }
     Shortcut { sequence: "Meta+V"; onActivated: { root.clipHistOpen = !root.clipHistOpen; root.quickOpen = false } }
     Shortcut { sequence: "Meta+S"; onActivated: root.openGtSearch() }
     Shortcut { sequence: "Alt+Space"; onActivated: root.openGtCommand() }
