@@ -3,61 +3,70 @@
 <section class="dev">
   <header class="dev-hero">
     <p class="dev-brand">GT/OS</p>
-    <h1>Мастерская</h1>
+    <h1>{{ 'Workshop' if en else 'Мастерская' }}</h1>
+    {% if en %}
+    <p class="dev-lead">Source tree first — then build and QEMU. The install ISO is on <a href="{{ url_for('download') }}">Download</a>.</p>
+    {% else %}
     <p class="dev-lead">Сначала дерево исходников — потом сборка и QEMU. ISO для установки на ПК — на <a href="{{ url_for('download') }}">Скачать</a>.</p>
+    {% endif %}
   </header>
 
   <div class="dev-body">
     <section class="dev-block">
-      <h2>1. Исходники</h2>
+      <h2>{{ '1. Sources' if en else '1. Исходники' }}</h2>
       {% if source.ready %}
       <p class="dev-get">
-        <a class="dev-btn" href="{{ url_for('download_file', name=source.filename) }}">Скачать GTOS-source.zip</a>
+        <a class="dev-btn" href="{{ url_for('download_file', name=source.filename) }}">{{ 'Download GTOS-source.zip' if en else 'Скачать GTOS-source.zip' }}</a>
         <span>{{ source.size_label }}</span>
       </p>
       {% else %}
-      <p>Архив исходников ещё не собран на этом сервере (<code>python pack_source.py</code>).</p>
+      <p>{{ 'Source archive is not built on this server yet' if en else 'Архив исходников ещё не собран на этом сервере' }} (<code>python pack_source.py</code>).</p>
       {% endif %}
-      <pre class="dev-code"># распакуйте архив и зайдите в каталог
-cd GTOS</pre>
+      <pre class="dev-code">{% if en %}# unpack the archive and enter the folder
+cd GTOS{% else %}# распакуйте архив и зайдите в каталог
+cd GTOS{% endif %}</pre>
     </section>
 
     <section class="dev-block">
-      <h2>2. Сборка</h2>
-      <p>Нужны Python 3 и сеть (первая сборка тянет пакеты Alpine). Затем:</p>
+      <h2>{{ '2. Build' if en else '2. Сборка' }}</h2>
+      <p>{{ 'You need Python 3 and a network (the first build pulls Alpine packages). Then:' if en else 'Нужны Python 3 и сеть (первая сборка тянет пакеты Alpine). Затем:' }}</p>
       <pre class="dev-code">python build.py
-python refresh_ui.py          # только QML / сессия
+python refresh_ui.py          # QML / session only
 python make_iso.py --version {{ release.id }}</pre>
     </section>
 
     <section class="dev-block">
       <h2>3. QEMU</h2>
       <pre class="dev-code">python run.py</pre>
+      {% if en %}
+      <p>Starts GTK 1920×1080, networking and disk <code>out/gtos-data.qcow2</code>. Needs <code>qemu-system-x86_64</code>.</p>
+      {% else %}
       <p>Поднимает GTK 1920×1080, сеть и диск <code>out/gtos-data.qcow2</code>. Нужен <code>qemu-system-x86_64</code>.</p>
+      {% endif %}
     </section>
 
-    <section class="dev-facts" aria-label="Ресурсы QEMU">
+    <section class="dev-facts" aria-label="{{ 'QEMU resources' if en else 'Ресурсы QEMU' }}">
       <div>
-        <strong>10 ГБ</strong>
-        <span>ОЗУ</span>
+        <strong>10 GB</strong>
+        <span>{{ 'RAM' if en else 'ОЗУ' }}</span>
       </div>
       <div>
-        <strong>16 ГБ</strong>
-        <span>диск данных</span>
+        <strong>16 GB</strong>
+        <span>{{ 'data disk' if en else 'диск данных' }}</span>
       </div>
       <div>
-        <strong>РУС / ENG</strong>
-        <span>X11 · Win+Пробел</span>
+        <strong>RU / ENG</strong>
+        <span>X11 · Win+Space</span>
       </div>
     </section>
 
     <section class="dev-block">
-      <h2>Карта дерева</h2>
+      <h2>{{ 'Tree map' if en else 'Карта дерева' }}</h2>
       <dl class="dev-paths">
-        <div><dt>Оболочка</dt><dd><code>qml/Main.qml</code></dd></div>
-        <div><dt>Сессия</dt><dd><code>build.py</code></dd></div>
-        <div><dt>Сайт</dt><dd><code>website/app.py</code> · :5050</dd></div>
-        <div><dt>Диск QEMU</dt><dd><code>out/gtos-data.qcow2</code></dd></div>
+        <div><dt>{{ 'Shell' if en else 'Оболочка' }}</dt><dd><code>qml/Main.qml</code></dd></div>
+        <div><dt>{{ 'Session' if en else 'Сессия' }}</dt><dd><code>build.py</code></dd></div>
+        <div><dt>{{ 'Website' if en else 'Сайт' }}</dt><dd><code>website/app.py</code> · :5050</dd></div>
+        <div><dt>{{ 'QEMU disk' if en else 'Диск QEMU' }}</dt><dd><code>out/gtos-data.qcow2</code></dd></div>
       </dl>
     </section>
   </div>

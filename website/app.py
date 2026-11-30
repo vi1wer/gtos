@@ -190,7 +190,8 @@ def clean_text(value: str, max_len: int) -> str:
 def clean_author(value: str) -> str:
     name = re.sub(r"\s+", " ", (value or "").strip())
     name = re.sub(r"[^\w\sА-Яа-яЁё.\-]", "", name, flags=re.UNICODE)
-    return name[:40] or "гость"
+    guest = "guest" if getattr(g, "lang", "ru") == "en" else "гость"
+    return name[:40] or guest
 
 
 def avatar_letter(name: str) -> str:
@@ -206,7 +207,17 @@ def format_when(ts: str) -> str:
     except ValueError:
         return ts
     local = dt.astimezone()
+    if getattr(g, "lang", "ru") == "en":
+        return local.strftime("%Y-%m-%d %H:%M")
     return local.strftime("%d.%m.%Y %H:%M")
+
+
+def _lang() -> str:
+    return getattr(g, "lang", "ru")
+
+
+def _title(en: str, ru: str) -> str:
+    return en if _lang() == "en" else ru
 
 
 app.jinja_env.globals["avatar_letter"] = avatar_letter
@@ -414,6 +425,7 @@ CHANGELOG = [
             "Сайт и GitHub: превью при шаринге (Open Graph), sitemap/robots, Discussions, шаблоны issues — проще найти и обсудить GT/OS",
             "Описание репозитория на английском; убран топик opensource (лицензия оболочки — all rights reserved, чтобы не вводить в заблуждение)",
             "Язык сайта: русский или английский рендерится на сервере (Jinja), без JS-словарей; выбор по языку браузера и кнопкам RU/EN",
+            "Переведены страницы Блог, Сообщество, Изменения, Разработчикам, Поддержка и пункты «Ещё» (Что нового, Советы, Требования, Доступность, Конфиденциальность, О нас)",
             "Оболочка GT/OS сама выбирает русский или английский по языку системы (можно переключить)",
             "Иконки: GT Document Viewer снова PDF‑лист (не фавикон docs.org); Maps — OpenStreetMap; VS Code — нормальный логотип; убран опасный fallback id.org",
             "Пуск: меню питания (Перезагрузка / Выключить) снова нажимается — раньше всплывало поверх сетки приложений и клики проходили сквозь него",
@@ -1036,7 +1048,7 @@ def changelog():
     return render_template(
         "changelog.html",
         page="changelog",
-        title="Список изменений GT/OS",
+        title=_title("GT/OS Changelog", "Список изменений GT/OS"),
         changelog=CHANGELOG,
         release=current_release(),
         promo_image="img/gtos-promo-1.6.2.jpg",
@@ -1049,7 +1061,7 @@ def blog():
     return render_template(
         "blog.html",
         page="blog",
-        title="Блог GT/OS",
+        title=_title("GT/OS Blog", "Блог GT/OS"),
         release=current_release(),
         posts=posts,
         featured=posts[0] if posts else None,
@@ -1064,7 +1076,7 @@ def blog_post(slug: str):
     return render_template(
         "blog_post.html",
         page="blog",
-        title=f"{post['title']} — блог GT/OS",
+        title=_title(f"{post['title']} — GT/OS Blog", f"{post['title']} — блог GT/OS"),
         release=current_release(),
         post=post,
     )
@@ -1081,7 +1093,13 @@ def community():
         author = clean_author(request.form.get("author", ""))
         body = clean_text(request.form.get("body", ""), 4000)
         if len(title) < 4 or len(body) < 8:
-            flash("Тема: минимум 4 символа в заголовке и 8 в тексте.", "error")
+            flash(
+                _title(
+                    "Thread: at least 4 characters in the title and 8 in the body.",
+                    "Тема: минимум 4 символа в заголовке и 8 в тексте.",
+                ),
+                "error",
+            )
             return redirect(url_for("community") + "#new")
         now = utc_now()
         cur = db.execute(
@@ -1089,7 +1107,10 @@ def community():
             (title, author, body, now, now),
         )
         db.commit()
-        flash("Тема опубликована — её видят все.", "ok")
+        flash(
+            _title("Thread published — everyone can see it.", "Тема опубликована — её видят все."),
+            "ok",
+        )
         return redirect(url_for("community_thread", thread_id=cur.lastrowid))
 
     rows = db.execute(
@@ -1103,7 +1124,7 @@ def community():
     return render_template(
         "community.html",
         page="community",
-        title="Сообщество GT/OS",
+        title=_title("GT/OS Community", "Сообщество GT/OS"),
         release=current_release(),
         threads=rows,
     )
@@ -1122,7 +1143,7 @@ def community_thread(thread_id: int):
         author = clean_author(request.form.get("author", ""))
         body = clean_text(request.form.get("body", ""), 4000)
         if len(body) < 2:
-            flash("Напишите текст ответа.", "error")
+            flash(_title("Write a reply.", "Напишите текст ответа."), "error")
             return redirect(url_for("community_thread", thread_id=thread_id) + "#reply")
         now = utc_now()
         db.execute(
@@ -1131,7 +1152,7 @@ def community_thread(thread_id: int):
         )
         db.execute("UPDATE threads SET updated_at = ? WHERE id = ?", (now, thread_id))
         db.commit()
-        flash("Ответ добавлен.", "ok")
+        flash(_title("Reply added.", "Ответ добавлен."), "ok")
         return redirect(url_for("community_thread", thread_id=thread_id) + "#replies")
 
     replies = db.execute(
@@ -1141,7 +1162,10 @@ def community_thread(thread_id: int):
     return render_template(
         "community_thread.html",
         page="community",
-        title=f"{thread['title']} — сообщество GT/OS",
+        title=_title(
+            f"{thread['title']} — GT/OS Community",
+            f"{thread['title']} — сообщество GT/OS",
+        ),
         release=current_release(),
         thread=thread,
         replies=replies,
@@ -1158,7 +1182,7 @@ def about():
     return render_template(
         "about.html",
         page="about",
-        title="О GT/OS",
+        title=_title("About GT/OS", "О GT/OS"),
         release=current_release(),
     )
 
@@ -1168,7 +1192,7 @@ def whats_new():
     return render_template(
         "whats_new.html",
         page="whats-new",
-        title="Что нового в GT/OS",
+        title=_title("What's new in GT/OS", "Что нового в GT/OS"),
         release=current_release(),
     )
 
@@ -1178,7 +1202,7 @@ def tips():
     return render_template(
         "tips.html",
         page="tips",
-        title="Советы GT/OS",
+        title=_title("GT/OS Tips", "Советы GT/OS"),
         release=current_release(),
     )
 
@@ -1188,7 +1212,7 @@ def requirements():
     return render_template(
         "requirements.html",
         page="requirements",
-        title="Системные требования GT/OS",
+        title=_title("GT/OS system requirements", "Системные требования GT/OS"),
         release=current_release(),
     )
 
@@ -1198,7 +1222,7 @@ def privacy():
     return render_template(
         "privacy.html",
         page="privacy",
-        title="Конфиденциальность GT/OS",
+        title=_title("GT/OS Privacy", "Конфиденциальность GT/OS"),
         release=current_release(),
     )
 
@@ -1208,7 +1232,7 @@ def accessibility():
     return render_template(
         "accessibility.html",
         page="accessibility",
-        title="Специальные возможности GT/OS",
+        title=_title("GT/OS Accessibility", "Специальные возможности GT/OS"),
         release=current_release(),
     )
 
@@ -1218,7 +1242,7 @@ def support():
     return render_template(
         "support.html",
         page="support",
-        title="Поддержка GT/OS",
+        title=_title("GT/OS Support", "Поддержка GT/OS"),
         release=current_release(),
     )
 
@@ -1232,7 +1256,9 @@ def source_archive() -> dict:
     return {
         "filename": SOURCE_ZIP,
         "ready": size > 0,
-        "size_label": human_size(size) if size else "ещё не собран",
+        "size_label": human_size(size)
+        if size
+        else ("not built yet" if _lang() == "en" else "ещё не собран"),
         "bytes": size,
     }
 
@@ -1242,7 +1268,7 @@ def developers():
     return render_template(
         "developers.html",
         page="developers",
-        title="Разработчикам GT/OS",
+        title=_title("GT/OS Developers", "Разработчикам GT/OS"),
         release=current_release(),
         source=source_archive(),
     )

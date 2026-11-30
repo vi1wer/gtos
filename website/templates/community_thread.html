@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <div class="comm-page comm-thread-page">
-  <p class="comm-back"><a href="{{ url_for('community') }}">← Все темы</a></p>
+  <p class="comm-back"><a href="{{ url_for('community') }}">{{ '← All threads' if en else '← Все темы' }}</a></p>
 
   {% with messages = get_flashed_messages(with_categories=true) %}
   {% if messages %}
@@ -25,7 +25,7 @@
   </article>
 
   <section class="comm-replies" id="replies">
-    <h2>{{ replies|length }} ответов</h2>
+    <h2>{{ replies|length }} {{ 'replies' if en else 'ответов' }}</h2>
     {% for r in replies %}
     <article class="comm-reply-card reveal" id="r{{ r.id }}">
       <div class="comm-thread-meta">
@@ -38,21 +38,21 @@
       <div class="comm-body">{{ r.body }}</div>
     </article>
     {% else %}
-    <p class="comm-empty">Ответов пока нет — будьте первым.</p>
+    <p class="comm-empty">{{ 'No replies yet — be the first.' if en else 'Ответов пока нет — будьте первым.' }}</p>
     {% endfor %}
   </section>
 
   <section class="comm-reply-form reveal" id="reply">
-    <h2>Ваш ответ</h2>
+    <h2>{{ 'Your reply' if en else 'Ваш ответ' }}</h2>
     <form class="comm-form" method="post" action="{{ url_for('community_thread', thread_id=thread.id) }}">
-      <label class="comm-hp" aria-hidden="true">Сайт <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-      <label>Имя
-        <input type="text" name="author" maxlength="40" placeholder="Как вас называть" required>
+      <label class="comm-hp" aria-hidden="true">{{ 'Website' if en else 'Сайт' }} <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+      <label>{{ 'Name' if en else 'Имя' }}
+        <input type="text" name="author" maxlength="40" placeholder="{{ 'What should we call you' if en else 'Как вас называть' }}" required>
       </label>
-      <label>Сообщение
-        <textarea name="body" rows="5" maxlength="4000" placeholder="Напишите ответ" required></textarea>
+      <label>{{ 'Message' if en else 'Сообщение' }}
+        <textarea name="body" rows="5" maxlength="4000" placeholder="{{ 'Write a reply' if en else 'Напишите ответ' }}" required></textarea>
       </label>
-      <button class="btn btn-primary" type="submit">Отправить ответ</button>
+      <button class="btn btn-primary" type="submit">{{ 'Post reply' if en else 'Отправить ответ' }}</button>
     </form>
   </section>
 </div>

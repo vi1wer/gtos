@@ -5,21 +5,38 @@
     <div class="about-hero-bg" style="background-image:url('{{ url_for('static', filename='img/wallpaper.jpg') }}')" aria-hidden="true"></div>
     <div class="about-hero-veil" aria-hidden="true"></div>
     <div class="about-hero-inner reveal">
-      <p class="prod-kicker">О нас</p>
+      <p class="prod-kicker">{{ 'About' if en else 'О нас' }}</p>
+      {% if en %}
+      <h1>We build our own<br>digital world.</h1>
+      <p class="about-lead">
+        <strong>Glukhov Mikhail</strong> — an independent developer
+        building software and original digital projects.
+      </p>
+      {% else %}
       <h1>Мы создаём собственный<br>цифровой мир.</h1>
       <p class="about-lead">
         <strong>Glukhov Mikhail</strong> — независимый разработчик,
         создающий программное обеспечение и собственные цифровые проекты.
       </p>
+      {% endif %}
     </div>
   </header>
 
   <section class="prod-section">
     <div class="prod-section-inner reveal">
-      <p class="prod-kicker">Начало</p>
-      <h2 class="prod-h2">Откуда взялся GT/OS</h2>
+      <p class="prod-kicker">{{ 'Beginning' if en else 'Начало' }}</p>
+      <h2 class="prod-h2">{{ 'Where GT/OS came from' if en else 'Откуда взялся GT/OS' }}</h2>
       <article class="about-card">
-        <h3>Идея GT/OS</h3>
+        <h3>{{ 'The GT/OS idea' if en else 'Идея GT/OS' }}</h3>
+        {% if en %}
+        <p>
+          GT/OS started as an experiment: can you build your own operating environment
+          with its own desktop, windowing and apps?
+        </p>
+        <p>
+          The experiment grew into a separate project that keeps evolving and changing.
+        </p>
+        {% else %}
         <p>
           GT/OS появилась как эксперимент: можно ли создать собственную операционную среду
           со своим рабочим столом, оконной системой и приложениями?
@@ -28,29 +45,30 @@
           Эксперимент постепенно превратился в отдельный проект, который продолжает
           развиваться и меняться.
         </p>
+        {% endif %}
       </article>
     </div>
   </section>
 
   <section class="prod-section prod-section-alt">
     <div class="prod-section-inner reveal">
-      <p class="prod-kicker">Наш подход</p>
-      <h2 class="prod-h2">Как мы работаем</h2>
+      <p class="prod-kicker">{{ 'Our approach' if en else 'Наш подход' }}</p>
+      <h2 class="prod-h2">{{ 'How we work' if en else 'Как мы работаем' }}</h2>
       <div class="about-pillars">
         <article class="about-pillar">
           <span class="about-pillar-num">01</span>
-          <h3>Эксперименты</h3>
-          <p>Проверяем идеи на практике.</p>
+          <h3>{{ 'Experiments' if en else 'Эксперименты' }}</h3>
+          <p>{{ 'We test ideas in practice.' if en else 'Проверяем идеи на практике.' }}</p>
         </article>
         <article class="about-pillar">
           <span class="about-pillar-num">02</span>
-          <h3>Собственный подход</h3>
-          <p>Создаём свои компоненты и интерфейсы.</p>
+          <h3>{{ 'Our own stack' if en else 'Собственный подход' }}</h3>
+          <p>{{ 'We build our own components and interfaces.' if en else 'Создаём свои компоненты и интерфейсы.' }}</p>
         </article>
         <article class="about-pillar">
           <span class="about-pillar-num">03</span>
-          <h3>Развитие</h3>
-          <p>Улучшаем систему шаг за шагом.</p>
+          <h3>{{ 'Growth' if en else 'Развитие' }}</h3>
+          <p>{{ 'We improve the system step by step.' if en else 'Улучшаем систему шаг за шагом.' }}</p>
         </article>
       </div>
     </div>
@@ -58,40 +76,54 @@
 
   <section class="prod-section">
     <div class="prod-section-inner reveal">
-      <p class="prod-kicker">Шире, чем одна ОС</p>
-      <h2 class="prod-h2">Не только операционная система</h2>
+      <p class="prod-kicker">{{ 'Wider than one OS' if en else 'Шире, чем одна ОС' }}</p>
+      <h2 class="prod-h2">{{ 'Not only an operating system' if en else 'Не только операционная система' }}</h2>
+      {% if en %}
+      <p class="prod-copy">
+        GT/OS is a Glukhov Mikhail product. The goal is to explore ideas,
+        ship software and turn experiments into working solutions.
+      </p>
+      {% else %}
       <p class="prod-copy">
         GT/OS — продукт Glukhov Mikhail. Цель — исследовать идеи,
         создавать программные продукты и превращать эксперименты в работающие решения.
       </p>
+      {% endif %}
     </div>
   </section>
 
   <section class="prod-section prod-section-alt">
     <div class="prod-section-inner reveal">
-      <p class="prod-kicker">Проект сегодня</p>
+      <p class="prod-kicker">{{ 'The project today' if en else 'Проект сегодня' }}</p>
       <div class="about-now">
         <h2 class="about-now-ver">GT/OS {{ release.id }}</h2>
         <div class="prod-rule about-now-rule" aria-hidden="true"></div>
+        {% if en %}
+        <p class="prod-copy">
+          Control Center, Diagnostics, Update Engine with safe rollback, Security and Recovery.
+          Release 1.5 stays in the download archive.
+        </p>
+        {% else %}
         <p class="prod-copy">
           Control Center, Diagnostics, Update Engine с безопасным откатом, Security и Recovery.
           Выпуск 1.5 остаётся в архиве загрузок.
         </p>
+        {% endif %}
       </div>
     </div>
   </section>
 
   <section class="about-cta reveal">
     <div class="about-cta-inner">
-      <p class="prod-kicker">Сообщество</p>
-      <h2 class="prod-h2">Хочешь стать частью истории?</h2>
+      <p class="prod-kicker">{{ 'Community' if en else 'Сообщество' }}</p>
+      <h2 class="prod-h2">{{ 'Want to be part of the story?' if en else 'Хочешь стать частью истории?' }}</h2>
       <p class="prod-copy">
-        Следи за развитием GT/OS, тестируй сборки и делись обратной связью.
+        {{ 'Follow GT/OS, test builds and share feedback.' if en else 'Следи за развитием GT/OS, тестируй сборки и делись обратной связью.' }}
       </p>
       <div class="about-cta-actions">
-        <a class="btn btn-primary" href="{{ url_for('product') }}">Перейти к GT/OS →</a>
-        <a class="btn btn-quiet" href="{{ url_for('download') }}">Скачать</a>
-        <a class="btn btn-quiet" href="{{ url_for('support') }}">Написать нам</a>
+        <a class="btn btn-primary" href="{{ url_for('product') }}">{{ 'Go to GT/OS →' if en else 'Перейти к GT/OS →' }}</a>
+        <a class="btn btn-quiet" href="{{ url_for('download') }}">{{ 'Download' if en else 'Скачать' }}</a>
+        <a class="btn btn-quiet" href="{{ url_for('support') }}">{{ 'Write to us' if en else 'Написать нам' }}</a>
       </div>
     </div>
   </section>

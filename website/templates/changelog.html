@@ -3,19 +3,23 @@
 <header class="cl-top reveal">
   <div class="cl-top-row">
     <div class="cl-top-copy">
-      <p class="cl-brand">GT/OS · Изменения</p>
-      <h1>Журнал выпусков</h1>
+      <p class="cl-brand">{{ 'GT/OS · Changelog' if en else 'GT/OS · Изменения' }}</p>
+      <h1>{{ 'Release journal' if en else 'Журнал выпусков' }}</h1>
+      {% if en %}
+      <p class="cl-lead">Short notes per build. Current release is <strong>{{ release.id }}</strong>.</p>
+      {% else %}
       <p class="cl-lead">Коротко по каждой сборке. Сейчас актуален <strong>{{ release.id }}</strong>.</p>
+      {% endif %}
     </div>
     <div class="cl-head-actions">
-      <a class="btn btn-primary" href="{{ url_for('download') }}">Скачать {{ release.id }}</a>
-      <a class="btn btn-quiet" href="#v{{ release.id | replace('.', '') }}">К текущему</a>
+      <a class="btn btn-primary" href="{{ url_for('download') }}">{{ 'Download' if en else 'Скачать' }} {{ release.id }}</a>
+      <a class="btn btn-quiet" href="#v{{ release.id | replace('.', '') }}">{{ 'Jump to current' if en else 'К текущему' }}</a>
     </div>
   </div>
 </header>
 
 <div class="cl-page">
-  <nav class="cl-versions reveal" aria-label="Версии">
+  <nav class="cl-versions reveal" aria-label="{{ 'Versions' if en else 'Версии' }}">
     {% for entry in changelog %}
     <a class="cl-chip {% if entry.version == release.id %}is-on{% endif %}" href="#v{{ entry.version | replace('.', '') }}">{{ entry.version }}</a>
     {% endfor %}
@@ -38,13 +42,13 @@
         <li>{{ item }}</li>
         {% endfor %}
       </ul>
-      <p class="cl-foot"><a href="{{ url_for('download') }}">Скачать {{ entry.version }} →</a></p>
+      <p class="cl-foot"><a href="{{ url_for('download') }}">{{ 'Download' if en else 'Скачать' }} {{ entry.version }} →</a></p>
     </article>
 
     {% if promo_image %}
     <figure class="cl-promo reveal">
       <img src="{{ url_for('static', filename=promo_image) }}" alt="GT/OS {{ release.id }}">
-      <figcaption>Обложка выпуска {{ release.id }}</figcaption>
+      <figcaption>{{ 'Release cover' if en else 'Обложка выпуска' }} {{ release.id }}</figcaption>
     </figure>
     {% endif %}
     {% else %}
@@ -59,7 +63,7 @@
         <li>{{ item }}</li>
         {% endfor %}
       </ul>
-      <p class="cl-foot"><a href="{{ url_for('download') }}#archive">Архив ISO →</a></p>
+      <p class="cl-foot"><a href="{{ url_for('download') }}#archive">{{ 'ISO archive →' if en else 'Архив ISO →' }}</a></p>
     </details>
     {% endif %}
     {% endfor %}

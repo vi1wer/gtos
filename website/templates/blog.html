@@ -3,11 +3,19 @@
 <div class="blog-page">
   <header class="blog-mast reveal">
     <div>
-      <p class="blog-eyebrow">Блог GT/OS</p>
-      <h1>Живые записи о системе</h1>
+      <p class="blog-eyebrow">{{ 'GT/OS Blog' if en else 'Блог GT/OS' }}</p>
+      <h1>{{ 'Living notes about the system' if en else 'Живые записи о системе' }}</h1>
+      {% if en %}
+      <p class="blog-deck">Stories about releases and decisions — not a dry change list. Read them in full; the version journal lives in <a href="{{ url_for('changelog') }}">Changelog</a>.</p>
+      {% else %}
       <p class="blog-deck">Рассказы о выпусках и решениях — не сухой список изменений. Читайте целиком, а журнал версий смотрите в <a href="{{ url_for('changelog') }}">Изменениях</a>.</p>
+      {% endif %}
     </div>
+    {% if en %}
+    <p class="blog-count">{{ posts|length }} {{ 'post' if posts|length == 1 else 'posts' }}</p>
+    {% else %}
     <p class="blog-count">{{ posts|length }} {{ 'пост' if posts|length == 1 else ('поста' if posts|length < 5 else 'постов') }}</p>
+    {% endif %}
   </header>
 
   {% if featured %}
@@ -18,10 +26,10 @@
     </figure>
     {% endif %}
     <div class="blog-feature-copy">
-      <p class="blog-kicker">Свежий пост · <time datetime="{{ featured.date }}">{{ featured.date_label }}</time></p>
+      <p class="blog-kicker">{{ 'Latest post' if en else 'Свежий пост' }} · <time datetime="{{ featured.date }}">{{ featured.date_label }}</time></p>
       <h2>{{ featured.title }}</h2>
       <p>{{ featured.excerpt }}</p>
-      <span class="blog-more">Читать полностью →</span>
+      <span class="blog-more">{{ 'Read in full →' if en else 'Читать полностью →' }}</span>
     </div>
   </a>
   {% endif %}
@@ -29,7 +37,7 @@
   {% set rest = posts[1:] if featured and posts|length > 1 else (posts if not featured else []) %}
   {% if rest %}
   <section class="blog-rest">
-    <h2 class="blog-rest-title reveal">Ещё записи</h2>
+    <h2 class="blog-rest-title reveal">{{ 'More posts' if en else 'Ещё записи' }}</h2>
     <div class="blog-grid">
       {% for post in rest %}
       <a class="blog-card reveal" href="{{ url_for('blog_post', slug=post.slug) }}">
@@ -50,7 +58,7 @@
     </div>
   </section>
   {% elif not featured %}
-  <p class="blog-empty">Постов пока нет.</p>
+  <p class="blog-empty">{{ 'No posts yet.' if en else 'Постов пока нет.' }}</p>
   {% endif %}
 </div>
 {% endblock %}

@@ -6,7 +6,18 @@
     <div class="help-hero-veil"></div>
   </div>
   <div class="help-hero-copy">
-    <p class="help-brand">Поддержка · {{ release.id }}</p>
+    <p class="help-brand">{{ 'Support' if en else 'Поддержка' }} · {{ release.id }}</p>
+    {% if en %}
+    <h1>Stuck on install,<br>Store or backups?</h1>
+    <p class="help-hero-lead">
+      Current release — <strong>{{ release.id }}</strong>.
+      Below: answers about USB, Media Player, Bluetooth, Firefox and Control Center — no “where is Start” era questions.
+    </p>
+    <div class="help-hero-cta">
+      <a class="btn btn-primary" href="#write">Write to the author</a>
+      <a class="btn btn-quiet" href="#answers">Open answers</a>
+    </div>
+    {% else %}
     <h1>Застряли на установке,<br>магазине или бэкапе?</h1>
     <p class="help-hero-lead">
       Актуальный выпуск — <strong>{{ release.id }}</strong>.
@@ -16,11 +27,38 @@
       <a class="btn btn-primary" href="#write">Написать автору</a>
       <a class="btn btn-quiet" href="#answers">Открыть ответы</a>
     </div>
+    {% endif %}
   </div>
 </section>
 
-<section class="help-path" aria-label="С чего начать">
+<section class="help-path" aria-label="{{ 'Where to start' if en else 'С чего начать' }}">
   <ol class="help-path-list">
+    {% if en %}
+    <li class="reveal">
+      <span>01</span>
+      <div>
+        <h2>Install</h2>
+        <p>Download ISO {{ release.id }}, write it to USB (Ventoy / Rufus DD) and boot from the stick.</p>
+        <a href="{{ url_for('download') }}">To download →</a>
+      </div>
+    </li>
+    <li class="reveal">
+      <span>02</span>
+      <div>
+        <h2>Set up the day</h2>
+        <p>Network and Bluetooth in Settings, media from Files, a backup before a big update.</p>
+        <a href="#map">To sections →</a>
+      </div>
+    </li>
+    <li class="reveal">
+      <span>03</span>
+      <div>
+        <h2>Ask</h2>
+        <p>Mail the author or start a community thread — mention version {{ release.id }} and what you see on screen.</p>
+        <a href="#write">To contact →</a>
+      </div>
+    </li>
+    {% else %}
     <li class="reveal">
       <span>01</span>
       <div>
@@ -45,15 +83,48 @@
         <a href="#write">К связи →</a>
       </div>
     </li>
+    {% endif %}
   </ol>
 </section>
 
 <section class="help-map" id="map">
   <header class="help-head reveal">
-    <p class="help-kicker">Карта помощи</p>
-    <h2>Что чаще всего спрашивают про {{ release.id }}</h2>
+    <p class="help-kicker">{{ 'Help map' if en else 'Карта помощи' }}</p>
+    <h2>{{ 'What people ask most about' if en else 'Что чаще всего спрашивают про' }} {{ release.id }}</h2>
   </header>
   <div class="help-map-list">
+    {% if en %}
+    <a class="help-map-row reveal" href="{{ url_for('download') }}">
+      <em>Install</em>
+      <strong>ISO → USB → installer</strong>
+      <span>Ventoy or Rufus in DD mode</span>
+    </a>
+    <a class="help-map-row reveal" href="#answers">
+      <em>Media</em>
+      <strong>GT Media Player</strong>
+      <span>Audio/video from Files and the Videos folder</span>
+    </a>
+    <a class="help-map-row reveal" href="#answers">
+      <em>Bluetooth</em>
+      <strong>Settings → Bluetooth</strong>
+      <span>Scan, pair, connect</span>
+    </a>
+    <a class="help-map-row reveal" href="#answers">
+      <em>Backups</em>
+      <strong>Control Center → Backups</strong>
+      <span>Documents, Downloads, desktop</span>
+    </a>
+    <a class="help-map-row reveal" href="#answers">
+      <em>Store</em>
+      <strong>Firefox and third-party packages</strong>
+      <span>Needs network; after reboot a refill may run</span>
+    </a>
+    <a class="help-map-row reveal" href="#answers">
+      <em>QEMU</em>
+      <strong>Boot and “Booting from ROM”</strong>
+      <span>Current ISO {{ release.id }}, no old PXE</span>
+    </a>
+    {% else %}
     <a class="help-map-row reveal" href="{{ url_for('download') }}">
       <em>Установка</em>
       <strong>ISO → USB → установщик</strong>
@@ -84,15 +155,50 @@
       <strong>Загрузка и «Booting from ROM»</strong>
       <span>Актуальный ISO {{ release.id }}, без старого PXE</span>
     </a>
+    {% endif %}
   </div>
 </section>
 
 <section class="help-answers" id="answers">
   <header class="help-head reveal">
-    <p class="help-kicker">Ответы</p>
-    <h2>Коротко по делу · {{ release.id }}</h2>
+    <p class="help-kicker">{{ 'Answers' if en else 'Ответы' }}</p>
+    <h2>{{ 'Short and clear' if en else 'Коротко по делу' }} · {{ release.id }}</h2>
   </header>
   <div class="help-qa">
+    {% if en %}
+    <details class="reveal" open>
+      <summary>How do I install {{ release.id }} on a PC?</summary>
+      <p>Download the ISO on <a href="{{ url_for('download') }}">Download</a>. Write it to USB with Ventoy or Rufus (DD mode). Boot from the stick and open “Install GT/OS” (Start / app list).</p>
+    </details>
+    <details class="reveal">
+      <summary>How do I open the app menu and dock?</summary>
+      <p>Dock at the bottom: the green <strong>GT</strong> button opens Start. The <strong>Win</strong> key does the same. Other dock icons launch apps; Start search filters the list.</p>
+    </details>
+    <details class="reveal">
+      <summary>Where is the media player and how do I open a file?</summary>
+      <p>Start → <strong>GT Media Player</strong>. Or double-click audio/video in Files — it opens with Play/Pause, Stop, seek and volume. Videos folder is a good place for clips.</p>
+    </details>
+    <details class="reveal">
+      <summary>How do I connect a Bluetooth device?</summary>
+      <p>Settings → <strong>Bluetooth & devices</strong>. Turn Bluetooth on, tap “Find devices”, then “Connect”. No adapter (often in QEMU) shows “adapter not found” — expected.</p>
+    </details>
+    <details class="reveal">
+      <summary>Where are backups and restore points?</summary>
+      <p>Start → <strong>Control Center</strong> → <strong>Backups</strong> for Documents, Downloads and desktop. <strong>GT Recovery</strong> next door — system restore points before a big update.</p>
+    </details>
+    <details class="reveal">
+      <summary>Firefox / a Store app won’t open</summary>
+      <p>Check the network and tap Open again. After reboot apk files may leave the tmpfs root — GT/OS refills from cache and launches. If it still fails — send the ISO version and what you see.</p>
+    </details>
+    <details class="reveal">
+      <summary>QEMU hangs on “Booting from ROM”</summary>
+      <p>Don’t mount an old ISO as the only boot. Current image — <strong>{{ release.id }}</strong>. In run.py networking has no PXE option ROM; boot is kernel/initrd. More in <a href="{{ url_for('developers') }}">Developers</a>.</p>
+    </details>
+    <details class="reveal">
+      <summary>How does {{ release.id }} differ from 1.5.2?</summary>
+      <p>Media Player instead of a stub, Bluetooth in Settings, backups in Control Center, external window frames matching the shell, Firefox launch fix. Full list in <a href="{{ url_for('changelog') }}">Changelog</a>. ISO 1.5.2 stays in the download archive.</p>
+    </details>
+    {% else %}
     <details class="reveal" open>
       <summary>Как поставить {{ release.id }} на ПК?</summary>
       <p>Скачайте ISO на странице <a href="{{ url_for('download') }}">Скачать</a>. Запишите на USB через Ventoy или Rufus (режим&nbsp;DD). Загрузитесь с флешки и откройте «Установка GT/OS» (иконка в Пуске / списке приложений).</p>
@@ -125,28 +231,45 @@
       <summary>Чем {{ release.id }} отличается от 1.5.2?</summary>
       <p>Media Player вместо заглушки, Bluetooth в Параметрах, бэкапы в Контрольном центре, рамки внешних окон как у оболочки, фикс запуска Firefox. Полный список — в <a href="{{ url_for('changelog') }}">Изменениях</a>. ISO 1.5.2 остаётся в архиве загрузок.</p>
     </details>
+    {% endif %}
   </div>
 </section>
 
 <section class="help-write" id="write">
   <div class="help-write-grid">
     <div class="help-write-copy reveal">
-      <p class="help-kicker">Связь</p>
+      <p class="help-kicker">{{ 'Contact' if en else 'Связь' }}</p>
+      {% if en %}
+      <h2>Write<br>if you are stuck.</h2>
+      <p>The form opens mail to the author. Mention the version — currently <strong>{{ release.id }}</strong>. If it helps everyone — prefer a community thread.</p>
+      {% else %}
       <h2>Напишите,<br>если застряли.</h2>
       <p>Форма откроет письмо автору. Укажите версию — сейчас это <strong>{{ release.id }}</strong>. Если вопрос полезен всем — лучше тема в сообществе.</p>
+      {% endif %}
       <p class="help-mail-line">
         <a href="mailto:mikhail.lososka@gmail.com">mikhail.lososka@gmail.com</a>
       </p>
-      <a class="help-community-link" href="{{ url_for('community') }}">Открыть сообщество →</a>
+      <a class="help-community-link" href="{{ url_for('community') }}">{{ 'Open the community →' if en else 'Открыть сообщество →' }}</a>
     </div>
     <form class="help-form reveal" id="supportForm" action="mailto:mikhail.lososka@gmail.com" method="get" enctype="text/plain">
       <label>
-        Имя
-        <input type="text" name="name" id="supName" placeholder="Как к вам обращаться" required>
+        {{ 'Name' if en else 'Имя' }}
+        <input type="text" name="name" id="supName" placeholder="{{ 'How should we address you' if en else 'Как к вам обращаться' }}" required>
       </label>
       <label>
-        Тема
+        {{ 'Topic' if en else 'Тема' }}
         <select id="supTopic" required>
+          {% if en %}
+          <option value="Install GT/OS {{ release.id }}">Install / USB</option>
+          <option value="Media Player GT/OS {{ release.id }}">Media Player</option>
+          <option value="Bluetooth GT/OS {{ release.id }}">Bluetooth</option>
+          <option value="Backups GT/OS {{ release.id }}">Backups / Recovery</option>
+          <option value="Store GT/OS {{ release.id }}">Store / Firefox</option>
+          <option value="QEMU GT/OS {{ release.id }}">QEMU / boot</option>
+          <option value="UI bug {{ release.id }}">UI bug</option>
+          <option value="Idea GT/OS">Idea / suggestion</option>
+          <option value="Other GT/OS {{ release.id }}">Other</option>
+          {% else %}
           <option value="Установка GT/OS {{ release.id }}">Установка / USB</option>
           <option value="Медиаплеер GT/OS {{ release.id }}">Медиаплеер</option>
           <option value="Bluetooth GT/OS {{ release.id }}">Bluetooth</option>
@@ -156,19 +279,24 @@
           <option value="Ошибка интерфейса {{ release.id }}">Ошибка интерфейса</option>
           <option value="Идея GT/OS">Идея / предложение</option>
           <option value="Другое GT/OS {{ release.id }}">Другое</option>
+          {% endif %}
         </select>
       </label>
       <label>
-        Сообщение
-        <textarea id="supBody" rows="7" placeholder="Версия {{ release.id }}, шаги, ожидание, что увидели…" required></textarea>
+        {{ 'Message' if en else 'Сообщение' }}
+        <textarea id="supBody" rows="7" placeholder="{{ 'Version ' ~ release.id ~ ', steps, expected, what you saw…' if en else 'Версия ' ~ release.id ~ ', шаги, ожидание, что увидели…' }}" required></textarea>
       </label>
-      <button class="btn btn-primary" type="submit">Отправить письмо</button>
-      <p class="help-form-note">Если почтовый клиент не открылся — скопируйте адрес выше и напишите вручную.</p>
+      <button class="btn btn-primary" type="submit">{{ 'Send email' if en else 'Отправить письмо' }}</button>
+      <p class="help-form-note">{{ 'If the mail client did not open — copy the address above and write manually.' if en else 'Если почтовый клиент не открылся — скопируйте адрес выше и напишите вручную.' }}</p>
     </form>
   </div>
 </section>
 
 <section class="help-foot reveal">
+  {% if en %}
+  <p>Also useful: <a href="{{ url_for('whats_new') }}">what’s new</a>, <a href="{{ url_for('tips') }}">tips</a>, <a href="{{ url_for('changelog') }}">changelog</a>, <a href="{{ url_for('blog') }}">blog</a>.</p>
+  {% else %}
   <p>Ещё полезно: <a href="{{ url_for('whats_new') }}">что нового</a>, <a href="{{ url_for('tips') }}">советы</a>, <a href="{{ url_for('changelog') }}">изменения</a>, <a href="{{ url_for('blog') }}">блог</a>.</p>
+  {% endif %}
 </section>
 {% endblock %}

@@ -2,42 +2,52 @@
 {% block content %}
 <section class="a11y-hero">
   <div class="a11y-hero-inner reveal">
-    <p class="a11y-brand">Специальные возможности</p>
+    <p class="a11y-brand">{{ 'Accessibility' if en else 'Специальные возможности' }}</p>
+    {% if en %}
+    <h1>A more comfortable desk — not a<br>“checkbox” mode</h1>
+    <p class="a11y-lead">GT/OS is still growing. Already you can lean on the keyboard, a contrast accent, icon scale and a clear window structure.</p>
+    {% else %}
     <h1>Стол удобнее — без режима<br>«для галочки»</h1>
     <p class="a11y-lead">GT/OS ещё растёт. Уже сейчас можно опереться на клавиатуру, контрастный акцент, масштаб значков и понятную структуру окон.</p>
+    {% endif %}
   </div>
 </section>
 
-<section class="a11y-now" aria-label="Уже доступно">
+<section class="a11y-now" aria-label="{{ 'Available now' if en else 'Уже доступно' }}">
   <header class="a11y-head reveal">
-    <p class="a11y-kicker">Сейчас</p>
-    <h2>На что можно опереться в {{ release.id }}</h2>
+    <p class="a11y-kicker">{{ 'Now' if en else 'Сейчас' }}</p>
+    <h2>{{ 'What you can rely on in' if en else 'На что можно опереться в' }} {{ release.id }}</h2>
   </header>
   <div class="a11y-list">
     <a class="a11y-row reveal" href="{{ url_for('tips') }}">
-      <em>Клавиатура</em>
-      <strong>Пуск, поиск, окна, калькулятор</strong>
-      <span>Готовые сочетания в советах →</span>
+      <em>{{ 'Keyboard' if en else 'Клавиатура' }}</em>
+      <strong>{{ 'Start, search, windows, calculator' if en else 'Пуск, поиск, окна, калькулятор' }}</strong>
+      <span>{{ 'Ready shortcuts in Tips →' if en else 'Готовые сочетания в советах →' }}</span>
     </a>
     <a class="a11y-row reveal" href="{{ url_for('product') }}">
-      <em>Экран</em>
-      <strong>Тема, акцент, значки</strong>
-      <span>Параметры → Оформление →</span>
+      <em>{{ 'Display' if en else 'Экран' }}</em>
+      <strong>{{ 'Theme, accent, icons' if en else 'Тема, акцент, значки' }}</strong>
+      <span>{{ 'Settings → Personalization →' if en else 'Параметры → Оформление →' }}</span>
     </a>
     <a class="a11y-row reveal" href="mailto:mikhail.lososka@gmail.com">
-      <em>Сайт</em>
-      <strong>Крупная типографика и контраст</strong>
-      <span>Сообщить о проблеме →</span>
+      <em>{{ 'Website' if en else 'Сайт' }}</em>
+      <strong>{{ 'Large type and contrast' if en else 'Крупная типографика и контраст' }}</strong>
+      <span>{{ 'Report a problem →' if en else 'Сообщить о проблеме →' }}</span>
     </a>
   </div>
 </section>
 
 <section class="a11y-next">
   <div class="a11y-next-inner reveal">
-    <p class="a11y-kicker">Дальше</p>
-    <h2>Что планируем после {{ release.id }}</h2>
+    <p class="a11y-kicker">{{ 'Next' if en else 'Дальше' }}</p>
+    <h2>{{ 'What we plan after' if en else 'Что планируем после' }} {{ release.id }}</h2>
+    {% if en %}
+    <p class="a11y-next-copy">Stronger screen reader support, system DPI scales and clearer focus indicators in the shell. If something matters sooner — write in the community.</p>
+    <a href="{{ url_for('community') }}">Discuss in the community →</a>
+    {% else %}
     <p class="a11y-next-copy">Усиление экранного диктора, системные масштабы DPI и более явные индикаторы фокуса в оболочке. Если вам важно что‑то раньше — напишите в сообщество.</p>
     <a href="{{ url_for('community') }}">Обсудить в сообществе →</a>
+    {% endif %}
   </div>
 </section>
 {% endblock %}
