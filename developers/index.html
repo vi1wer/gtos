@@ -84,7 +84,9 @@
   <header class="dev-hero">
     <p class="dev-brand">GT/OS</p>
     <h1>Мастерская</h1>
+    
     <p class="dev-lead">Сначала дерево исходников — потом сборка и QEMU. ISO для установки на ПК — на <a href="/gtos/download">Скачать</a>.</p>
+    
   </header>
 
   <div class="dev-body">
@@ -104,28 +106,30 @@ cd GTOS</pre>
       <h2>2. Сборка</h2>
       <p>Нужны Python 3 и сеть (первая сборка тянет пакеты Alpine). Затем:</p>
       <pre class="dev-code">python build.py
-python refresh_ui.py          # только QML / сессия
+python refresh_ui.py          # QML / session only
 python make_iso.py --version 1.6.2</pre>
     </section>
 
     <section class="dev-block">
       <h2>3. QEMU</h2>
       <pre class="dev-code">python run.py</pre>
+      
       <p>Поднимает GTK 1920×1080, сеть и диск <code>out/gtos-data.qcow2</code>. Нужен <code>qemu-system-x86_64</code>.</p>
+      
     </section>
 
     <section class="dev-facts" aria-label="Ресурсы QEMU">
       <div>
-        <strong>10 ГБ</strong>
+        <strong>10 GB</strong>
         <span>ОЗУ</span>
       </div>
       <div>
-        <strong>16 ГБ</strong>
+        <strong>16 GB</strong>
         <span>диск данных</span>
       </div>
       <div>
-        <strong>РУС / ENG</strong>
-        <span>X11 · Win+Пробел</span>
+        <strong>RU / ENG</strong>
+        <span>X11 · Win+Space</span>
       </div>
     </section>
 

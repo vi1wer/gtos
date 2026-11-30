@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Разработчикам GT/OS">
+  <meta property="og:title" content="GT/OS Developers">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/developers?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Разработчикам GT/OS">
+  <meta name="twitter:title" content="GT/OS Developers">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/developers?lang=en">
-  <title>Разработчикам GT/OS</title>
+  <title>GT/OS Developers</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -83,59 +83,63 @@
 <section class="dev">
   <header class="dev-hero">
     <p class="dev-brand">GT/OS</p>
-    <h1>Мастерская</h1>
-    <p class="dev-lead">Сначала дерево исходников — потом сборка и QEMU. ISO для установки на ПК — на <a href="/gtos/en/download">Скачать</a>.</p>
+    <h1>Workshop</h1>
+    
+    <p class="dev-lead">Source tree first — then build and QEMU. The install ISO is on <a href="/gtos/en/download">Download</a>.</p>
+    
   </header>
 
   <div class="dev-body">
     <section class="dev-block">
-      <h2>1. Исходники</h2>
+      <h2>1. Sources</h2>
       
       <p class="dev-get">
-        <a class="dev-btn" href="/gtos/en/files/GTOS-source.zip">Скачать GTOS-source.zip</a>
+        <a class="dev-btn" href="/gtos/en/files/GTOS-source.zip">Download GTOS-source.zip</a>
         <span>4,4 МБ</span>
       </p>
       
-      <pre class="dev-code"># распакуйте архив и зайдите в каталог
+      <pre class="dev-code"># unpack the archive and enter the folder
 cd GTOS</pre>
     </section>
 
     <section class="dev-block">
-      <h2>2. Сборка</h2>
-      <p>Нужны Python 3 и сеть (первая сборка тянет пакеты Alpine). Затем:</p>
+      <h2>2. Build</h2>
+      <p>You need Python 3 and a network (the first build pulls Alpine packages). Then:</p>
       <pre class="dev-code">python build.py
-python refresh_ui.py          # только QML / сессия
+python refresh_ui.py          # QML / session only
 python make_iso.py --version 1.6.2</pre>
     </section>
 
     <section class="dev-block">
       <h2>3. QEMU</h2>
       <pre class="dev-code">python run.py</pre>
-      <p>Поднимает GTK 1920×1080, сеть и диск <code>out/gtos-data.qcow2</code>. Нужен <code>qemu-system-x86_64</code>.</p>
+      
+      <p>Starts GTK 1920×1080, networking and disk <code>out/gtos-data.qcow2</code>. Needs <code>qemu-system-x86_64</code>.</p>
+      
     </section>
 
-    <section class="dev-facts" aria-label="Ресурсы QEMU">
+    <section class="dev-facts" aria-label="QEMU resources">
       <div>
-        <strong>10 ГБ</strong>
-        <span>ОЗУ</span>
+        <strong>10 GB</strong>
+        <span>RAM</span>
       </div>
       <div>
-        <strong>16 ГБ</strong>
-        <span>диск данных</span>
+        <strong>16 GB</strong>
+        <span>data disk</span>
       </div>
       <div>
-        <strong>РУС / ENG</strong>
-        <span>X11 · Win+Пробел</span>
+        <strong>RU / ENG</strong>
+        <span>X11 · Win+Space</span>
       </div>
     </section>
 
     <section class="dev-block">
-      <h2>Карта дерева</h2>
+      <h2>Tree map</h2>
       <dl class="dev-paths">
-        <div><dt>Оболочка</dt><dd><code>qml/Main.qml</code></dd></div>
-        <div><dt>Сессия</dt><dd><code>build.py</code></dd></div>
-        <div><dt>Сайт</dt><dd><code>website/app.py</code> · :5050</dd></div>
-        <div><dt>Диск QEMU</dt><dd><code>out/gtos-data.qcow2</code></dd></div>
+        <div><dt>Shell</dt><dd><code>qml/Main.qml</code></dd></div>
+        <div><dt>Session</dt><dd><code>build.py</code></dd></div>
+        <div><dt>Website</dt><dd><code>website/app.py</code> · :5050</dd></div>
+        <div><dt>QEMU disk</dt><dd><code>out/gtos-data.qcow2</code></dd></div>
       </dl>
     </section>
   </div>
