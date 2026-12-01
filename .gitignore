@@ -21,3 +21,6 @@ Thumbs.db
 website/site-dist/
 _gh-pages/
 _pages_publish/
+
+website/data/_work/
+website/data/changelog_ru.json

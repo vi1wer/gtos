@@ -1,5 +1,32 @@
 [
   {
+    "slug": "changelog-blog-english",
+    "title": "Changelog и весь блог теперь читаются по-английски",
+    "date": "2026-12-01",
+    "date_label": "1 декабря 2026",
+    "author": "Glukhov Mikhail",
+    "excerpt": "Переключили EN — и журнал выпусков, и сами посты блога уже на английском. Не только меню.",
+    "cover": "img/gtos-promo-1.6.2.jpg",
+    "tags": [
+      "1.6.2",
+      "сайт",
+      "язык"
+    ],
+    "body": [
+      "Раньше при English на сайте оставались русские тексты внутри changelog и карточек блога: оболочка страницы переводилась, а сами записи — нет.",
+      "Теперь у каждого пункта журнала версий и у каждого поста есть английская версия. Сервер отдаёт нужный язык целиком — без словарей в JavaScript.",
+      "Русский никуда не делся: кнопки RU/EN по-прежнему переключают весь сайт, включая архив выпусков и старые записи блога."
+    ],
+    "title_en": "Changelog and the whole blog now read in English",
+    "excerpt_en": "Switch to EN — and both the release journal and the blog posts themselves are in English. Not just the menu.",
+    "date_label_en": "1 December 2026",
+    "body_en": [
+      "Before, with English on the site, changelog lines and blog cards stayed Russian: the page chrome translated, the records themselves did not.",
+      "Now every release-journal item and every blog post has an English version. The server serves the chosen language as a whole — no JavaScript dictionaries.",
+      "Russian is still there: the RU/EN buttons still switch the entire site, including the release archive and older blog posts."
+    ]
+  },
+  {
     "slug": "more-pages-bilingual",
     "title": "Блог, поддержка и «Ещё» тоже на двух языках",
     "date": "2026-11-30",
@@ -15,7 +42,15 @@
     "body": [
       "Раньше после переключения на English меню становилось английским, а внутри страниц — «Что нового», «Советы», «Поддержка» — оставался русский текст. Это выглядело как недоделка.",
       "Теперь те же страницы собираются на сервере целиком: Блог, Сообщество, Изменения, Разработчикам, Поддержка, а из меню «Ещё» — Что нового, Советы, Требования, Доступность, Конфиденциальность и О нас. Без JS-словарей, как и остальной сайт.",
-      "Тексты постов блога и пункты changelog пока на русском — это сами записи. Оболочка страниц и навигация уже уважают выбранный язык."
+      "Тексты постов блога и пункты changelog раньше оставались по-русски — это сами записи. Сейчас они тоже переводятся при EN."
+    ],
+    "title_en": "Blog, Support, and \"More\" are now also bilingual",
+    "excerpt_en": "Press EN — and it's not just the homepage: blog, community, changelog, developers, support, and all \"More\" menu items are already in English.",
+    "date_label_en": "30 November 2026",
+    "body_en": [
+      "Previously, after switching to English, the menu would turn English, but inside the pages — \"What's New,\" \"Tips,\" \"Support\" — the Russian text remained. It looked like an unfinished job.",
+      "Now these same pages are assembled entirely on the server: Blog, Community, Changelog, Developers, Support, and from the \"More\" menu — What's New, Tips, Requirements, Accessibility, Privacy, and About Us. No JS dictionaries, just like the rest of the site.",
+      "Blog post bodies and changelog lines used to stay Russian. With EN they are translated too."
     ]
   },
   {
@@ -35,6 +70,14 @@
       "Первый подход к двуязычию на сайте был кривым: страница приезжала по-русски, а потом скрипт подменял фразы из словаря. Это мерцало, ломалось на кусках текста и выглядело как костыль.",
       "Сейчас язык выбирается до отрисовки: cookie, Accept-Language браузера или кнопки RU/EN в шапке. Flask отдаёт уже готовую страницу — меню, главная, продукт, скачивание. Как нормальный сайт, а не переводчик поверх HTML.",
       "Оболочка GT/OS по-прежнему берёт язык с хоста при запуске в QEMU. На сайте достаточно нажать EN один раз — выбор запоминается."
+    ],
+    "title_en": "Site language no longer jumps with scripts",
+    "excerpt_en": "Russian and English are now assembled on the server: open a page — it's immediately in your language. No dictionaries in JavaScript.",
+    "date_label_en": "30 November 2026",
+    "body_en": [
+      "The first approach to bilingualism on the site was clumsy: the page arrived in Russian, and then a script swapped phrases from a dictionary. This flickered, broke on pieces of text, and looked like a workaround.",
+      "Now the language is selected before rendering: cookies, the browser's Accept-Language, or the RU/EN buttons in the header. Flask serves a ready-made page — menu, home, product, download. Like a normal site, not a translator on top of HTML.",
+      "The GT/OS shell still takes the language from the host when running in QEMU. On the site, it's enough to press EN once — the choice is remembered."
     ]
   },
   {
@@ -54,6 +97,14 @@
       "Раньше и сайт, и оболочка GT/OS жили по-русски по умолчанию, даже если хост был English. Теперь язык берётся из системы: на сайте — из языка браузера, в ОС — из локали хоста (через QEMU) или сохранённого выбора.",
       "На сайте в шапке появились кнопки RU и EN: меню, подвал и главная переключаются сразу. Выбор запоминается. В самой системе при первом запуске подставляется язык хоста; в мастере входа шаг «Язык» задаёт и интерфейс, и раскладку.",
       "Не каждый экран Параметров уже двуязычный — это долгая работа. Но навигация, даты, имена приложений в Пуске и установщик уже уважают выбранный язык."
+    ],
+    "title_en": "Website and desktop now speak the system language automatically",
+    "excerpt_en": "Russian Windows or browser — Russian interface. English system — English. The RU/EN toggle on the site stays handy.",
+    "date_label_en": "30 November 2026",
+    "body_en": [
+      "Previously, both the site and GT/OS shell lived in Russian by default, even if the host was English. Now the language is taken from the system: on the site — from the browser language, in the OS — from the host locale (via QEMU) or the saved choice.",
+      "RU and EN buttons appeared in the site header: menu, footer, and home page switch immediately. The choice is remembered. In the system itself, the host language is applied at the first start; the \"Language\" step in the login wizard sets both the interface and the layout.",
+      "Not every Settings screen is bilingual yet — it's a long process. But navigation, dates, app names in Start, and the installer already respect the selected language."
     ]
   },
   {
@@ -73,6 +124,14 @@
       "У репозитория может быть идеальный Open Graph и нулевая аудитория. Звезда — это человек, который открыл страницу и нажал кнопку. Пока про GT/OS никто не рассказал в своих кругах, счётчик почти не двигается: sitemap и топики только помогают тем, кто уже ищет.",
       "Что реально работает для такой ОС: короткий Show HN со ссылкой на ISO и честной историей («своя оболочка на Alpine + Qt, не тема поверх чужого дистрибутива»), пост в r/linux или r/osdev со скрином рабочего стола, тред в русскоязычных Linux-чатах. Просите фидбек по загрузке и UI — не «поставьте звезду».",
       "Честно про лицензию: исходники репозитория открыты для чтения, но оболочка и брендинг — all rights reserved. В OSS-сообществах это важно сказать сразу, иначе злость сильнее любой превью-картинки. ISO для оценки качать можно — ссылка в Releases."
+    ],
+    "title_en": "GitHub stars don't come from a sitemap",
+    "excerpt_en": "SEO and a beautiful README are no substitute for a single post where people actually hang out. Briefly: where to take GT/OS and what to write.",
+    "date_label_en": "29 November 2026",
+    "body_en": [
+      "A repository can have perfect Open Graph and zero audience. A star is a person who opened the page and pressed the button. Until someone tells their circles about GT/OS, the counter barely moves: sitemap and topics only help those who are already searching.",
+      "What really works for an OS like this: a short Show HN with a link to the ISO and an honest story (\"own shell on Alpine + Qt, not a theme on top of someone else's distro\"), a post on r/linux or r/osdev with a desktop screenshot, a thread in Russian-speaking Linux chats. Ask for feedback on the boot and UI — not \"give me a star.\"",
+      "Honestly about the license: the repository source code is open for reading, but the shell and branding are all rights reserved. In OSS communities, it's important to say this upfront, otherwise, anger is stronger than any preview image. You can download the ISO for evaluation — link in Releases."
     ]
   },
   {
@@ -92,6 +151,14 @@
       "GT/OS растёт не из рекламы, а из людей, которые реально загрузили образ. Если вам интересны самодельные ОС, Alpine и Qt — самый простой вклад: скачать 1.6.2, прогнать в QEMU или с USB и поставить звезду на GitHub. Звезда в поиске весит больше, чем ещё один абзац на лендинге.",
       "Что внутри сейчас: свой Пуск и док, магазин, параметры, браузер, проводник, обновления, установка на диск, экраны/принтеры/VPN, запуск .exe через Wine. Это всё ещё эксперимент — зато честный: один ISO, BIOS и UEFI, открытый репозиторий.",
       "На сайте появились нормальные превью для ссылок (чтобы при шаринге была картинка, а не пустой квадрат), карта сайта для поисковиков и Discussions на GitHub — кидайте скрины, баги и идеи туда. Сообщество начинается с одного сообщения, не с миллиона пользователей."
+    ],
+    "title_en": "Try GT/OS 1.6.2 — and give it a star if you liked it",
+    "excerpt_en": "Not a \"pretty theme\" distro, but a whole desktop with its own ISO. The short path: download → QEMU or USB → tell us what's wrong.",
+    "date_label_en": "29 November 2026",
+    "body_en": [
+      "GT/OS grows not from advertising, but from people who actually booted the image. If you're interested in home-made OSs, Alpine, and Qt — the easiest contribution: download 1.6.2, run it in QEMU or from USB, and give a star on GitHub. A star in search counts for more than another paragraph on the landing page.",
+      "What's inside now: own Start and dock, store, settings, browser, explorer, updates, disk installation, screens/printers/VPN, running .exe via Wine. This is still an experiment — but an honest one: one ISO, BIOS and UEFI, open repository.",
+      "Normal link previews appeared on the site (so there's an image when sharing, not an empty square), a sitemap for search engines, and GitHub Discussions — post screenshots, bugs, and ideas there. A community starts with one message, not a million users."
     ]
   },
   {
@@ -111,6 +178,14 @@
       "GT Document Viewer в заголовке окна показывал бирюзовый «сердечный G» — это фавикон случайного сайта docs.org. Maps на рабочем столе получил эмблему с руками с maps.org. Оба бага из одной строки: если своей ссылки нет, система угадывала домен как «имяприложения.org».",
       "Угадывание убрали. Встроенный просмотрщик документов снова рисует лист с плашкой PDF. Maps берёт значок OpenStreetMap (или компас, пока кэш качается). VS Code — официальный логотип с CDN, а не обломок терминальной иконки.",
       "Старый ядовитый кэш маленьких png в гостевой системе при обновлении оболочки сбрасывается, так что после перезагрузки картинки должны стать узнаваемыми без ручной чистки."
+    ],
+    "title_en": "Fixed strange icons for Document Viewer, Maps, and VS Code",
+    "excerpt_en": "Instead of PDF and maps, third-party favicons from docs.org and maps.org were being pulled. We removed the id.org guessing and restored normal icons.",
+    "date_label_en": "27 November 2026",
+    "body_en": [
+      "GT Document Viewer showed a turquoise \"heart G\" in the window title — a favicon from a random docs.org site. Maps on the desktop got an emblem with hands from maps.org. Both bugs came from one line: if there's no own link, the system guessed the domain as \"appname.org\".",
+      "The guessing was removed. The built-in document viewer again draws a sheet with a PDF label. Maps takes the OpenStreetMap icon (or a compass while the cache is loading). VS Code gets the official logo from the CDN, not a fragment of a terminal icon.",
+      "The old toxic cache of small pngs in the guest system is reset when the shell is updated, so after a reboot, the images should become recognizable without manual cleaning."
     ]
   },
   {
@@ -130,6 +205,14 @@
       "Знакомый жест: Пуск → питание → выбрать «Выключить» или «Перезагрузка». Окно появлялось, но курсор его как будто не замечал: подсветки нет, клик ничего не делает.",
       "Причина была в вёрстке. Меню жило внутри крошечной кнопки 40×40 и вылезало вверх, прямо на список приложений. Сетка с её MouseArea перехватывала нажатия раньше, чем пункты питания.",
       "Меню перенесли на уровень самого окна Пуска, поверх контента, с нормальным z‑порядком. Снаружи меню закрывается кликом, а «Перезагрузка» и «Выключить» снова отвечают."
+    ],
+    "title_en": "Shutdown from Start is clickable again",
+    "excerpt_en": "The power button in Start opened \"Restart\" and \"Shut Down,\" but you couldn't click the items — the menu was drawn over the app grid, and clicks went underneath it.",
+    "date_label_en": "27 November 2026",
+    "body_en": [
+      "A familiar gesture: Start → power → select \"Shut Down\" or \"Restart.\" The window appeared, but the cursor seemed to ignore it: no highlight, a click does nothing.",
+      "The reason was in the layout. The menu lived inside a tiny 40x40 button and popped up directly onto the app list. The grid with its MouseArea intercepted clicks before the power items could.",
+      "The menu was moved to the level of the Start window itself, on top of the content, with a proper z-order. Outside the menu, it closes with a click, and \"Restart\" and \"Shut Down\" are responsive again."
     ]
   },
   {
@@ -150,6 +233,14 @@
       "Если открывали карточку Wine в магазине или плитку Windows‑приложения, в serial логе мелькало: Image Error transferring …/wine.png — 404. Это не «сломался Wine», а битая ссылка на набор иконок: файла wine.png там нет.",
       "Теперь для Wine явно берём значок с WineHQ, а для неизвестных id больше не угадываем мёртвый png/{id}.png. Параллельно установка Wine ушла в glibc‑root на диске данных с включённым universe — apk в тесном live‑overlay часто не влезал и оставлял «не удалось подготовить».",
       "После обновления оболочки откройте магазин ещё раз: красной ошибки загрузки картинки быть не должно. Первый запуск .exe по‑прежнему может подождать, пока среда Wine докачается."
+    ],
+    "title_en": "Wine icon error in the store",
+    "excerpt_en": "A 404 on wine.png was cluttering the QML log — the Wine icon was being pulled from a CDN where it simply doesn't exist. Fixed the URL and the Wine installation path as well.",
+    "date_label_en": "18 November 2026",
+    "body_en": [
+      "If you opened the Wine card in the store or a Windows app tile, the serial log showed: Image Error transferring …/wine.png — 404. This wasn't \"Wine is broken,\" but a broken link to an icon set: there's no wine.png file there.",
+      "Now we explicitly take the icon from WineHQ for Wine, and for unknown IDs, we no longer guess dead png/{id}.png. In parallel, the Wine installation moved to glibc-root on the data disk with universe enabled — apk often couldn't fit in the tight live-overlay and left \"failed to prepare.\"",
+      "After updating the shell, open the store again: there should be no red image loading error. The first launch of a .exe may still wait while the Wine environment downloads."
     ]
   },
   {
@@ -170,6 +261,15 @@
       "В Параметрах появились Экраны (разрешение и расположение через xrandr), Принтеры на базе CUPS с обнаружением и пробной страницей, VPN на WireGuard с вставкой конфига. В меню приложений — «Камера»: снимок в «Изображения», с выключателем в Конфиденциальности.",
       "Питание умеет сон и попытку гибернации через swap на диске данных. LibreOffice уходит в установку по умолчанию из магазина, Wine подтягивается при загрузке в фоне. Обновления теперь рядом с карточкой резервных копий и быстрым входом в Recovery.",
       "Это всё ещё не замена Windows для всего мира. Но для браузера, документов, печати, второго монитора и VPN — уже ближе к «можно жить»."
+    ],
+    "title_en": "\"Daily PC\" pack: screens, printing, VPN, and camera",
+    "excerpt_en": "Not Windows 11 and not an Adobe promise — but we've closed the everyday gaps that made it impossible to live with GT/OS like on a regular computer.",
+    "date_label_en": "18 November 2026",
+    "body_en": [
+      "After the \"can it replace Windows\" conversation, the list of stoppers was honest: monitors, printers, VPN, camera, hibernation, a proper office. We didn't pretend that 1C and Photoshop would appear overnight. Instead, we closed the daily pack.",
+      "Screens (resolution and positioning via xrandr), Printers based on CUPS with discovery and a test page, and WireGuard VPN with config pasting appeared in Settings. In the apps menu — \"Camera\": a snapshot goes to \"Pictures,\" with a switch in Privacy.",
+      "Power supports sleep and a hibernation attempt via swap on the data disk. LibreOffice goes into the default installation from the store, and Wine is pulled during a background download. Updates are now next to the backup card and a quick entry to Recovery.",
+      "This is still not a Windows replacement for the whole world. But for a browser, documents, printing, a second monitor, and VPN — it's already closer to \"you can live with it.\""
     ]
   },
   {
@@ -189,6 +289,14 @@
       "Знакомая картина: подобрали обои, закрепили нужные приложения на панели, ткнули пару переключателей в Параметрах — а после жёсткого закрытия окна или перезапуска всё снова как в первый день.",
       "Оказалось, при сбое монтирования постоянного диска init мог заново отформатировать том данных. Плюс файл настроек писался «в лоб» с обрезкой: если запись обрывалась, конфиг оставался пустым. Цвет акцентов при этом вообще не читался обратно.",
       "Теперь перед монтированием диск сначала чинится через fsck, форматирование разрешено только действительно пустому носителю, а desktop.conf сохраняется атомарно и дублируется в профиль пользователя. Обои, закрепления и остальные параметры должны переживать и перезапуск, и внезапное закрытие QEMU."
+    ],
+    "title_en": "Wallpapers and pins no longer roll back",
+    "excerpt_en": "Changed the theme or the panel — and after a restart, it's back to \"factory settings.\" We figured out why this was happening and closed the gap.",
+    "date_label_en": "18 November 2026",
+    "body_en": [
+      "A familiar sight: you picked a wallpaper, pinned the right apps to the panel, flipped a couple of switches in Settings — and after a hard window close or restart, everything is back to day one.",
+      "It turned out that during a persistent disk mount failure, init could reformat the data volume. Plus, the settings file was written \"head-on\" with truncation: if the write was interrupted, the config remained empty. The accent color wouldn't read back at all in that case.",
+      "Now, before mounting, the disk is first repaired via fsck, formatting is allowed only for a truly empty medium, and desktop.conf is saved atomically and duplicated to the user profile. Wallpapers, pins, and other settings should survive both a restart and a sudden QEMU closure."
     ]
   },
   {
@@ -210,6 +318,16 @@
       "Адресная строка теперь одна на всё. Впишите адрес или просто вопрос и нажмите Enter: GT Browser сам поймёт, открыть сайт или искать в Google. Когда строка не в фокусе, домен выделен ярко, а остальной адрес приглушён; зелёный замок показывает, что соединение защищено. Звёздочка внутри строки добавляет сайт в закладки.",
       "Новая вкладка больше не открывает Google сразу. Вы попадаете на свою стартовую страницу: большое поле поиска и плитки любимых сайтов, сначала ваши закладки, потом популярные. Кнопка ⌂ возвращает на неё из любой вкладки.",
       "Масштаб, панель закладок, копирование адреса и папка загрузок спрятаны в меню ⋮. Загрузки открываются аккуратной панелью поверх страницы и больше не сжимают сайт. Пока файл качается, под стрелкой видна тонкая полоска прогресса, так что следить за ним можно, не открывая панель."
+    ],
+    "title_en": "GT Browser sheds its frames",
+    "excerpt_en": "The page now takes up the entire window, and tabs, address bar, and downloads behave like in familiar browsers.",
+    "date_label_en": "18 November 2026",
+    "body_en": [
+      "The old GT Browser looked like a form with buttons: the site sat in a white card with margins, a separate \"Open\" button stood nearby, and another search field was below it. We removed everything unnecessary, and now the page fills the window edge to edge.",
+      "Tabs moved to the very top. The active tab merges with the toolbar, each has a site icon, and while the page is loading, a small indicator spins instead of the icon. An X closes a tab, as does a middle mouse click.",
+      "The address bar is now one for everything. Type an address or just a question and press Enter: GT Browser will figure out whether to open a site or search on Google. When the bar is not in focus, the domain is highlighted brightly, and the rest of the address is dimmed; a green lock shows that the connection is secure. A star inside the bar adds the site to bookmarks.",
+      "A new tab no longer opens Google immediately. You land on your start page: a large search field and tiles of favorite sites, first your bookmarks, then popular ones. The ⌂ button returns to it from any tab.",
+      "Scale, bookmarks bar, copying the address, and the downloads folder are hidden in the ⋮ menu. Downloads open in a neat panel on top of the page and no longer shrink the site. While a file is downloading, a thin progress bar is visible under the arrow, so you can track it without opening the panel."
     ]
   },
   {
@@ -228,6 +346,13 @@
     "body": [
       "Раньше превью экрана застряло между рядами «Внизу / Вверху» и «Слева / Справа» — глазу приходилось прыгать. Теперь сверху аккуратный мини-монитор, а четыре кнопки собраны сеткой под ним.",
       "Когда выбираете край, зелёная полоска не телепортируется: она плавно меняет длину и сторону. Так сразу видно, где окажется панель, ещё до того как она переедет на рабочем столе."
+    ],
+    "title_en": "Taskbar preview no longer stands sideways to buttons",
+    "excerpt_en": "In the taskbar placement settings, there's a screen layout first, with buttons below it — and the green bar moves to the selected edge on its own.",
+    "date_label_en": "18 November 2026",
+    "body_en": [
+      "Previously, the screen preview was stuck between the \"Bottom / Top\" and \"Left / Right\" rows — the eye had to jump. Now there's a neat mini-monitor on top, and the four buttons are gathered in a grid below it.",
+      "When you select an edge, the green bar doesn't teleport: it smoothly changes length and side. This way you can see immediately where the taskbar will end up, even before it moves on the desktop."
     ]
   },
   {
@@ -247,6 +372,14 @@
       "Ссылка на Notepad++.exe или на большой zip больше не должна теряться в временных каталогах браузера. В GT Browser нажали «скачать» — файл сразу идёт в домашнюю папку «Загрузки». Появилась кнопка ↓ в панели: видно прогресс, можно открыть готовый файл или саму папку в проводнике. Прямой адрес на .exe, .msi, AppImage, .deb или архив тоже запускает загрузку, а не попытку «открыть страницу».",
       "Firefox из Магазина настроен так же: каждый запуск профиля пишет путь «Загрузки» и список типов, которые сохраняются без лишнего диалога — установщики Windows, архивы, пакеты и документы. Папка создаётся заранее и принадлежит вашему пользователю, так что права на запись не мешают.",
       "А если скачали программу — двойной щелчок в проводнике уже умеет её запустить: .exe через Wine, AppImage и скрипты как обычные приложения."
+    ],
+    "title_en": "Downloaded in the browser — it's in \"Downloads\"",
+    "excerpt_en": "GT Browser and Firefox finally put files and programs where you look for them in the explorer.",
+    "date_label_en": "18 November 2026",
+    "body_en": [
+      "A link to Notepad++.exe or a large zip should no longer get lost in the browser's temporary directories. In GT Browser, if you press \"download,\" the file goes straight to the \"Downloads\" home folder. A ↓ button appeared in the panel: you can see progress, open the finished file, or the folder itself in the explorer. A direct address to an .exe, .msi, AppImage, .deb, or archive also starts a download, not an attempt to \"open a page.\"",
+      "Firefox from the Store is configured the same way: each profile launch writes the \"Downloads\" path and a list of types that are saved without an extra dialog — Windows installers, archives, packages, and documents. The folder is created in advance and belongs to your user, so write permissions don't get in the way.",
+      "And if you've downloaded a program — a double-click in the explorer already knows how to run it: .exe via Wine, AppImage and scripts as regular applications."
     ]
   },
   {
@@ -266,6 +399,14 @@
       "Раньше файл Notepad++.exe в папке «Загрузки» вёл себя как загадочный неизвестный тип: двойной щелчок открывал диалог «выберите программу», а не сам редактор. Теперь проводник узнаёт приложения. Windows‑программы (.exe, .msi, .bat, .cmd) уходят в Wine — если его ещё нет, GT/OS поставит его в фоне и сразу запустит файл, не замораживая рабочий стол.",
       "Тем же жестом открываются Linux AppImage (сначала аккуратно распаковываются), сценарии .sh, Java .jar, ярлыки .desktop с командой Exec или ссылкой URL, HTML‑страницы в браузере и документы Word/Excel/LibreOffice, если офис уже установлен. Даже «голый» ELF‑бинарник без расширения или файл с правами на выполнение больше не прячется за превью текста.",
       "В контекстном меню для таких файлов первая строка теперь «Запустить», а в «Открыть с помощью» сверху появились Wine и «Запустить как приложение». Ассоциации по‑прежнему можно запомнить — в следующий раз тот же тип файла пойдёт сразу в выбранную программу."
+    ],
+    "title_en": "Double-click an .exe — and the program opens",
+    "excerpt_en": "Explorer no longer asks \"what to open with\" when you click on an application: .exe, AppImage, scripts, and shortcuts launch on their own.",
+    "date_label_en": "18 November 2026",
+    "body_en": [
+      "Previously, a Notepad++.exe file in the \"Downloads\" folder behaved like a mysterious unknown type: a double-click opened a \"choose a program\" dialog instead of the editor itself. Now explorer recognizes applications. Windows programs (.exe, .msi, .bat, .cmd) go to Wine — if it's not there yet, GT/OS will install it in the background and launch the file immediately without freezing the desktop.",
+      "The same gesture opens Linux AppImages (they are first neatly unpacked), .sh scripts, Java .jar files, .desktop shortcuts with an Exec command or a URL link, HTML pages in the browser, and Word/Excel/LibreOffice documents if the office is already installed. Even a \"bare\" ELF binary without an extension or a file with execution rights no longer hides behind a text preview.",
+      "In the context menu for such files, the first line is now \"Run,\" and in \"Open With,\" Wine and \"Run as application\" appeared at the top. Associations can still be remembered — next time, the same file type will go directly to the selected program."
     ]
   },
   {
@@ -287,6 +428,15 @@
       "Длинные тексты тоже стали терпимее. Ctrl+F открывает строку поиска прямо над текстом и честно пишет «3 из 12», Ctrl+H добавляет замену — по одному совпадению или сразу все. «Открыть…» больше не притворяется, а показывает все текстовые файлы домашней папки с фильтром по имени; «Сохранить как» спрашивает папку и имя. Внизу видно, сколько слов вы написали и сохранён ли файл.",
       "Графика раньше умела три вещи и один зелёный цвет. Сейчас это маленький, но настоящий редактор: кисть, полупрозрачный маркер, линии, прямоугольники и эллипсы с заливкой или контуром, шестнадцать цветов, ползунок толщины и отмена с повтором. Можно открыть фотографию и порисовать поверх, а Ctrl+S сохраняет результат в PNG в папку «Изображения». Горячие клавиши тоже есть: B, M, L, R, E, X переключают инструменты, квадратные скобки меняют толщину.",
       "А в Параметрах переделали вкладку Bluetooth. Главное изменение невидимо: поиск устройств раньше на восемь секунд замораживал весь экран, теперь он идёт в фоне, а иконка адаптера расходится кругами, пока мы слушаем эфир. Наушники, мыши, клавиатуры и телефоны узнаются по значку, у подключённых показывается заряд батареи, а сам компьютер можно сделать видимым для других. Если адаптера нет — как обычно в виртуальной машине, — экран так и скажет и подскажет, что делать, вместо пустых списков."
+    ],
+    "title_en": "Notepad, Graphics, and Bluetooth are no longer placeholders",
+    "excerpt_en": "Three small apps that are opened most often finally do what their buttons promise.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "Notepad had an honest problem: H1, B, I, and S buttons graced the panel, but pressing them was useless. Now each one works. Select a word and press B — it will become bold in Markdown markup, and the \"Preview\" button will immediately show on the right how it looks typeset. For a to-do list, there's a separate button with a checkbox, and a blank sheet offers a ready-made note template with a date.",
+      "Long texts have also become more tolerable. Ctrl+F opens a search bar directly above the text and honestly writes \"3 of 12,\" Ctrl+H adds a replacement — one match at a time or all at once. \"Open…\" no longer pretends, but shows all text files in the home folder with a name filter; \"Save As\" asks for a folder and name. At the bottom, you can see how many words you've written and whether the file is saved.",
+      "Graphics used to be able to do three things and one green color. Now it's a small but real editor: a brush, a translucent marker, lines, rectangles, and ellipses with fill or outline, sixteen colors, a thickness slider, and undo/redo. You can open a photo and draw on top of it, and Ctrl+S saves the result as a PNG in the \"Pictures\" folder. There are hotkeys too: B, M, L, R, E, X switch tools, and square brackets change thickness.",
+      "And in Settings, the Bluetooth tab was redesigned. The main change is invisible: searching for devices used to freeze the whole screen for eight seconds, now it happens in the background, and the adapter icon ripples while we listen to the airwaves. Headphones, mice, keyboards, and phones are recognized by their icon, connected ones show battery charge, and the computer itself can be made visible to others. If there's no adapter — as is usually the case in a virtual machine — the screen will say so and suggest what to do instead of empty lists."
     ]
   },
   {
@@ -306,6 +456,14 @@
       "Навели мышь на значок Магазина — и тут же всплыла карточка. Это удобно, когда вы целитесь, и раздражает, когда просто проводите вдоль панели. Теперь превью ждёт целую секунду и появляется с лёгким смещением и масштабом, а не щёлчком из ниоткуда.",
       "В Параметрах → Панель задач кнопки «Внизу / Вверху / Слева / Справа» получили миниатюру экрана между собой: зелёная полоска показывает, где окажется панель. Заодно убрали старый глюк: если ткнуть «Внизу», а потом «Вверху», панель больше не растягивается в высокую колонку на полэкрана — якоря переключаются через состояния, а не конфликтуют.",
       "И ещё про Магазин: пока пакет готовится или ставится через apk, прогресс больше не краснеет с подписью «нет прогресса 5000 с». Подготовка может быть долгой и тихой — это нормально. Предупреждение о зависании остаётся для настоящей загрузки по сети."
+    ],
+    "title_en": "Panel previews — calmer, layout — clearer",
+    "excerpt_en": "The window over the icon no longer pops out instantly, and the panel settings show where it will stand.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "Hover over the Store icon — and a card popped up immediately. This is convenient when you're aiming, and annoying when you're just moving along the panel. Now the preview waits for a full second and appears with a slight offset and scale, not a click out of nowhere.",
+      "In Settings → Taskbar, the \"Bottom / Top / Left / Right\" buttons got a screen thumbnail between them: a green bar shows where the taskbar will end up. At the same time, an old glitch was removed: if you click \"Bottom\" and then \"Top,\" the taskbar no longer stretches into a tall column half-screen wide — anchors switch through states rather than conflicting.",
+      "And more about the Store: while a package is being prepared or installed via apk, the progress no longer turns red with the caption \"no progress 5000s.\" Preparation can be long and quiet — that's normal. A hang warning remains for real network downloads."
     ]
   },
   {
@@ -326,6 +484,16 @@
       "Каждая вкладка живёт своей страницей и не перезагружается, когда вы переключаетесь. У вкладок появились значки сайтов. Cookies и кэш хранятся на постоянном томе, так что после перезагрузки вы остаётесь в своих аккаунтах. Ссылки «открыть в новом окне» превращаются в новую вкладку, файлы скачиваются прямо в «Загрузки».",
       "Адресная строка стала сообразительнее: напишите домен без https — он откроется, напишите обычную фразу — получите поиск. Кнопка обновления во время загрузки превращается в «стоп».",
       "Firefox никуда не делся и остаётся полноценной альтернативой. Но теперь встроенный браузер — не заглушка, а инструмент, которым можно пользоваться каждый день."
+    ],
+    "title_en": "GT Browser finally sees the internet as it is",
+    "excerpt_en": "There's now Chromium inside the built-in browser: GitHub, YouTube, and email open for real, not as a list of links.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "If you opened github.com in GT Browser, you saw a strange sight: instead of a site, a column of links in a nineties font. The browser was honestly downloading the HTML but showing it as formatted text. No CSS layout, no JavaScript, no video. Good for reference, not for living.",
+      "Now it's Chromium under the hood via Qt WebEngine. The same engine that powers most modern browsers, just wrapped in the familiar GT/OS window: tabs, address bar, bookmarks stayed in their places. Sites look as their authors intended, buttons are clickable, login forms work.",
+      "Each tab lives its own page and doesn't reload when you switch. Tabs got site icons. Cookies and cache are stored on the persistent volume, so after a restart, you stay in your accounts. \"Open in a new window\" links turn into a new tab, and files download straight to \"Downloads.\"",
+      "The address bar has become smarter: write a domain without https — it will open, write a regular phrase — you get a search. The refresh button turns into \"stop\" during loading.",
+      "Firefox hasn't gone anywhere and remains a full alternative. But now the built-in browser is not a placeholder, but a tool you can use every day."
     ]
   },
   {
@@ -345,6 +513,14 @@
       "Жмёте «Установить» у 7-Zip или Notepad++ — и через минуту тост «Установка не удалась» без нормальной причины. Так выходило сразу по нескольким мелочам, которые сложились в один неприятный жест.",
       "У Windows-сборки 7-Zip в каталоге висела мёртвая ссылка на 7za.exe (404). Notepad++ тянул старый архив, а Wine ставился в фазе «подготовка», где оболочка легко решала, что установщик завис. Alpine-пакет 7zip при этом зовёт бинарник 7zz, а не 7zip — и запасного пути «просто распаковать .apk в папку приложения» не было.",
       "Теперь установщик пишет понятную ошибку, не бросает Wine на полпути, а 7-Zip умеет встать даже если системный apk add упёрся в место: скачали пакет — распаковали в /var/lib/gtos/apps. Notepad++ снова с живой portable-ссылкой. Попробуйте поставить ещё раз — должно пройти до конца."
+    ],
+    "title_en": "7-Zip and Notepad++ are being installed from the Store again",
+    "excerpt_en": "Installation was failing with an empty \"failed to install\": we're fixing links, Wine, and a fallback path for Alpine packages.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "You press \"Install\" for 7-Zip or Notepad++ — and a minute later a toast saying \"Installation failed\" without a proper reason. This happened due to several small things that added up to one unpleasant experience.",
+      "The Windows build of 7-Zip had a dead link to 7za.exe (404) in its catalog. Notepad++ was pulling an old archive, and Wine was being installed in the \"preparation\" phase, where the shell would easily decide that the installer had hung. The 7zip Alpine package calls the binary 7zz, not 7zip — and there was no fallback path for \"just unpack the .apk into the app folder.\"",
+      "Now the installer writes a clear error, doesn't abandon Wine halfway, and 7-Zip can be installed even if the system apk add hits a space limit: download the package — unpack to /var/lib/gtos/apps. Notepad++ has a working portable link again. Try installing again — it should go through to the end."
     ]
   },
   {
@@ -364,6 +540,14 @@
       "На странице приложения в Магазине всегда был блок превью, но почти у каждой программы висел один и тот же кадр: каталог хранил одну ссылку на screenshots.debian.net. Открываешь GIMP — один снимок. Открываешь VLC — снова один. Витрина получалась плоской.",
       "Теперь сборщик каталога ходит в JSON Debian Screenshots и забирает до шести реальных картинок на приложение. LibreOffice собирает кадры из Writer, Calc и Impress. А если в каталоге всё ещё один URL, оболочка при открытии страницы сама дотягивает полный список и кэширует снимки локально.",
       "Листайте превью, открывайте снимок на весь экран — так и задумано. Хочется, чтобы перед установкой было видно, как программа выглядит по-настоящему, а не по одному случайному кадру."
+    ],
+    "title_en": "You can browse screenshots in the Store again",
+    "excerpt_en": "Firefox, GIMP, VLC, and other apps now have up to six real screenshots — not just one placeholder frame.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "There was always a preview block on the app page in the Store, but almost every program had the same frame: the catalog stored a single link to screenshots.debian.net. Open GIMP — one shot. Open VLC — one shot again. The storefront felt flat.",
+      "Now the catalog builder goes to Debian Screenshots JSON and picks up to six real images per app. LibreOffice collects frames from Writer, Calc, and Impress. And if there's still only one URL in the catalog, the shell itself pulls the full list when opening the page and caches the shots locally.",
+      "Scroll through the previews, open a shot in full screen — that's how it's intended. We want you to see what the program really looks like before installing, not just one random frame."
     ]
   },
   {
@@ -387,6 +571,18 @@
       "Хочется, чтобы и обновление системы, и установка новой программы ощущались одинаково спокойно: открыл, понял, нажал одну кнопку. Именно об этом 1.6.2.",
       "И ещё: экраны теперь мягко появляются, а на странице приложения — настоящие скриншоты, не макеты. Веб-заглушки из Магазина ушли: Discord, FreeTube, Figma, ONLYOFFICE, GitHub Desktop и WhatsApp через ZapZap ставятся как обычные программы и запускаются. Spotify без стабильного Linux-клиента мы просто убрали, вместо YouTube — FreeTube.",
       "Мелочь, которая бесила годами: после сплэша на мгновение вспыхивал рабочий стол, и только потом появлялась блокировка. Теперь экран входа готовится под сплэшем и открывается сразу. А в Параметрах профиль перестал быть списком серых полей — имя, аватар и пароль собраны на одной живой странице."
+    ],
+    "title_en": "GT/OS 1.6.2: updates that are clear at a glance",
+    "excerpt_en": "The Update Center now says what's happening immediately, and the app page in the Store finally looks like a storefront, not a questionnaire.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "The old Update Center honestly did its job, but looked like an engineer's console: three identical buttons, a status bar with technical words, and a version list. To understand if everything was okay, you had to read into it.",
+      "In 1.6.2, the first thing that catches your eye is the ring. A green checkmark — everything is up to date, you can close it. A blue arrow — something is waiting to be installed. The ring is spinning — the system is checking for or installing packages right now. Next to it is one main button, and it knows what you need: if there are no updates — \"Check,\" if there are — \"Install now.\"",
+      "Below is what used to be hidden in the logs: exactly which packages will be updated and if there's a new GT/OS shell build. Snapshot rollback and auto-check moved to two neat cards, and the release history became a feed where the current version is highlighted. And yes, the Settings screen and the separate window are now the same screen.",
+      "The second half of the release is the app page in the Store. We stopped making it \"like everyone else\": a banner at the top in the color of the app itself, a large icon, publisher, and tags. Under it is a strip of four facts — category, size, version, how it launches. On the right is a card with installation, progress, a \"To taskbar\" button, and package details, on the left — previews, description, features, and similar programs.",
+      "We want both the system update and the installation of a new program to feel equally calm: open, understand, press one button. That's exactly what 1.6.2 is about.",
+      "Also: screens now fade in softly, and the app page has real screenshots, not mockups. Web placeholders are gone from the Store: Discord, FreeTube, Figma, ONLYOFFICE, GitHub Desktop, and WhatsApp via ZapZap are installed as regular programs and launched. We simply removed Spotify without a stable Linux client; instead of YouTube, we have FreeTube.",
+      "A little thing that had been annoying for years: after the splash, the desktop would flash for a moment, and only then would the lock screen appear. Now the login screen prepares under the splash and opens immediately. And in Settings, the profile stopped being a list of gray fields — name, avatar, and password are gathered on one live page."
     ]
   },
   {
@@ -406,6 +602,14 @@
       "Раньше настоящие иконки появлялись только у Firefox и VLC — потому что только они уже лежали в rootfs, и сборщик мог вытащить PNG из пакета. Chromium, GIMP, Telegram и остальные показывали запасной значок оболочки.",
       "Теперь магазин сам скачивает иконки по сети в /usr/share/gtos/app-icons, а пока файл качается — Image может взять https напрямую. В образ больше не нужно паковать десятки PNG: место экономится, каталог выглядит живым.",
       "Заодно на безопасном столе между пунктами появилось нормальное расстояние — список больше не выглядит слипшимся."
+    ],
+    "title_en": "Store icons — from the web, not the image",
+    "excerpt_en": "App icons no longer depend on whether the package is in the live image. We pull them from the internet and put them in the cache.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "Previously, real icons only appeared for Firefox and VLC — because only they were already in the rootfs, and the builder could pull the PNG from the package. Chromium, GIMP, Telegram, and others showed a fallback shell icon.",
+      "Now the store downloads icons over the network to /usr/share/gtos/app-icons, and while the file is downloading — Image can take the https directly. There's no longer a need to pack dozens of PNGs into the image: space is saved, and the catalog looks alive.",
+      "At the same time, proper spacing appeared between items on the safe desktop — the list no longer looks stuck together."
     ]
   },
   {
@@ -427,6 +631,16 @@
       "Страница приложения тоже повзрослела: хлебные крошки, обложка в тон витрины, три карточки о том, как программа работает в GT/OS, блок «Похожие приложения» и, наконец, кнопка «Удалить» — если передумали.",
       "Для тех, кто любит строгий вид, в настройках панели задач появился стиль «Линия»: никаких плавающих плашек, ровная полоса во всю ширину. А если значки выровнены влево, Пуск теперь открывается там же, где вы на него нажали, а не посреди экрана.",
       "Раскладку можно переключать на ходу: Ctrl+Пробел или Win+Пробел, и на секунду в центре появится подсказка РУС или ENG. В тексте теперь живут цветные эмодзи 🎉, а безопасный стол по Ctrl+Alt+Del стал тише: пункты помельче и три тонкие иконки в углу."
+    ],
+    "title_en": "A store that breathes, and a taskbar that became a line",
+    "excerpt_en": "The store cover finally scrolls away with the catalog, the download doesn't freeze at 2%, and the taskbar can be stretched into a thin line.",
+    "date_label_en": "17 November 2026",
+    "body_en": [
+      "You would open the GT Store, spin the wheel — and the large cover at the top stood still while the apps crawled under it. This happened because the cover lived outside the scrollable area. Now the entire catalog is one feed: the cover goes up like a regular storefront, and it's become live — every eight seconds it shows the next app from the selection and pauses when you hover your mouse over it.",
+      "The most annoying little thing was in the installation: the bar reached two percent and stayed there as if everything had broken. In fact, the download was going on, it's just that the first megabytes were being counted from scratch again. We rewrote the calculation — as long as the server responds, the bar moves smoothly with the caption \"Connecting to server...\", and then grows only forward.",
+      "The app page has also matured: breadcrumbs, a cover matching the storefront, three cards about how the program works in GT/OS, a \"Similar apps\" block, and finally, an \"Uninstall\" button — if you changed your mind.",
+      "For those who like a strict look, a \"Line\" style appeared in the taskbar settings: no floating plates, a smooth bar across the full width. And if the icons are aligned to the left, Start now opens where you clicked on it, not in the middle of the screen.",
+      "The layout can be switched on the fly: Ctrl+Space or Win+Space, and a RUS or ENG hint will appear in the center for a second. Colored emojis 🎉 now live in text, and the safe desktop on Ctrl+Alt+Del has become quieter: items are smaller and three thin icons are in the corner."
     ]
   },
   {
@@ -445,6 +659,13 @@
     "body": [
       "Блок «Элементы панели задач» теперь про GT/OS: обзор столов, центр уведомлений, угол «показать рабочий стол», метки, бейджи, браузер и почта — без чужих названий вроде «мини-приложения» и «возобновить».",
       "В диспетчере задач правый клик по строке открывает меню: завершить задачу, дерево процессов, перейти к окну, свернуть, сведения и обновить список."
+    ],
+    "title_en": "Taskbar Items are Yours, and Task Manager with RMB",
+    "excerpt_en": "Taskbar settings no longer contain Windows items. In Task Manager, a right-click ends the process.",
+    "date_label_en": "November 17, 2026",
+    "body_en": [
+      "The \"Taskbar items\" block is now all about GT/OS: desktop overview, notification center, \"show desktop\" corner, labels, badges, browser, and mail — without foreign names like \"mini-apps\" and \"resume\".",
+      "In Task Manager, a right-click on a row opens a menu: end task, process tree, go to window, minimize, details, and refresh list."
     ]
   },
   {
@@ -463,6 +684,13 @@
     "body": [
       "Безопасный стол больше не карточками на тёмно-зелёном. Теперь это чёрный экран в духе CAD: список действий по центру, зелёная «Отмена» в стиле GT/OS и знакомые пункты — блокировка, смена пользователя, выход, пароль, диспетчер — плюс контрольный центр, параметры, безопасный режим и питание.",
       "На панели метки окон не просто включаются: название выезжает и проявляется, когда приложение открыто, и так же спокойно уходит, когда окно закрыли."
+    ],
+    "title_en": "Black Secure Desktop and Live Taskbar Labels",
+    "excerpt_en": "Ctrl+Alt+Delete opens a calm black screen with session actions. Taskbar labels appear smoothly.",
+    "date_label_en": "November 17, 2026",
+    "body_en": [
+      "The Secure Desktop is no longer cards on dark green. Now it's a black screen in the spirit of CAD: a list of actions in the center, a green \"Cancel\" in GT/OS style, and familiar items — lock, switch user, sign out, password, task manager — plus control center, settings, safe mode, and power.",
+      "On the taskbar, window labels don't just turn on: the name slides out and fades in when the app is open, and leaves just as calmly when the window is closed."
     ]
   },
   {
@@ -480,6 +708,13 @@
     "body": [
       "Опция «Показывать метки окон» раньше подписывала каждый значок на панели — даже пустые закрепы, у которых ещё нет окна.",
       "Теперь метка рядом со значком появляется только пока приложение открыто. Закрыл окно — снова только иконка. Так панель остаётся читаемой и не разъезжается от названий «на будущее»."
+    ],
+    "title_en": "Taskbar Labels — Only When the Window is Open",
+    "excerpt_en": "Pinned icons without windows are compact again: the name appears together with the application.",
+    "date_label_en": "November 17, 2026",
+    "body_en": [
+      "The \"Show window labels\" option used to label every icon on the taskbar — even empty pins that don't have a window yet.",
+      "Now, the label next to the icon appears only while the application is open. Close the window — and it's back to just the icon. This keeps the taskbar readable and prevents it from expanding with names for \"the future\"."
     ]
   },
   {
@@ -498,6 +733,14 @@
       "Раньше персонализация панели больше обещала, чем давала: клик по «списку» просто крутил значение по кругу, выравнивание «Слева → По центру» раздувало док, а названия окон на панели негде было включить.",
       "В 1.6.1 это другой разговор. Открываешь Параметры → Персонализация → Панель задач — и выбираешь из настоящего меню. Можно показать метки рядом со значками. Можно подвинуть панель и вернуться назад, не получая широкую пустую полосу.",
       "Это маленький релиз про ощущение контроля: стол остаётся знакомым, а панель перестаёт быть чужой."
+    ],
+    "title_en": "A Taskbar That Finally Feels Like Your Own",
+    "excerpt_en": "In 1.6.1, the taskbar is truly customizable: lists, window labels, alignment without surprises.",
+    "date_label_en": "November 16, 2026",
+    "body_en": [
+      "Previously, taskbar personalization promised more than it delivered: clicking \"list\" just cycled through values, \"Left → Center\" alignment bloated the dock, and window names on the taskbar couldn't be enabled anywhere.",
+      "In 1.6.1, it's a different story. Open Settings → Personalization → Taskbar — and choose from a real menu. You can show labels next to icons. You can move the taskbar and come back without getting a wide empty strip.",
+      "This is a small release about the feeling of control: the desktop remains familiar, and the taskbar stops being a stranger."
     ]
   },
   {
@@ -514,6 +757,12 @@
     ],
     "body": [
       "В Параметры → Персонализация появилась большая кнопка «Панель задач». Оттуда настраиваются положение и размер, выравнивание значков, представление задач, автоскрытие, бейджи, мигание и щелчок в углу, чтобы свернуть окна — всё сохраняется вместе со столом."
+    ],
+    "title_en": "Taskbar — A Dedicated Page in Personalization",
+    "excerpt_en": "A large button in personalization opens taskbar settings: position, size, items, and behavior.",
+    "date_label_en": "November 16, 2026",
+    "body_en": [
+      "In Settings → Personalization, a large \"Taskbar\" button has appeared. From there, you can configure position and size, icon alignment, task view, auto-hide, badges, flashing, and the corner click to minimize windows — everything is saved along with the desktop."
     ]
   },
   {
@@ -531,6 +780,13 @@
     "body": [
       "Установка из Магазина раньше могла застыть на «8%» без объяснений: непонятно, качается ли файл, ждёт ли apk или просто умер процесс. Теперь полоска живая — мегабайты, скорость, оценка остатка и красное предупреждение, если прогресс давно не двигается.",
       "Cursor при битом V8 snapshot пытается починить распаковку сам и стартует с нормальными флагами под X11. Firefox из Магазина закрывается с панели задач по-настоящему, а не только «в уме» оболочки."
+    ],
+    "title_en": "The Store is No Longer Silent at Eight Percent",
+    "excerpt_en": "You can see how much has been downloaded and if it's stuck. Cursor fixes itself, Firefox closes from the taskbar.",
+    "date_label_en": "November 16, 2026",
+    "body_en": [
+      "Installation from the Store used to freeze at \"8%\" without explanation: it wasn't clear if the file was downloading, waiting for apk, or if the process had just died. Now the progress bar is alive — megabytes, speed, estimated time remaining, and a red warning if progress hasn't moved for a long time.",
+      "When a V8 snapshot is broken, Cursor tries to fix the extraction itself and starts with normal flags under X11. Firefox from the Store closes from the taskbar for real, not just \"in the shell's mind\"."
     ]
   },
   {
@@ -549,6 +805,13 @@
     "body": [
       "На главной в рамке ноутбука больше не собранный из кусочков макет: там кадр настоящего рабочего стола — проводник, терминал, док с клевером и ночной берег на обоях.",
       "В установщике карточка с объёмом тоже перестала быть декорацией. Размер установки берётся из содержимого образа, требуемое место — с запасом под загрузчик, обновления и данные. Дискеты и loop-устройства из списка целевых дисков убраны."
+    ],
+    "title_en": "Real Desktop on the Homepage and Honest Gigabytes",
+    "excerpt_en": "The Hero section shows a live GT/OS screenshot. In the installer, size and space requirements are calculated from the image.",
+    "date_label_en": "November 16, 2026",
+    "body_en": [
+      "The laptop frame on the homepage is no longer a mockup assembled from pieces: it's a shot of a real desktop — file manager, terminal, dock with a clover, and a night shore on the wallpaper.",
+      "In the installer, the volume card has also stopped being decorative. The installation size is taken from the image content, and the required space includes a margin for the bootloader, updates, and data. Floppy disks and loop devices have been removed from the target disk list."
     ]
   },
   {
@@ -567,6 +830,14 @@
       "Панель внизу стола больше не только «кликни и открой». Наведите на значок приложения с открытыми окнами — сверху всплывут карточки: можно сразу переключиться на нужное окно или закрыть его крестиком, не разворачивая всё подряд.",
       "Закрепление тоже стало ручным жестом: перетащите значок вдоль панели, чтобы поменять порядок, или бросьте приложение с рабочего стола на панель — оно встанет рядом с остальными. Порядок запоминается вместе с остальным столом.",
       "Заодно в лицензионном соглашении установщика прямо сказано: GT/OS — дистрибутив на базе Linux, а графическая оболочка написана с нуля, а не взята из чужой среды рабочего стола."
+    ],
+    "title_en": "Taskbar as You're Used To",
+    "excerpt_en": "Hover over an icon to see windows. Drag to pin or reorder.",
+    "date_label_en": "November 16, 2026",
+    "body_en": [
+      "The taskbar at the bottom of the desktop is no longer just \"click and open\". Hover over an application icon with open windows — cards will pop up from the top: you can immediately switch to the desired window or close it with the X without expanding everything in a row.",
+      "Pinning has also become a manual gesture: drag an icon along the taskbar to change the order, or drop an application from the desktop onto the taskbar — it will sit next to the others. The order is remembered along with the rest of the desktop.",
+      "At the same time, the installer's license agreement explicitly states: GT/OS is a Linux-based distribution, and the graphical shell is written from scratch, not taken from someone else's desktop environment."
     ]
   },
   {
@@ -584,6 +855,13 @@
     "body": [
       "Сайт больше не только на localhost: главная, блог, изменения, поддержка и страница загрузки открыты по адресу vi1wer.github.io/gtos. ISO ведёт на GitHub Releases — тот же образ 1.6, без тяжёлых файлов на Pages.",
       "Сообщество на статическом снимке читается; новые темы с локального сервера появятся при следующей выгрузке."
+    ],
+    "title_en": "GT/OS Website Online",
+    "excerpt_en": "Official pages are on GitHub Pages. ISO downloads are still from Releases.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "The website is no longer only on localhost: the main page, blog, changelog, support, and download page are open at vi1wer.github.io/gtos. The ISO link points to GitHub Releases — the same 1.6 image, without heavy files on Pages.",
+      "The community is readable on a static snapshot; new topics from the local server will appear during the next deployment."
     ]
   },
   {
@@ -600,6 +878,12 @@
     ],
     "body": [
       "В узком окне магазина кнопка «Обновить» могла вылезти за правый край: слева росли заголовок и статус, а спейсер считал ширину «на глаз». Шапка пересобрана — название обрезается по месту, поиск и обновление каталога всегда справа внутри рамки."
+    ],
+    "title_en": "\"Refresh\" is Back in the Store Header",
+    "excerpt_en": "The catalog button no longer moves off the edge of the window — search and \"Refresh\" are pinned to the right.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "In a narrow store window, the \"Refresh\" button could slip past the right edge: the header and status grew on the left, and the spacer calculated width \"by eye\". The header has been rebuilt — the title is truncated to fit, and search and catalog updates are always on the right inside the frame."
     ]
   },
   {
@@ -617,6 +901,13 @@
     "body": [
       "Заход в Центр обновлений снова мог подвесить весь стол: при старте сеанса уже крутился apk update, а вкладка тянула крупную иконку и лишние поля. Теперь проверка не стартует сама при входе — только по кнопке или тихо через минуту, если включена автопроверка.",
       "Сам экран стал легче: карточка версии, три действия (проверить / установить / перезагрузить), откат и короткая история. Без зависания на первом кадре."
+    ],
+    "title_en": "Update Center Without Freezing",
+    "excerpt_en": "The tab opens immediately: we removed the apk autostart and heavy graphics. Simpler layout — status, three buttons, history.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "Entering the Update Center could again hang the entire desktop: an apk update was already running at session start, and the tab pulled a large icon and extra fields. Now the check doesn't start by itself upon entry — only via the button or silently after a minute if auto-check is enabled.",
+      "The screen itself has become lighter: version card, three actions (check / install / reboot), rollback, and a short history. No freezing on the first frame."
     ]
   },
   {
@@ -634,6 +925,13 @@
     "body": [
       "Магазин перестали укладывать в узкий сайдбар с платформами и категориями. Сверху — название и поиск, ниже крупная подборка, дальше плитки приложений с кнопкой установки. Фильтры — чипами в одну ленту.",
       "GIMP из Alpine падал с «установка не удалась»: таймер думал, что загрузка зависла, потому что apk не качает один большой файл. Теперь для пакетной установки есть отдельная фаза и запас времени — плюс повторные попытки apk update/add."
+    ],
+    "title_en": "Store as Tiles and GIMP Without Crashes",
+    "excerpt_en": "Catalog without a sidebar — header, featured, and tiles. GIMP installation no longer fails after twelve seconds.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "We stopped fitting the Store into a narrow sidebar with platforms and categories. On top — title and search, below a large featured section, then application tiles with an install button. Filters are chips in a single ribbon.",
+      "GIMP from Alpine used to fail with \"installation failed\": the timer thought the download had frozen because apk doesn't download one large file. Now there's a separate phase and time margin for batch installation — plus retries for apk update/add."
     ]
   },
   {
@@ -651,6 +949,13 @@
     "body": [
       "Прошлая мобильная шапка пыталась быть и списком, и кнопкой одновременно — и выглядела как сломанный absolute. Мы выкинули этот подход.",
       "Теперь меню — узкая панель справа: крупная навигация, вторичные ссылки без выпадашки, затемнение фона и зелёная «Скачать GT/OS» всегда внизу. Закрывается крестиком, тапом по фону или Escape."
+    ],
+    "title_en": "Mobile Menu from Scratch",
+    "excerpt_en": "Not a column on top of the main page — it's a sidebar: large links, \"More\" block is immediately visible, \"Download\" is pinned at the bottom.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "The previous mobile header tried to be both a list and a button at the same time — and looked like a broken absolute. We threw that approach out.",
+      "Now the menu is a narrow panel on the right: large navigation, secondary links without a dropdown, background dimming, and a green \"Download GT/OS\" always at the bottom. Closes with an X, a tap on the background, or Escape."
     ]
   },
   {
@@ -669,6 +974,13 @@
     "body": [
       "Клевер вырезан с промо 1.6 и больше не сидит в круге: ни на сайте, ни в оболочке. В шапке он крупнее, на кнопке Пуск и в Центре обновлений — тоже крупный, как на промо.",
       "Вкладка «Центр обновления» раньше могла подвесить весь интерфейс: тяжёлая проверка репозиториев цеплялась к открытию. Теперь вкладка открывается сразу, а apk-проверка идёт в фоне с таймаутом — по кнопке «Проверить», без зависания."
+    ],
+    "title_en": "Clover Without a Circle and Update Center Without Freezing",
+    "excerpt_en": "The clover from the promo is large and without a circular background on the site and in the OS. The \"Update Center\" tab opens immediately again.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "The clover is cut from the 1.6 promo and no longer sits in a circle: neither on the website nor in the shell. In the header it's larger, on the Start button and in the Update Center — also large, as in the promo.",
+      "The \"Update Center\" tab used to hang the entire interface: a heavy repository check was attached to opening. Now the tab opens immediately, and the apk check runs in the background with a timeout — via the \"Check\" button, without freezing."
     ]
   },
   {
@@ -687,6 +999,13 @@
     "body": [
       "Открываешь Магазин — и вместо спокойного каталога видишь строку с адресом, кучу «пакет / формат / источник» и кнопку «Установить», которая уехала под бейдж. Теперь карточка простая: иконка, название, издатель, платформа; кнопка справа. В карточке приложения — описание и одна кнопка, без техпаспорта. VS Code больше не пытается ставиться пустым Alpine-пакетом: это AppImage. Если apk из репозитория не берётся — магазин тянет .apk по прямой ссылке.",
       "Иконка снова клевер — тот же, что рядом с GT/OS на промо с орбитой. Вырезали с кадра 1.6 и поставили в шапку сайта, favicon и оболочку. Никакой новой монограммы."
+    ],
+    "title_en": "Clean Store and the Clover from the Promo",
+    "excerpt_en": "Catalog without addresses and technical clutter, buttons in place. VS Code no longer crashes with \"code 1\". The icon is the same clover as on the 1.6 promo.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "You open the Store — and instead of a calm catalog, you see an address bar, a bunch of \"package / format / source\" and an \"Install\" button that has moved under the badge. Now the card is simple: icon, name, publisher, platform; button on the right. In the application card — description and one button, without a technical passport. VS Code no longer tries to install as an empty Alpine package: it's an AppImage. If an apk can't be taken from the repository — the store pulls the .apk via a direct link.",
+      "The icon is once again a clover — the same one next to GT/OS on the promo with the orbit. We cut it from the 1.6 frame and put it in the site header, favicon, and shell. No new monogram."
     ]
   },
   {
@@ -705,6 +1024,13 @@
     "body": [
       "Блок «Всё нужное уже на столе» больше не рисует чужие иконки от руки. Те же формы, что DeskIconArt в оболочке — папка, браузер с компасом, терминал, магазин — лежат SVG рядом с сайтом и с ассетами ОС.",
       "Cursor снова упирался в «Error mapping V8 startup snapshot». Это не «файл пропал»: Electron стартовал, а mmap файла снапшота ломался внутри proot. Теперь glibc-приложения вроде Cursor запускаются через родной ld-linux из Ubuntu-слоя, без proot — снапшот читается с обычного диска. Откройте Cursor ещё раз."
+    ],
+    "title_en": "Icons Like on the Desktop — and Cursor Without proot",
+    "excerpt_en": "On the website's main page — the same icons that the shell draws. Cursor bypasses proot: V8 snapshot no longer breaks on mmap.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "The \"Everything you need is already on the desktop\" block no longer draws someone else's icons by hand. The same shapes that DeskIconArt uses in the shell — folder, browser with a compass, terminal, store — sit as SVGs next to the website and OS assets.",
+      "Cursor again hit \"Error mapping V8 startup snapshot\". This isn't \"file missing\": Electron started, but mmap of the snapshot file broke inside proot. Now glibc applications like Cursor run through the native ld-linux from the Ubuntu layer, without proot — the snapshot is read from a regular disk. Open Cursor again."
     ]
   },
   {
@@ -722,6 +1048,13 @@
     "body": [
       "После всех починок Cursor наконец дошёл до самого Electron, и тот честно сказал: «Error mapping V8 startup snapshot file». Это хороший знак — библиотеки найдены, программа запустилась. Не хватило одного файла рядом с собой.",
       "AppImage запускает Electron через ярлык usr/bin/cursor. В proot программа спрашивает «где я лежу?» и получает путь ярлыка, а не настоящего файла, — и ищет свои ресурсы не в той папке. Теперь GT/OS запускает настоящий бинарник напрямую и на всякий случай кладёт ссылки на ресурсы рядом с ярлыком. Откройте Cursor ещё раз: на виртуалке без ускорения первое окно может появиться через пару минут."
+    ],
+    "title_en": "Cursor Almost Made It: The Story of One Shortcut",
+    "excerpt_en": "glibc and AppRun were already working, Electron started — and crashed, unable to find the V8 snapshot. A shortcut in usr/bin was to blame.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "After all the fixes, Cursor finally reached Electron itself, and it honestly said: \"Error mapping V8 startup snapshot file\". This is a good sign — libraries found, program started. One file was missing nearby.",
+      "AppImage launches Electron via a usr/bin/cursor shortcut. In proot, the program asks \"where am I?\" and gets the shortcut path instead of the real file — and looks for its resources in the wrong folder. Now GT/OS launches the actual binary directly and, just in case, places links to resources next to the shortcut. Open Cursor again: on a VM without acceleration, the first window might appear after a couple of minutes."
     ]
   },
   {
@@ -740,6 +1073,13 @@
     "body": [
       "Пункт «О системе» в Параметрах уезжал за нижний край окна: список разделов был длиннее панели и не умел прокручиваться. Теперь меню слева — во Flickable, а карточки железа на странице «О системе» стоят сеткой 2×2 и не выпирают за ширину.",
       "Cursor снова ругался на AppRun, но в логе рядом было честнее: Permission denied. Каталог после распаковки оставался закрытым для test2 и других учёток. Теперь права выставляются сразу, а при битой установке ремонт сносит старый каталог и собирает его заново из кэша AppImage. Сообщения в тостах укорочены — длинный хвост лога больше не расползается по карточке."
+    ],
+    "title_en": "\"About System\" in a Frame and Cursor Without Permission Denied",
+    "excerpt_en": "Settings sidebar menu got scrolling. Cursor extraction is open to all session users.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "The \"About system\" item in Settings slipped past the bottom edge of the window: the section list was longer than the panel and couldn't scroll. Now the menu on the left is in a Flickable, and the hardware cards on the \"About system\" page are in a 2x2 grid and don't protrude past the width.",
+      "Cursor complained about AppRun again, but the nearby log was more honest: Permission denied. The directory remained closed to test2 and other accounts after extraction. Now permissions are set immediately, and in case of a broken installation, the repair deletes the old directory and reassembles it from the AppImage cache. Toast messages have been shortened — the long log tail no longer spreads across the card."
     ]
   },
   {
@@ -758,6 +1098,13 @@
     "body": [
       "Раньше кнопка «Переключить сеанс» в Параметрах иногда отвечала «Пользователь не найден», хотя учётка test2 была на виду. Список брал людей и из файла профилей, и из папки /home, а переключение смотрело только в JSON — и в QML ещё ломалась проверка массива. Теперь профиль подхватывается из домашнего каталога, если его не было в списке, и сеанс переключается нормально.",
       "На экране блокировки, когда уже открыто поле пароля, слева внизу появляются аватары: сначала тот, под кем вы входите, затем остальные. Нажатие на другого пользователя плавно меняет аватар и имя — остаётся только ввести пароль этой учётки."
+    ],
+    "title_en": "User Switching Right on the Lock Screen",
+    "excerpt_en": "Bottom left — current login and other accounts. Pressing smoothly switches the profile. Plus a fix for \"User not found\".",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "Previously, the \"Switch session\" button in Settings sometimes replied \"User not found\", even though the test2 account was in plain sight. The list took people from both the profiles file and the /home folder, but switching only looked in the JSON — and in QML the array check was also broken. Now the profile is picked up from the home directory if it wasn't in the list, and the session switches normally.",
+      "On the lock screen, when the password field is already open, avatars appear at the bottom left: first the one you're logging in as, then the others. Clicking on another user smoothly changes the avatar and name — you just have to enter the password for that account."
     ]
   },
   {
@@ -776,6 +1123,13 @@
     "body": [
       "AppImage — это маленький ELF-загрузчик и следом сжатый squashfs с программой. Внутри загрузчика Cursor случайно встречаются те же четыре байта «hsqs», что и у настоящей файловой системы. Наш установщик брал первое совпадение, распаковывал мусор и оставлял каталог без AppRun. Сообщение об ошибке было честным — файла действительно не было.",
       "Теперь смещение проверяется по заголовку: версия squashfs 4, размер блока и длина хвоста файла. Ложные маркеры отбрасываются. Если у вас уже стоит битая копия, просто снова откройте Cursor из Магазина — оболочка перепакует её из кэша AppImage, без повторной загрузки на сотни мегабайт."
+    ],
+    "title_en": "Why Cursor Lost Its AppRun",
+    "excerpt_en": "The message \"no AppRun in squashfs-root\" is not about glibc. The installer was extracting the wrong piece of the AppImage.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "An AppImage is a small ELF loader followed by a compressed squashfs with the program. Inside the Cursor loader, the same four bytes \"hsqs\" as a real file system happen to occur by chance. Our installer took the first match, extracted garbage, and left a directory without AppRun. The error message was honest — the file really wasn't there.",
+      "Now the offset is checked by the header: squashfs version 4, block size, and file tail length. False markers are discarded. If you already have a broken copy, just open Cursor from the Store again — the shell will repack it from the AppImage cache, without redownloading hundreds of megabytes."
     ]
   },
   {
@@ -795,6 +1149,14 @@
       "Самое обидное в этой истории — центр уведомлений всё это время честно помнил каждое сообщение. Список жил в памяти и сохранялся на диск, но карточки в ленте описывались одним словом там, где QML ждал готовый шаблон. Оболочка молча рисовала пустоту, и казалось, что уведомления просто исчезают. Теперь лента снова показывает и свежие, и старые сообщения, а убрать карточку можно только крестиком: случайный клик по уведомлению больше его не удаляет.",
       "С Cursor вышло похоже. Готовый glibc-слой мы собирали на Windows, а NTFS не умеет в Linux-симлинки, поэтому сборщик их пропускал. Внешне всё выглядело нормально: файлы на месте, проверки зелёные. Но Electron ищет не libX11.so.6.4.0, а короткое имя libX11.so.6, а загрузчик — ld-linux по своему привычному пути. Ни того, ни другого в образе не было, плюс файлы теряли бит исполнения.",
       "Теперь слой собирается потоково, из архива в архив, и 6 600 ярлыков доезжают до системы нетронутыми. Мы добавили библиотеки, которые требует сам VS Code: libsecret, libxkbfile, libxss. Старый сломанный слой распознаётся по номеру версии и при первом запуске перераспаковывается сам. Откройте Cursor из Магазина: первый раз подготовка займёт около минуты, дальше он стартует сразу."
+    ],
+    "title_en": "Empty Feed and Lost Shortcuts: Two Errors Hiding in Plain Sight",
+    "excerpt_en": "Notification Center remembered everything but showed nothing. Cursor wouldn't start because the glibc layer was built on Windows and lost symlinks.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "The most frustrating part of this story is that the notification center honestly remembered every message all this time. The list lived in memory and was saved to disk, but the cards in the feed were described with a single word where QML expected a ready-made template. The shell silently drew emptiness, and it seemed that notifications were simply disappearing. Now the feed shows both fresh and old messages again, and you can only remove a card with the X: an accidental click on a notification no longer deletes it.",
+      "Something similar happened with Cursor. We built the ready-made glibc layer on Windows, and NTFS doesn't know how to do Linux symlinks, so the builder skipped them. Outwardly, everything looked fine: files in place, checks green. But Electron doesn't look for libX11.so.6.4.0, it looks for the short name libX11.so.6, and the loader looks for ld-linux by its usual path. Neither was in the image, plus the files lost their execution bit.",
+      "Now the layer is built in a stream, from archive to archive, and 6,600 shortcuts reach the system untouched. We added libraries that VS Code itself requires: libsecret, libxkbfile, libxss. The old broken layer is recognized by its version number and re-extracts itself on the first run. Open Cursor from the Store: the first time, preparation will take about a minute, after that it will start immediately."
     ]
   },
   {
@@ -813,6 +1175,13 @@
     "body": [
       "Сообщение «Не удалось подготовить glibc: таймаут» было не про сеть — оболочка ждала setup дольше четырёх секунд и убивала процесс. Теперь ubuntu-base и пачка .deb уже в образе, а подготовка крутится в фоне, пока вы пользуетесь столом.",
       "Тосты по-прежнему гаснут сами, но в центре уведомлений остаётся история: она сохраняется в /var/lib/gtos и поднимается после перезагрузки."
+    ],
+    "title_en": "Cursor Without \"Timeout\" and Notifications That Don't Disappear",
+    "excerpt_en": "Ubuntu base and GUI packages are in the image, setup runs in the background. Notification history is written to disk.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "The message \"Failed to prepare glibc: timeout\" was not about the network — the shell waited for setup for more than four seconds and killed the process. Now ubuntu-base and a bunch of .deb are already in the image, and preparation runs in the background while you use the desktop.",
+      "Toasts still fade out by themselves, but a history remains in the notification center: it is saved in /var/lib/gtos and persists after a reboot."
     ]
   },
   {
@@ -831,6 +1200,13 @@
     "body": [
       "AppImage Cursor — это Electron на glibc. На GT/OS он идёт через proot и Ubuntu base, но «голый» ubuntu-base без libX11/libnss, а sandbox Chromium под proot всё равно ломается.",
       "Теперь при первом setup в слой ставятся GUI-пакеты, а запуск всегда с --no-sandbox и отключённым GPU. Откройте Cursor из Магазина ещё раз — первый раз подождите докачку библиотек."
+    ],
+    "title_en": "Cursor in the Store should open again",
+    "excerpt_en": "GUI libraries were added to the glibc layer, and Electron starts with --no-sandbox — without this, Cursor on musl crashed immediately.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "Cursor AppImage is Electron on glibc. On GT/OS it runs via proot and Ubuntu base, but 'bare' ubuntu-base lacks libX11/libnss, and Chromium sandbox under proot breaks anyway.",
+      "Now GUI packages are installed into the layer during the first setup, and launch is always with --no-sandbox and GPU disabled. Open Cursor from the Store again — wait for the libraries to download the first time."
     ]
   },
   {
@@ -849,6 +1225,13 @@
     "body": [
       "При ускорении сплэша баннер терминала урезали до трёх строк, а строку ввода прибили к низу окна. Получалась чёрная дыра: сверху обрывок, снизу prompt, посередине ничего.",
       "Сейчас при открытии снова полный neoFetch с логотипом GT, а приглашение идёт сразу после вывода — как в нормальном терминале."
+    ],
+    "title_en": "The Terminal looks like a terminal again",
+    "excerpt_en": "Full GT banner and prompt right below the text — without an empty black field in the middle.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "When accelerating the splash, the terminal banner was cut to three lines, and the input line was pinned to the bottom of the window. It looked like a black hole: a fragment on top, a prompt on the bottom, and nothing in between.",
+      "Now it opens with the full neoFetch including the GT logo, and the prompt follows right after the output — like in a normal terminal."
     ]
   },
   {
@@ -867,6 +1250,13 @@
     "body": [
       "На панели и в меню «Браузер» выглядел как любой «интернет»: синий глобус. Потом пробовали тёмную орбиту — вышло слишком похоже на чужой драйвер, а не на свой браузер.",
       "Сейчас знак другой: светлое окно со вкладкой, адресной строкой и компасом. Глобус остался для сети и карт; Firefox и Chromium — со своими значками из пакета."
+    ],
+    "title_en": "GT Browser now has its own icon",
+    "excerpt_en": "The built-in browser no longer hides behind a generic globe — light window, tab, and compass.",
+    "date_label_en": "November 15, 2026",
+    "body_en": [
+      "On the panel and in the menu, 'Browser' looked like any 'internet': a blue globe. Then we tried a dark orbit — it turned out too similar to someone else's driver, rather than our own browser.",
+      "Now the sign is different: a light window with a tab, address bar, and compass. The globe remains for network and maps; Firefox and Chromium use their original package icons."
     ]
   },
   {
@@ -885,6 +1275,13 @@
     "body": [
       "На экране лицензии раньше было короткое «согласие» и скролл, который почти не слушался мышь. Перед установкой ОС это ощущается странно: вы должны прочитать условия, а не пролистать их краем глаза.",
       "Теперь там полноценный EULA в духе привычных соглашений: права, ограничения, обновления, отказ от гарантий — на языке установки. Текст длинный, поэтому скроллбар снова живой: колесо, перетаскивание бегунка и клик по дорожке."
+    ],
+    "title_en": "License in the installer — like a real agreement, not a paragraph",
+    "excerpt_en": "Full EULA in Russian and English with a working scrollbar: scroll the text, drag the thumb, click the track.",
+    "date_label_en": "November 14, 2026",
+    "body_en": [
+      "Previously, the license screen had a short 'consent' and a scrollbar that barely responded to the mouse. Before OS installation, this feels strange: you should read the terms, not just glance over them.",
+      "Now there is a full EULA in the spirit of familiar agreements: rights, limitations, updates, disclaimer of warranties — in the installation language. The text is long, so the scrollbar is alive again: wheel, dragging the thumb, and clicking the track."
     ]
   },
   {
@@ -903,6 +1300,13 @@
     "body": [
       "Раньше установщик был собран из кусков: то полноэкранный welcome, то старый мастер с рельсой слева. На макете путь другой — шесть спокойных сцен подряд.",
       "Сейчас так и есть: Земля и «Начать установку», язык с флагами, лицензия с галочкой, диски с пропуском для QEMU, параметры с чекбоксами и карточкой размера, затем прогресс с процентами и чеклистом этапов. Перезагрузка — когда всё зелёное."
+    ],
+    "title_en": "Installer 1.6 — all six screens as in the mockup",
+    "excerpt_en": "Welcome, language, license, disk, parameters, and progress with a checklist. One visual language, without the old sidebar.",
+    "date_label_en": "November 14, 2026",
+    "body_en": [
+      "Previously, the installer was assembled from pieces: either a full-screen welcome or an old wizard with a rail on the left. The mockup path is different — six calm scenes in a row.",
+      "Now it is exactly like that: Earth and 'Start Installation', language with flags, license with a checkbox, disks with a bypass for QEMU, parameters with checkboxes and a size card, then progress with percentages and a stage checklist. Reboot — when everything is green."
     ]
   },
   {
@@ -921,6 +1325,13 @@
     "body": [
       "Для 1.6 новый промо-кадр: не очередной лес с северным сиянием, а орбита — Земля справа, логотип слева, бейдж 1.6 и строка UEFI · HiDPI · Real PC. Так выпуск отличается от 1.5.x и рифмуется с welcome установщика.",
       "Сам установщик довёл до макета: после welcome — язык в акценте GT/OS, затем лицензионное соглашение с галочкой, затем выбор диска с картами и пунктом «вручную». Если сессия в QEMU — можно пропустить выбор диска и сразу идти к учётке: эмулятор не должен заставлять угадывать /dev/vda."
+    ],
+    "title_en": "1.6: Promo and the installer that behaves like a product",
+    "excerpt_en": "New 1.6 promo frame, language in GT/OS green, license, and disk selection. Disk can be skipped in QEMU.",
+    "date_label_en": "November 14, 2026",
+    "body_en": [
+      "For 1.6, a new promo frame: not another forest with northern lights, but an orbit — Earth on the right, logo on the left, 1.6 badge, and the string 'UEFI · HiDPI · Real PC'. This way, the release differs from 1.5.x and rhymes with the installer's welcome screen.",
+      "The installer itself is brought to the mockup: after welcome — language in GT/OS accent, then the license agreement with a checkbox, then disk selection with maps and a 'manual' option. If the session is in QEMU — disk selection can be skipped to go straight to the account: the emulator shouldn't force guessing /dev/vda."
     ]
   },
   {
@@ -939,6 +1350,13 @@
     "body": [
       "После экрана с Землёй не должно быть жёсткой смены кадра. Теперь welcome уходит в сторону и растворяется, а сцена выбора языка проявляется снизу — спокойно, за полсекунды.",
       "Сам язык сделали по макету: тёмные горные обои, верхняя лента шагов, список с флагами (русский, English, Deutsch, Español, Français) и зелёная «Далее». Боковую колонку на этом шаге убрали — она появляется уже на диске и дальше."
+    ],
+    "title_en": "Language selection in the installer — as a separate scene",
+    "excerpt_en": "From welcome to language — a smooth transition. Next: mountains, flags, and the 'Next' button, without the side step bar.",
+    "date_label_en": "November 14, 2026",
+    "body_en": [
+      "There should be no harsh frame change after the Earth screen. Now the welcome fades away and shifts to the side, while the language selection scene appears from below — calmly, in half a second.",
+      "The language screen itself is made according to the mockup: dark mountain wallpaper, top step bar, list with flags (Russian, English, Deutsch, Español, Français), and a green 'Next' button. The sidebar was removed at this step — it appears starting from the disk selection."
     ]
   },
   {
@@ -957,6 +1375,13 @@
     "body": [
       "Раньше установщик сразу кидал в боковую ленту шагов и выбор языка. Это удобно инженеру, но холодно для первого впечатления.",
       "Теперь первый кадр — горизонт Земли с бирюзовым рассветом, логотип, «Больше, чем просто система.» и кнопка «Начать установку». Фон отдельный: орбита без текста, чтобы поверх спокойно лежал интерфейс. Дальше — язык, диск, учётка, проверка."
+    ],
+    "title_en": "The installer starts with a screen, not a list of steps",
+    "excerpt_en": "Open 'Installation' — Earth from orbit, GT/OS clover, and 'Start Installation'. Dedicated wallpaper was made for this.",
+    "date_label_en": "November 14, 2026",
+    "body_en": [
+      "Previously, the installer immediately threw you into the sidebar with steps and language selection. Convenient for an engineer, but cold for a first impression.",
+      "Now the first frame is the Earth horizon with a turquoise dawn, the logo, 'More than just a system.', and a 'Start Installation' button. The background is separate: an orbit without text, so the interface can rest comfortably on top. Then — language, disk, account, verification."
     ]
   },
   {
@@ -975,6 +1400,13 @@
     "body": [
       "В Контрольном центре у «Мыши» и «Устройств HID» были аккуратные глифы — и поверх них яркий цветной квадрат. То же самое у приложения «Установка»: диск со стрелкой тонул в бирюзовой плитке. На маленьком размере в навигаторе это выглядело как пятно, а не как иконка.",
       "Подложки убрали. Остались сами предметы: мышь, блок HID, диск со стрелкой. На сплэше снова идут дом, сеть, Wi‑Fi и погода — но в фоне: полоска не стопорится, пока shell делает свою работу."
+    ],
+    "title_en": "Mouse, HID, and 'Installation' — without colored squares",
+    "excerpt_en": "Device and installer icons no longer sit on blue, purple, or turquoise backgrounds. Just the shape itself.",
+    "date_label_en": "November 8, 2026",
+    "body_en": [
+      "In the Control Center, 'Mouse' and 'HID Devices' had neat glyphs — and a bright colored square over them. The same was true for the 'Installation' app: a disk with an arrow was drowning in a turquoise tile. At small sizes in the navigator, it looked like a blotch rather than an icon.",
+      "The backgrounds are gone. Only the items remain: mouse, HID block, disk with an arrow. On the splash, home, network, Wi-Fi, and weather appear again — but in the background: the bar doesn't stall while the shell does its work."
     ]
   },
   {
@@ -993,6 +1425,13 @@
     "body": [
       "Раздел «Бэкапы» в Контрольном центре был собран на скорую руку: три переключателя расписания, огромная зелёная кнопка и «Очистить диск» сбоку — как будто это черновик, а не системная панель.",
       "Сейчас сверху понятный статус: сколько копий, включено ли расписание, когда был последний запуск. Расписание — аккуратный сегмент на всю ширину. Действия разделены: «Создать копию сейчас» и отдельно «Очистить временные». Список копий с пустым состоянием и нормальными карточками на восстановление."
+    ],
+    "title_en": "Backups in the Control Center no longer look like a draft",
+    "excerpt_en": "Status, schedule, and copy list — in separate blocks. No more messy piles of 'Off / Daily / Clean disk' buttons.",
+    "date_label_en": "November 8, 2026",
+    "body_en": [
+      "The 'Backups' section in the Control Center was assembled in a rush: three schedule switches, a huge green button, and 'Clean disk' on the side — as if it were a draft, not a system panel.",
+      "Now there's a clear status at the top: how many copies, whether the schedule is on, when the last run was. The schedule is a neat full-width segment. Actions are separated: 'Create copy now' and separately 'Clean temporary files'. The copy list has an empty state and proper restoration cards."
     ]
   },
   {
@@ -1011,6 +1450,13 @@
     "body": [
       "Сценарий простой: система только показала часы на экране блокировки, вы сразу кликаете или жмёте клавишу — и на мгновение всё стоит. Это не «сломанный» lock. Пока вы уже видели вход, оболочка ещё догоняла домашнюю папку, сеть, Wi‑Fi, список приложений и погоду через синхронные вызовы в том же потоке, что и анимация.",
       "Теперь эти фазы идут на сплэше. Экран блокировки появляется, когда подготовка уже закончена; клик по нему больше не конкурирует с curl и scan Wi‑Fi. Сетевой каталог магазина подтягивается чуть позже, уже спокойно, без гонки с первым нажатием."
+    ],
+    "title_en": "Why the lock screen 'froze' immediately after boot",
+    "excerpt_en": "If you clicked the lock in the first second after the splash, the shell could hang. Heavy work was moved back to boot.",
+    "date_label_en": "November 7, 2026",
+    "body_en": [
+      "The scenario is simple: the system just showed the clock on the lock screen, you immediately click or press a key — and for a moment everything stands still. This isn't a 'broken' lock. While you already saw the login, the shell was still catching up with the home folder, network, Wi-Fi, app list, and weather via synchronous calls in the same thread as the animation.",
+      "Now these phases happen during the splash. The lock screen appears when the preparation is already finished; clicking it no longer competes with curl and Wi-Fi scans. The Store's network catalog is pulled a bit later, calmly, without a race against the first click."
     ]
   },
   {
@@ -1030,6 +1476,14 @@
       "До 1.6 официальный ISO уверенно жил в мире Legacy BIOS и QEMU. На новых ноутбуках без Ventoy это тупик. Теперь образ грузится и по BIOS, и по UEFI: в ISO лежит El Torito EFI и `/EFI/BOOT/BOOTX64.EFI`, а рядом с файлом — `.sha256`, чтобы убедиться, что скачали именно то, что выложили.",
       "Первый вход больше не «имя и пароль — и сразу в стол». Четыре шага: учётка, язык, сеть, советы по бэкапам. В Параметрах появился масштаб 100–200% для HiDPI. Центр обновлений выстроили в понятную цепочку: проверить → установить → установить и перезагрузить.",
       "После сна сеть и звук поднимаются снова, а при старте сеанса Master/PCM уже unmuted. Safe Mode и Ctrl+Alt+Delete из 1.5.6 никуда не делись — просто под ними наконец нормальный фундамент для железа."
+    ],
+    "title_en": "1.6: What the OS needs to reach a real PC",
+    "excerpt_en": "Out-of-the-box UEFI, SHA256 verification, HiDPI scaling, proper onboarding, and 'check — install — reboot' updates.",
+    "date_label_en": "November 7, 2026",
+    "body_en": [
+      "Before 1.6, the official ISO lived confidently in the world of Legacy BIOS and QEMU. On new laptops without Ventoy, this is a dead end. Now the image boots both via BIOS and UEFI: the ISO contains El Torito EFI and `/EFI/BOOT/BOOTX64.EFI`, with a `.sha256` file nearby to ensure you downloaded exactly what was released.",
+      "First login is no longer 'username and password — and straight to desktop'. Four steps: account, language, network, backup tips. Settings now feature 100–200% scaling for HiDPI. The Update Center is built into a clear chain: check → install → install and reboot.",
+      "Network and sound wake up after sleep, and Master/PCM is already unmuted at session start. Safe Mode and Ctrl+Alt+Delete from 1.5.6 haven't gone anywhere — they just finally have a proper foundation for hardware underneath."
     ]
   },
   {
@@ -1049,6 +1503,14 @@
       "В меню загрузки ISO и в GRUB после установки появился пункт Safe Mode. Система поднимается с минимумом служб: без автоподъёма Wi‑Fi и печати, без фоновой подгрузки каталога магазина. На экране — полоска «Безопасный режим», чтобы сразу было понятно, где вы. Из Ctrl+Alt+Delete можно запросить перезагрузку именно в safe mode; в QEMU удобно `python run.py --safe`.",
       "Параллельно меняем вывеску: GT/OS — продукт Glukhov Mikhail. На сайте, в подвале и в «О нас» больше нет Glukhov Technologies — только имя автора.",
       "Все ISO от 1.0 до текущего выпуска выкладываем релизами на GitHub, чтобы скачать образ можно было не только с сайта."
+    ],
+    "title_en": "Safe Mode and the name on the cover: Glukhov Mikhail",
+    "excerpt_en": "If the shell is acting up — boot into Safe Mode. And GT/OS itself is now officially a product of Glukhov Mikhail, with images on GitHub.",
+    "date_label_en": "November 7, 2026",
+    "body_en": [
+      "A Safe Mode entry has appeared in the ISO boot menu and in GRUB after installation. The system starts with minimum services: no Wi-Fi auto-connect or printing, no background Store catalog loading. A 'Safe Mode' bar appears on the screen so you know exactly where you are. You can request a reboot into Safe Mode from Ctrl+Alt+Delete; in QEMU, `python run.py --safe` is convenient.",
+      "At the same time, we're changing the branding: GT/OS is a product of Glukhov Mikhail. On the website, in the footer, and in 'About Us', there is no more Glukhov Technologies — only the author's name.",
+      "All ISOs from 1.0 to the current release are being posted as GitHub releases so that the image can be downloaded from more than just the website."
     ]
   },
   {
@@ -1069,6 +1531,15 @@
       "Пока магазин качает пакет или идёт резервная копия, в панели задач появляется индикатор операций: счётчик и список с процентами. Не нужно гадать, «висит» ли установка — прогресс на виду, одним кликом.",
       "Бэкапы больше не только «нажал кнопку». В Контрольном центре можно включить ежедневное или еженедельное расписание: ночью система сама сложит Документы, Загрузки и рабочий стол. Рядом — очистка временных файлов и корзины.",
       "В быстрых настройках появились экономия заряда и тихие часы, в Параметрах — автоблокировка после бездействия, а Meta+N открывает быструю заметку прямо в Документы. Мелочи, но именно они делают день спокойнее."
+    ],
+    "title_en": "When you need to cover everything: Ctrl+Alt+Delete and calm backups",
+    "excerpt_en": "1.5.6 introduces a full-screen secure desktop, an operation indicator in the dock, and automated scheduled backups — plus little things that really save the day.",
+    "date_label_en": "November 3, 2026",
+    "body_en": [
+      "Sometimes you just need to stop the hustle on the screen: hide windows from eyes, switch users, or log out calmly. In GT/OS 1.5.6, the Ctrl+Alt+Delete combination opens a secure desktop — a dark full-screen panel over all applications. From there, you can lock the session, switch accounts, log out, open Task Manager, reboot, or shut down the machine. In QEMU, where the host often intercepts Delete, Ctrl+Alt+End and Ctrl+Alt+Backspace work.",
+      "While the Store downloads a package or a backup is in progress, an operation indicator appears in the taskbar: a counter and a list with percentages. No need to guess if the installation is 'stuck' — progress is in view with one click.",
+      "Backups are no longer just 'press a button'. In the Control Center, you can enable a daily or weekly schedule: at night, the system will automatically back up Documents, Downloads, and the desktop. Nearby are tools for cleaning temporary files and the trash.",
+      "Quick Settings now include power saving and quiet hours, Settings feature auto-lock after inactivity, and Meta+N opens a quick note directly in Documents. Small things, but they are exactly what makes the day calmer."
     ]
   },
   {
@@ -1087,6 +1558,14 @@
       "Старые быстрые настройки выглядели как набор серых прямоугольников с текстом. Теперь это одна панель в языке GT/OS: тёмный фон, зелёный акцент, иконки сети, Bluetooth, «Не беспокоить» и ночного света.",
       "Громкость и яркость — отдельные полосы со скруглённым бегунком. Клик по иконке динамика включает mute. Внизу — буфер, монитор, блокировка и вход в Параметры.",
       "Страница Wi‑Fi тоже подтянута: нормальный переключатель, список сетей с уровнем сигнала и понятными статусами вместо символа «◕»."
+    ],
+    "title_en": "Quick Settings that are pleasant to look at",
+    "excerpt_en": "The panel near the clock was rebuilt: tiles with icons, volume and brightness sliders, network without random characters.",
+    "date_label_en": "November 3, 2026",
+    "body_en": [
+      "Old Quick Settings looked like a set of gray rectangles with text. Now it's a single panel in GT/OS language: dark background, green accent, icons for network, Bluetooth, 'Do Not Disturb', and night light.",
+      "Volume and brightness are separate bars with a rounded thumb. Clicking the speaker icon toggles mute. At the bottom: buffer, monitor, lock, and access to Settings.",
+      "The Wi-Fi page is also improved: a proper switch, a list of networks with signal levels and clear statuses instead of the '◕' symbol."
     ]
   },
   {
@@ -1105,6 +1584,14 @@
       "Раньше «Установить» в Магазине почти всегда значило apk из Alpine. Теперь у каждого приложения есть платформа: Alpine, Linux, Windows или веб. Слева в Магазине можно отфильтровать каталог — и сразу видно, что к чему.",
       "Linux-пакеты приходят как AppImage или .deb: установщик качает файл, распаковывает его в /var/lib/gtos/apps и делает ярлык запуска. В каталоге уже есть Obsidian, VSCodium, Bitwarden Desktop и Joplin.",
       "Windows-приложения идут через Wine: при первой установке Wine подтянется сам, затем ставится Notepad++, PuTTY, 7-Zip или WinSCP. Это не эмуляция всей Windows, но привычные .exe уже можно открыть из Магазина GT/OS."
+    ],
+    "title_en": "The Store is no longer just about Alpine",
+    "excerpt_en": "Install Linux AppImage and .deb, and Windows programs via Wine. A platform filter has appeared in the catalog.",
+    "date_label_en": "November 1, 2026",
+    "body_en": [
+      "Previously, 'Install' in the Store almost always meant an apk from Alpine. Now every app has a platform: Alpine, Linux, Windows, or web. On the left side of the Store, you can filter the catalog — and see what's what immediately.",
+      "Linux packages arrive as AppImage or .deb: the installer downloads the file, unpacks it to /var/lib/gtos/apps, and creates a launch shortcut. The catalog already includes Obsidian, VSCodium, Bitwarden Desktop and Joplin.",
+      "Windows applications go through Wine: on the first install, Wine will pull itself, then Notepad++, PuTTY, 7-Zip, or WinSCP are installed. This isn't full Windows emulation, but familiar .exe files can now be opened from the GT/OS Store."
     ]
   },
   {
@@ -1123,6 +1610,14 @@
       "Библиотека Галереи наконец выглядит собранной: слева плотный список альбомов с иконками и счётчиком, справа сетка превью с именем файла и сердечком избранного. Никаких расползшихся колонок и зелёной каши в навигации.",
       "Открываете снимок — и попадаете в тёмный viewer на одно фото. Сверху «Изменить», подогнать, удалить в корзину, избранное, поворот, копирование и «Открыть с помощью». Имя файла по центру, как привыкли в Windows Photos.",
       "Внизу тип, разрешение и размер, кнопка сведений, полноэкранный режим и живой зум со слайдером. Иконки панели нарисованы линиями, без эмодзи и случайных символов из шрифта."
+    ],
+    "title_en": "A Gallery where you want to scroll through shots",
+    "excerpt_en": "The album sidebar is no longer blurred, and the single photo view was assembled like Windows Photos — with proper icons and zoom.",
+    "date_label_en": "November 1, 2026",
+    "body_en": [
+      "The Gallery library finally looks organized: on the left, a dense list of albums with icons and counters; on the right, a grid of previews with filenames and favorites hearts. No more sprawling columns or green mess in navigation.",
+      "Open a shot and you enter a dark viewer for a single photo. At the top: 'Edit', fit, delete to trash, favorite, rotate, copy, and 'Open with'. The filename is centered, just like in Windows Photos.",
+      "At the bottom: type, resolution and size, details button, full-screen mode, and a live zoom with a slider. Panel icons are drawn with lines, without emojis or random characters from the font."
     ]
   },
   {
@@ -1141,6 +1636,14 @@
       "Раньше корзина на столе больше намекала, чем работала как у Windows. Теперь жест простой: берёте файл или папку на рабочем столе и отпускаете поверх значка корзины — объект перемещается в ~/.Корзина, а ярлык со стола пропадает.",
       "Из Проводника то же самое: тяните строку или значок на пункт «Корзина» в боковой панели или прямо на иконку на столе. Папки уезжают целиком. Удаление из ленты тоже идёт через корзину; если вы уже внутри неё — удаление безвозвратное.",
       "Правый клик по корзине даёт меню в духе классического: открыть, закрепить в быстром доступе и в «Пуск», очистить, создать ярлык, свойства. Переименование системного значка по-прежнему недоступно — и честно об этом говорится."
+    ],
+    "title_en": "A Trash bin you can actually drop a file into",
+    "excerpt_en": "Drag a file or folder from the desktop or Explorer — they'll go to the trash. Right-click on the trash opens a familiar menu.",
+    "date_label_en": "November 1, 2026",
+    "body_en": [
+      "Previously, the trash bin on the desktop hinted more than it worked like in Windows. Now the gesture is simple: grab a file or folder on the desktop and release it over the trash icon — the object moves to ~/.Trash, and the desktop shortcut disappears.",
+      "From Explorer, it's the same: drag a line or icon to the 'Trash' item in the sidebar or directly onto the desktop icon. Folders move entirely. Deletion from the ribbon also goes through the trash; if you're already inside it — deletion is permanent.",
+      "Right-clicking the trash gives a classic-style menu: open, pin to quick access and 'Start', empty, create shortcut, properties. Renaming the system icon remains unavailable — and we're honest about it."
     ]
   },
   {
@@ -1159,6 +1662,14 @@
       "Самое раздражающее на «настоящем» ПК — пароль Wi‑Fi в /tmp. Теперь сети пишутся в постоянный том и поднимаются ещё до оболочки. Poppler, xclip, dbus/dunst и CUPS лежат в образе, а не докачиваются «если повезёт с CDN».",
       "Скопировали путь в Проводнике — вставили в Firefox. Firefox прислал уведомление — оно попало в шторку GT через невидимый dunst. Неизвестный файл можно привязать к программе навсегда. Упала оболочка — сессия её поднимет снова.",
       "Дальше по списку: печать через lp, честный финиш установки в Магазине, канал обновления оболочки по URL и несколько учётных записей с переключением на экране блокировки. Это уже не декорации, а то, без чего daily driver не начинается."
+    ],
+    "title_en": "Daily driver foundations: Network, buffer, notifications",
+    "excerpt_en": "In 1.5.4, Wi-Fi survives reboots, Firefox shares the buffer and toasts with the tray, and files remember 'open with...'",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "The most annoying thing on a 'real' PC is the Wi-Fi password in /tmp. Now networks are written to a persistent volume and go up even before the shell. Poppler, xclip, dbus/dunst, and CUPS are in the image, not downloaded 'if CDN is lucky'.",
+      "Copied a path in Explorer — pasted in Firefox. Firefox sent a notification — it landed in the GT tray via invisible dunst. An unknown file can be permanently linked to a program. If the shell crashes, the session will bring it back up.",
+      "Next on the list: printing via lp, honest installation finish in the Store, shell update channel via URL, and multiple user accounts with switching on the lock screen. These aren't just decorations anymore, but the things without which a daily driver doesn't begin."
     ]
   },
   {
@@ -1177,6 +1688,14 @@
       "В Контрольном центре устройства больше не просто подсвечиваются. Двойной клик открывает окно свойств в духе классического диспетчера: тип, изготовитель, размещение, состояние, вкладки драйвера и событий.",
       "GT Document Viewer берёт PDF и рисует страницы через poppler — листайте, обновляйте, при необходимости отдайте файл другой программе. А «Открыть с помощью» наконец показывает весь список приложений, не три пункта в подменю.",
       "Файл без знакомого расширения получает белый листок на столе и в проводнике. Открыть его — значит сначала выбрать программу. Так и должно быть, когда система честно не знает формат."
+    ],
+    "title_en": "Device properties, PDF, and 'open with anything'",
+    "excerpt_en": "Double-click on hardware in the Control Center, PDF viewer, and a proper program selection dialog for unknown files.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "In the Control Center, devices are no longer just highlighted. A double-click opens a properties window in the spirit of a classic manager: type, manufacturer, location, status, driver, and event tabs.",
+      "GT Document Viewer takes a PDF and renders pages via poppler — scroll, refresh, or give the file to another program if needed. And 'Open with' finally shows the full app list, not just three items in a submenu.",
+      "A file without a known extension gets a white sheet icon on the desktop and in Explorer. Opening it means choosing a program first. That's how it should be when the system truly doesn't know the format."
     ]
   },
   {
@@ -1195,6 +1714,14 @@
       "Открываете снимок в Галерее — и картинка вдруг «съедает» зелень рабочего стола. Виновата была полупрозрачность окна: сквозь фото просвечивал стол. Теперь окна Галереи и Медиаплеера всегда непрозрачные, а под самим кадром лежит чёрная подложка.",
       "Погода перестала вылезать за рамки: контент в прокрутке, небо подстраивается под код погоды, метрики и прогноз читаются на цветных карточках. Виджет в шторке уведомлений рисует каплю и ветер сам — без эмодзи, которые в QEMU превращались в прямоугольники.",
       "И по именам: Галерея, Погода, Медиаплеер. Заодно починили английскую раскладку в QEMU — XKB ждёт `us`, а не `en`, плюс оболочка сама переводит кириллицу обратно в латиницу, если раскладка залипла."
+    ],
+    "title_en": "Gallery without green, Weather without clipping",
+    "excerpt_en": "Photos no longer take on the green of the desktop, Weather is brighter and fits the window, and the tray features a proper widget without squares instead of icons.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "Open a shot in the Gallery and the image suddenly 'eats' the desktop green. The culprit was window transparency: the desktop shone through the photo. Now Gallery and Media Player windows are always opaque, with a black background under the frame itself.",
+      "Weather stopped spilling over: content scrolls, the sky adapts to the weather code, metrics and forecasts are readable on colored cards. The notification tray widget draws the drop and wind itself — without emojis that turned into rectangles in QEMU.",
+      "And the names: Gallery, Weather, Media Player. We also fixed the English layout in QEMU — XKB expects 'us', not 'en', plus the shell automatically translates Cyrillic back to Latin if the layout gets stuck."
     ]
   },
   {
@@ -1213,6 +1740,14 @@
       "Галерея — это уже не одно окно «открыть картинку». Альбомы из папки «Изображения», избранное, полноэкранный просмотр, слайд-шоу, сведения о файле, поворот и отражение. Из Проводника снимок открывается плавно, а в контекстном меню есть прямой пункт «Галерея».",
       "Погода берёт реальные данные Open-Meteo: сейчас, 24 часа и 7 дней, влажность, ветер и давление. Города можно искать и сохранять. В шторке уведомлений появился компактный виджет — клик ведёт сразу в приложение.",
       "Иконки Галереи и Погоды нарисованы в том же DeskIconArt, что и остальной стол. 1.5.3 остаётся в архиве загрузок."
+    ],
+    "title_en": "1.5.4: Gallery and live weather in the tray",
+    "excerpt_en": "Photo library with albums and slideshows, Open-Meteo forecasts for the day and week, plus a weather widget in the notification center.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "Gallery is no longer just a 'open image' window. Albums from the 'Pictures' folder, favorites, full-screen view, slideshow, file info, rotate and flip. Images open smoothly from Explorer, and there's a direct 'Gallery' item in the context menu.",
+      "Weather takes real Open-Meteo data: now, 24 hours, and 7 days, humidity, wind, and pressure. Cities can be searched and saved. A compact widget appeared in the notification tray — clicking it leads straight to the app.",
+      "Gallery and Weather icons are drawn in the same DeskIconArt as the rest of the desktop. 1.5.3 remains in the downloads archive."
     ]
   },
   {
@@ -1231,6 +1766,14 @@
       "Вы спросили, почему у Firefox заголовок «как у Linux», а у Параметров — свой. Ответ простой: Параметры рисует chrome сама в QML (#2d2d2d), а Firefox украшал Openbox чужой темой. В 1.5.3 тема окон совпадает с оболочкой — тот же тёмный заголовок и красный крестик.",
       "GT Media Player больше не заглушка: Play/Pause, Stop, перемотка, громкость, имя файла и длительность. В Параметрах Bluetooth умеет искать и подключать устройства. В Контрольном центре — «Бэкапы» для Документов, Загрузок и стола. Поиск в Пуске снова простой фильтр; экран блокировки не «замирает» на TCG.",
       "И то, без чего образ оставался «для QEMU»: установщик ставит GPT + UEFI (или hybrid/BIOS), PrtSc пишет PNG, ползунок громкости крутит ALSA, пароль хранится хэшем, крышка и «Усыпить сейчас» уводят в mem/freeze, а Update Engine умеет подтянуть оболочку с ISO/USB. Диагностика оставляет отчёт по Wi‑Fi, звуку, GPU и Bluetooth в Документах. 1.5.2 — в архиве загрузок."
+    ],
+    "title_en": "1.5.3: Everyday Layer and Installation on a Modern PC",
+    "excerpt_en": "Media, Bluetooth, backups, and window borders — plus UEFI/GPT, real PNG screenshots, ALSA volume, sleep mode, and shell updates from media.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "You asked why Firefox has a 'Linux-style' title bar while Settings has its own. The answer is simple: Settings is rendered by chrome itself in QML (#2d2d2d), whereas Firefox was decorated by Openbox with a third-party theme. In 1.5.3, the window theme matches the shell — featuring the same dark title bar and red close button.",
+      "GT Media Player is no longer a placeholder: it features Play/Pause, Stop, seeking, volume control, filename display, and duration. In Settings, Bluetooth can now search for and connect to devices. The Control Center now includes 'Backups' for Documents, Downloads, and the desktop. Start menu search is back to being a simple filter; the lock screen no longer 'freezes' on TCG.",
+      "And finally, the features that make it more than just 'for QEMU': the installer now sets up GPT + UEFI (or hybrid/BIOS), PrtSc captures PNG files, the volume slider controls ALSA, passwords are stored as hashes, lid closure and 'Sleep Now' trigger mem/freeze, and the Update Engine can pull shell updates from ISO/USB. Diagnostics now leaves reports for Wi-Fi, sound, GPU, and Bluetooth in Documents. 1.5.2 is now in the download archive."
     ]
   },
   {
@@ -1249,6 +1792,14 @@
       "В меню «Ещё» жили четыре страницы, которые отличались только заголовком: одинаковый kicker, одинаковые карточки, одинаковое ощущение «служебного шаблона». Это удобно для разработчика и скучно для читателя.",
       "Теперь у каждой своя сцена. Советы — шпаргалка с крупными клавишами. Требования — сравнение «минимум / рекомендуем» одной полосой, без таблицы в карточке. Конфиденциальность — короткий редакционный текст с нумерованными принципами. Доступность — карта того, что уже есть, и отдельный блок «что дальше».",
       "Смысл тот же, что и у блога: страница должна рассказывать, а не просто раскладывать пункты. Changelog по-прежнему на /changelog — там журнал версий, здесь — как пользоваться и чему доверять."
+    ],
+    "title_en": "Four Utility Pages Are No Longer Clones",
+    "excerpt_en": "Tips, Requirements, Privacy, and Accessibility no longer share the same card grid — each now has its own layout tailored to its purpose.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "The 'More' menu used to house four pages that differed only in their titles: the same kicker, the same cards, the same 'utility template' feel. This was convenient for the developer but boring for the reader.",
+      "Now, each has its own scene. Tips is a cheat sheet with large keys. Requirements is a 'minimum vs. recommended' comparison in a single strip, without tables inside cards. Privacy is a concise editorial text with numbered principles. Accessibility is a map of what's already there and a separate 'what's next' block.",
+      "The philosophy is the same as the blog's: a page should tell a story, not just list points. The changelog remains at /changelog — that's the version log; here, it's about how to use the system and what to trust."
     ]
   },
   {
@@ -1267,6 +1818,14 @@
       "Когда Firefox наконец стартовал, сразу бросалось в глаза другое: заголовок окна выглядел как типичный Linux Clearlooks — чужой в GT/OS. Теперь внешние окна (Firefox, VLC и остальные) рисуются тёмной Fluent‑рамкой: спокойный заголовок, красный крестик при наведении, без «линуксовой» полоски снизу.",
       "Параллельно убрали причину, из‑за которой браузер молчал: проверка «уже запущен» через `pgrep -f` матчила саму командную строку оболочки и всегда отвечала «да». Firefox больше не притворяется, что он уже открыт.",
       "И ещё: эмулятору теперь 14 ГБ ОЗУ, а у Firefox увеличены кэши и урезано число content‑процессов — на программном TCG это заметно снижает дёрганье. Если всё ещё тяжело на тяжёлых сайтах — это цена эмуляции CPU, но памяти и кэша теперь хватает с запасом."
+    ],
+    "title_en": "Firefox Opens, and the Window Border is No Longer 'Linux-style'",
+    "excerpt_en": "Fixed the silent Firefox launch failure, replaced the Linux-style Openbox title bar with a dark GT/OS-style chrome, and allocated more memory to the browser.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "When Firefox finally launched, something else stood out immediately: the window title bar looked like typical Linux Clearlooks — a stranger in GT/OS. Now, external windows (Firefox, VLC, and others) are rendered with a dark Fluent-style border: a clean title bar, a red close button on hover, and no 'Linux-style' strip at the bottom.",
+      "Simultaneously, we removed the reason the browser remained silent: the 'already running' check via `pgrep -f` was matching the shell's own command line and always returning 'yes'. Firefox no longer pretends it's already open.",
+      "And one more thing: the emulator now has 14 GB of RAM, while Firefox has increased caches and a reduced number of content processes — this significantly reduces stuttering on software TCG. If it's still heavy on demanding sites, that's the price of CPU emulation, but there's now plenty of memory and cache to spare."
     ]
   },
   {
@@ -1286,6 +1845,15 @@
       "Теперь при запуске мы проверяем, действительно ли бинарник на месте. Если нет — GT/OS не ругается непонятной ошибкой, а сам снимает отметку, догружает пакет (почти всегда это мгновенно, из локального кэша `apk`) и после установки сразу открывает приложение. Вы просто жмёте «Открыть», видите короткое «догружается…» и программа запускается.",
       "Если сети нет и в кэше пусто — честно скажем об этом и предложим поставить заново. Так «чужое» ПО перестаёт быть капризным и ведёт себя как родное.",
       "Отдельно починили сам запуск. Раньше старт Firefox и других внешних окон целиком держался на одной утилите `setsid`: если её на образе не оказывалось, кнопка «Открыть» молча ничего не делала. Теперь у запуска есть запасные пути (`nohup`, подоболочка), а в системный журнал пишется отметка о каждой попытке — так что «тихих» отказов больше нет."
+    ],
+    "title_en": "Third-Party Apps Open Again — Even After a Reboot",
+    "excerpt_en": "Clicked 'Open' on an app installed from the store, but nothing happened? Now GT/OS detects if package files are missing, silently re-downloads them from the cache, and launches the app.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "In GT/OS, the system root lives in RAM, while the 'installed' marker stays on the permanent disk. This caused a frustrating asymmetry after a reboot: the store would still offer to 'Open' a program, but its files were gone, and clicking did nothing.",
+      "Now, upon launch, we check if the binary is actually there. If not, GT/OS doesn't throw a cryptic error; instead, it clears the marker, re-downloads the package (almost always instant from the local `apk` cache), and opens the app immediately after installation. You just click 'Open,' see a brief 'downloading...' message, and the program starts.",
+      "If there's no network and the cache is empty, we'll be honest and suggest a fresh install. This way, 'third-party' software stops being temperamental and starts acting like native apps.",
+      "We also fixed the launch process itself. Previously, starting Firefox and other external windows relied entirely on the `setsid` utility; if it wasn't on the image, the 'Open' button silently did nothing. Now there are fallback paths (`nohup`, subshell), and every attempt is logged in the system journal — so there are no more 'silent' failures."
     ]
   },
   {
@@ -1304,6 +1872,14 @@
       "Раньше список столов больше походил на закладку: переключили название — а окна остались как были. Теперь у каждого окна есть свой стол, и при смене пространства видны только его окна.",
       "На доке две новые привычки: **сетка 2×2** открывает рабочие пространства, а соседняя SVG‑кнопка сворачивает все окна текущего стола (как Win+D). В попапе — превью с обоями, счётчик окон, переименование, удаление и перенос активного окна на выбранный стол.",
       "Горячие клавиши Win+Ctrl+←/→ по‑прежнему листают столы. Если не хватает жеста — напишите в сообществе."
+    ],
+    "title_en": "Workspaces That Finally Switch Windows",
+    "excerpt_en": "New desktop icon and 'minimize all' button on the dock. The workspace popup is now a preview grid, and windows truly live on different desktops.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "Previously, the workspace list felt more like a tab: you'd switch the name, but the windows stayed where they were. Now, every window belongs to a specific desktop, and switching workspaces shows only its respective windows.",
+      "Two new habits for the dock: the **2x2 grid** opens workspaces, while the adjacent SVG button minimizes all windows on the current desktop (like Win+D). The popup features wallpaper previews, a window counter, renaming, deletion, and the ability to move the active window to a selected desktop.",
+      "The Win+Ctrl+←/→ hotkeys still cycle through desktops. If you're missing a gesture, let us know in the community."
     ]
   },
   {
@@ -1322,6 +1898,14 @@
       "Promo‑картинка с горой красивая для блога, но на главной она заменила то, что люди узнавали сразу: коробку образа. Мы вернули packshot ISO и подвесили к нему USB‑ключ — как на витрине, а не как ещё одну обложку релиза.",
       "Футер больше не сидит узкой колонкой посередине: полоса на всю ширину экрана, содержимое по‑прежнему в удобной сетке.",
       "И добавили полезные страницы в духе microsoft.com: **Что нового**, **Советы**, **Системные требования**, **Конфиденциальность** и **Специальные возможности**. Они в меню «Ещё» и в подвале сайта — рядом с поддержкой и загрузкой."
+    ],
+    "title_en": "The Box is Back, and the Site is Closer to a 'Big OS' Experience",
+    "excerpt_en": "The homepage features the ISO packshot with a key again, the footer now spans the full width, and new pages for tips, requirements, and privacy have been added.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "The promo image with the mountain is nice for the blog, but on the homepage, it replaced something people recognized instantly: the ISO box. We brought back the ISO packshot and hung a USB key on it — like a storefront, not just another release cover.",
+      "The footer is no longer a narrow column in the middle: it's now a full-width strip, with content still organized in a clean grid.",
+      "And we added useful pages in the style of microsoft.com: **What's New**, **Tips**, **System Requirements**, **Privacy**, and **Accessibility**. You can find them in the 'More' menu and the footer — right next to support and downloads."
     ]
   },
   {
@@ -1343,6 +1927,17 @@
       "**Почта** стала трёхколоночной: папки, список черновиков из «Документы» и редактор с полями «Кому» и «Тема». Пустой список предлагает сразу написать новое письмо.",
       "**Магазин** убрал кислотно-зелёный кабинет. Поиск на всю ширину, рекомендуемый Firefox, чипы категорий и сетка карточек с иконками пакетов — как у Параметров. Установка по-прежнему показывает прогресс прямо в кнопке.",
       "Образ **1.5.2** уже на странице загрузок. Если заметите странности в этих приложениях — напишите в [сообществе](/community)."
+    ],
+    "title_en": "Calculator, Calendar, Mail, and Store — Now Familiar Apps",
+    "excerpt_en": "Four built-in apps rebuilt from scratch: no reset on addition, daily notes, drafts, and a proper storefront for the Store.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "Built-in tools should feel like part of the desktop, not like a draft from the first build. In **1.5.2**, we rebuilt four apps used every day.",
+      "**Calculator** no longer resets to zero when you press plus or divide: the operand stays on screen, the expression string is visible at the top, and number keys work just like the buttons. Division by zero and repeated 'equals' no longer confuse the result.",
+      "**Calendar** displays the month as a grid of cells: today is highlighted with an accent, and the selected day has an outline. A note for the date on the right persists between sessions.",
+      "**Mail** is now three-column: folders, a list of drafts from 'Documents,' and an editor with 'To' and 'Subject' fields. An empty list suggests writing a new email immediately.",
+      "**Store** ditched the neon-green 'office.' It features full-width search, recommended Firefox, category chips, and a grid of cards with package icons — matching Settings. Installation still shows progress directly on the button.",
+      "The **1.5.2** image is already on the downloads page. If you notice any quirks in these apps, let us know in the [community](/community)."
     ]
   },
   {
@@ -1361,6 +1956,14 @@
       "Системные инструменты не должны выглядеть как ещё два приложения в Пуске. Питание уже в Параметрах — теперь и восстановление на своём месте.",
       "Откройте **Контрольный центр → GT Recovery**: точки восстановления, копии данных пользователя и действия справа. Ярлыки **GT Power Manager** и **GT Recovery** из списка приложений убраны — Пуск снова про программы, а не про служебные окна.",
       "Нужно создать точку перед обновлением? Один клик в Контрольном центре, без охоты по меню."
+    ],
+    "title_en": "Recovery in Control Center, No Extra Shortcuts",
+    "excerpt_en": "GT Recovery moved to the Control Center. Power Manager and Recovery no longer clutter the app list.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "System tools shouldn't look like just two more apps in the Start menu. Power is already in Settings — now recovery is in its proper place too.",
+      "Open **Control Center → GT Recovery**: restore points, user data copies, and actions on the right. The **GT Power Manager** and **GT Recovery** shortcuts have been removed from the app list — Start is back to being about programs, not utility windows.",
+      "Need to create a restore point before an update? One click in the Control Center, no hunting through menus."
     ]
   },
   {
@@ -1379,6 +1982,14 @@
       "Отдельное окно питания имело смысл, пока мы собирали режимы. Теперь это обычная настройка машины — и ей место рядом с экраном, сетью и безопасностью.",
       "Откройте **Параметры → Питание**: там GT Power Manager целиком — производительность / баланс / энергосбережение, действие при закрытии крышки и сводка по батарее. Из **Системы** по-прежнему можно перейти одним кликом.",
       "Так проще найти нужное после перезагрузки и не держать лишнее окно поверх рабочего стола."
+    ],
+    "title_en": "Power is Now in Settings",
+    "excerpt_en": "GT Power Manager is no longer a separate window: modes, lid settings, and battery info are in Settings → Power.",
+    "date_label_en": "October 31, 2026",
+    "body_en": [
+      "A separate power window made sense while we were building the modes. Now it's a standard system setting — and it belongs next to screen, network, and security.",
+      "Open **Settings → Power**: the full GT Power Manager is there — performance / balanced / power saver, lid close action, and a battery summary. You can still get there with one click from **System**.",
+      "This makes it easier to find what you need after a reboot without keeping an extra window on the desktop."
     ]
   },
   {
@@ -1399,6 +2010,16 @@
       "Вкладка **Сеть и Интернет** больше не выглядит как три карточки-заглушки: Wi‑Fi и Ethernet, сохранённые подключения, IP и DNS, счётчики трафика и кнопка диагностики.",
       "**GT Archive Manager** умеет ZIP, TAR, GZIP и 7Z. Создать и распаковать можно из приложения или из контекстного меню проводника. **GT Font Manager** открывается на .ttf/.otf: превью кириллицы и латиницы и установка в пользовательские шрифты.",
       "ISO **1.5.2** — на странице загрузок. **1.5.1** остаётся в архиве. Если чего-то не хватает — напишите в [сообществе](/community)."
+    ],
+    "title_en": "GT/OS 1.5.2: Power, Network, Archives, and Fonts",
+    "excerpt_en": "The new release isn't about 'yet another center.' It's four familiar tools: Power Manager, live network in Settings, Archive Manager, and font previews.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "**1.5.2** continues the philosophy of 'working on the machine, not fixing the shell.' Alongside the Control Center, tools used every day have arrived.",
+      "**GT Power Manager** handles power modes — performance, balanced, and power saver — plus lid-close behavior and clear battery stats. It's built into **Settings → Power**; you can switch from the System section in one click.",
+      "The **Network & Internet** tab no longer looks like three placeholder cards: it features Wi-Fi and Ethernet, saved connections, IP and DNS, traffic counters, and a diagnostics button.",
+      "**GT Archive Manager** supports ZIP, TAR, GZIP, and 7Z. You can create and extract from the app or the file manager's context menu. **GT Font Manager** opens .ttf/.otf files: Cyrillic and Latin previews plus installation to user fonts.",
+      "The **1.5.2** ISO is on the downloads page. **1.5.1** remains in the archive. If something is missing, let us know in the [community](/community)."
     ]
   },
   {
@@ -1417,6 +2038,14 @@
       "Если GT/OS в QEMU вела себя «как с двумя мегабайтами», виноват был не размер диска. Параметры поднимали сразу все экраны, а панель гоняла shell на каждом тике.",
       "Теперь при открытии Параметров создаётся только тот раздел, который вы смотрите. Смена вкладки подгружает новый экран, старый уходит. Панель читает батарею и Wi‑Fi из /sys, без ping и du.",
       "В эмуляторе на TCG это всё ещё не нативный ПК — но рабочий стол больше не должен замирать на пустой «Главной» и при каждом открытии настроек."
+    ],
+    "title_en": "Settings No Longer Crash the Desktop",
+    "excerpt_en": "Open settings — and the OS freezes. We removed the simultaneous loading of all sections and cleaned up heavy polling from the panel.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "If GT/OS in QEMU felt 'like it had two megabytes,' the disk size wasn't the culprit. Settings was launching all screens at once, while the panel was running shell commands on every tick.",
+      "Now, opening Settings creates only the section you're viewing. Switching tabs loads a new screen and unloads the old one. The panel reads battery and Wi-Fi info from /sys, without ping or du.",
+      "In the TCG emulator, it's still not a native PC — but the desktop should no longer freeze on a blank 'Home' or every time you open settings."
     ]
   },
   {
@@ -1435,6 +2064,14 @@
       "Жалоба была простая: открыл **Параметры** — и вся система встала, будто памяти на два мегабайта. Дело оказалось не в размере диска и не в «мало ОЗУ».",
       "Панель каждые полторы секунды запускала shell: батарея, Wi‑Fi через iw, а сеть ещё и **ping на две секунды**. Плюс Память/О системе тянули du по каталогам. В эмуляторе это выглядит как полный фриз.",
       "Теперь статус читается из /proc и /sys без лишних процессов, диск — одним быстрым df, Контрольный центр сначала показывает лёгкую сводку. Параметры по-прежнему подгружают раздел целиком, но без фонового «удушья» всей ОС."
+    ],
+    "title_en": "When the Desktop Stops 'Stuttering on 2 MB'",
+    "excerpt_en": "Settings and the panel no longer run heavy shell commands on every tick. The interface breathes again — especially in QEMU.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "The complaint was simple: open **Settings** — and the whole system freezes, as if it only had two megabytes of RAM. It turned out it wasn't about disk size or 'low RAM.'",
+      "The panel was launching a shell every 1.5 seconds: battery, Wi-Fi via iw, and the network even did a **two-second ping**. Plus, RAM/About System were running `du` on directories. In the emulator, this looks like a total freeze.",
+      "Now status is read from /proc and /sys without extra processes, disk info comes from a quick `df`, and the Control Center starts with a light summary. Settings still loads sections entirely, but without the background 'suffocation' of the whole OS."
     ]
   },
   {
@@ -1453,6 +2090,14 @@
       "Карточки «как в Параметрах» для оборудования оказались неудобны: много воздуха, мало устройств на экране. В Windows это решается деревом — и мы вернули тот же ритм.",
       "В **Контрольном центре** теперь три панели. Слева — разделы. В центре — имя компьютера и категории с раскрытием. Справа — обновить, развернуть, свернуть и диагностика. Строки компактные, без огромных плиток.",
       "Иконка тоже своя: монитор и список устройств в том же стиле, что «Этот компьютер» и остальные значки рабочего стола — без бирюзовой «платы»."
+    ],
+    "title_en": "Control Center is About the Device Tree Again",
+    "excerpt_en": "Removed the spread-out cards. Sections on the left, a dense tree like a device manager in the center, and actions on the right.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "'Settings-style' cards for hardware proved inconvenient: too much air, too few devices on screen. In Windows, this is solved with a tree — and we brought back that same rhythm.",
+      "The **Control Center** now has three panels. On the left: sections. In the center: computer name and expandable categories. On the right: refresh, expand, collapse, and diagnostics. Rows are compact, without huge tiles.",
+      "It also has its own icon: a monitor and device list in the same style as 'This PC' and other desktop icons — no more turquoise 'board.'"
     ]
   },
   {
@@ -1471,6 +2116,14 @@
       "Старая [Поддержка](/support) пыталась быть и FAQ, и витриной «удобств», и боковой панелью статусов. Получалось шумно — особенно если вы только что поставили **1.5.1** и ищете, куда кликнуть.",
       "Теперь страница начинается с одной сцены: обои системы, имя **GT/OS** и вопрос «нужна помощь?». Дальше три шага — поставить, разобраться, спросить. Ниже карта тем: установка, Контрольный центр, диспетчер, обновления, Recovery, магазин. Ответы коротко раскрываются, а форма справа собирает письмо на ящик автора.",
       "Если вопрос полезен всем — лучше тема в [сообществе](/community). Личная почта остаётся для того, что не хочется выносить на доску."
+    ],
+    "title_en": "Support from Scratch: Path, Map, and Email",
+    "excerpt_en": "The help page wasn't just tweaked — it was rewritten. First a scene, then three steps, a 1.5.1 topic map, and a form that opens an email to the author.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "The old [Support](/support) tried to be a FAQ, a 'features' showcase, and a status sidebar all at once. It was noisy — especially if you just installed **1.5.1** and were looking for where to click.",
+      "Now the page starts with a single scene: system wallpaper, the **GT/OS** name, and the question 'need help?'. Next, three steps — install, explore, ask. Below is a topic map: installation, Control Center, manager, updates, Recovery, store. Answers expand briefly, and a form on the right drafts an email to the author's inbox.",
+      "If a question is useful to everyone, a thread in the [community](/community) is better. Personal email remains for things you don't want on the board."
     ]
   },
   {
@@ -1489,6 +2142,14 @@
       "Старая страница поддержки застряла в эпохе **1.2**: двенадцать «удобств как в Windows» и FAQ про разницу с 1.1. Для человека на **1.5.1** это уже шум.",
       "Теперь в [Поддержке](/support) сразу видно, о чём речь сегодня: установка с USB, Контрольный центр, диспетчер задач, центр обновления, безопасность, Recovery, магазин и Firefox. FAQ отвечает на вопросы текущего выпуска, а не архивной ностальгии.",
       "Почта автора осталась. Но если вопрос полезен всем — лучше открыть тему в [сообществе](/community): ответы не пропадают в личном ящике."
+    ],
+    "title_en": "Support is No Longer About '1.2 Features'",
+    "excerpt_en": "The help page has been rebuilt for the current release: Control Center, task manager, updates, Recovery, and a live community alongside email.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "The old support page was stuck in the **1.2** era: twelve 'Windows-like features' and a FAQ about the differences from 1.1. For someone on **1.5.1**, this is just noise.",
+      "Now in [Support](/support), you can immediately see what's relevant today: USB installation, Control Center, task manager, update center, security, Recovery, store, and Firefox. The FAQ answers questions about the current release, not archival nostalgia.",
+      "The author's email is still there. But if a question is useful to everyone, it's better to open a thread in the [community](/community): answers don't get lost in a private inbox."
     ]
   },
   {
@@ -1507,6 +2168,14 @@
       "Мы пробовали сделать Диспетчер задач «как Параметры» — и это оказалось неудобно. Диспетчер нужен не для прогулки по карточкам, а чтобы **быстро увидеть**, кто жрёт процессор и память, и закрыть лишнее.",
       "Теперь слева узкая панель: процессы, производительность, автозагрузка. Сверху поиск и кнопка **Завершить задачу**. В таблице — имя, состояние, ЦП, память, диск и сеть; высокая нагрузка подсвечивается красным, как вы привыкли.",
       "Приложения и фоновые процессы разделены. Производительность по-прежнему с графиками, автозагрузка — отдельным списком. Если чего-то не хватает — пишите в [сообществе](/community)."
+    ],
+    "title_en": "Task Manager is About Processes Again, Not 'Settings'",
+    "excerpt_en": "A narrow panel, search, 'End Task,' and a table with CPU, RAM, disk, and network — in the spirit of the familiar Windows 11 task manager.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "We tried making the Task Manager 'like Settings' — and it proved inconvenient. A manager isn't for strolling through cards; it's for **quickly seeing** who's eating CPU and RAM and closing what's unnecessary.",
+      "Now on the left is a narrow panel: processes, performance, startup. At the top: search and an **End Task** button. In the table: name, status, CPU, RAM, disk, and network; high load is highlighted in red, as you'd expect.",
+      "Apps and background processes are separated. Performance still features graphs, and startup is a separate list. If anything is missing, write in the [community](/community)."
     ]
   },
   {
@@ -1526,6 +2195,15 @@
       "## Устройства по-честному",
       "Раздел **Устройства** — дерево категорий: процессоры, диски, видео, сеть, USB, звук, клавиатуры, мониторы. Данные с живой системы: `lsusb`, `lspci`, `lsblk`, `/proc`.",
       "Откройте Пуск → **Контрольный центр** → Устройства. Если список странный для вашей машины — напишите в [сообществе](/community)."
+    ],
+    "title_en": "Control Center: Devices Like on Your Own PC",
+    "excerpt_en": "Renamed the app, gave it its own icon, and built the 'Devices' section — categories with real data from the machine.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "It used to be called Control Center and was hidden behind a generic settings icon. Now in Start, it's **Control Center** with its own icon.",
+      "## Devices for Real",
+      "The **Devices** section is a category tree: processors, disks, video, network, USB, sound, keyboards, monitors. Data from the live system: `lsusb`, `lspci`, `lsblk`, `/proc`.",
+      "Open Start → **Control Center** → Devices. If the list looks strange for your machine, let us know in the [community](/community)."
     ]
   },
   {
@@ -1543,6 +2221,13 @@
     "body": [
       "В **1.5.1** мы сначала собрали Control Center и Диспетчер задач по схеме Параметров: боковая панель, крупный заголовок, карточки.",
       "Для диспетчера задач это оказалось лишним — процессы удобнее в таблице. Для устройств — в плотном дереве. Запись оставляем как историю решения: единый ритм важен, но не ценой удобства."
+    ],
+    "title_en": "Control Center and Manager — Like Settings",
+    "excerpt_en": "An early experiment with the general Settings layout. A denser view was later chosen for the manager and devices.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "In **1.5.1**, we initially built the Control Center and Task Manager using the Settings layout: a sidebar, a large header, and cards.",
+      "For the task manager, this was overkill — processes are better in a table. For devices — in a dense tree. We're keeping this entry as a history of the decision: a unified rhythm is important, but not at the cost of usability."
     ]
   },
   {
@@ -1565,6 +2250,18 @@
       "## Блог отдельно от списка изменений",
       "Список изменений остаётся журналом версий: коротко, по пунктам, без лишней воды. Блог — другое. Здесь мы рассказываем, **зачем** что-то появилось и как этим пользоваться. Не копия changelog, а нормальные записи.",
       "Если вы только что поставили **1.5.1** — зайдите в сообщество, создайте тему или ответьте в чужой. Именно из таких разговоров обычно вырастает следующий выпуск."
+    ],
+    "title_en": "A Community Where You Can Truly Write",
+    "excerpt_en": "The site no longer says 'email us instead of using a forum.' Threads and replies are saved for everyone — and that changes how we hear each other.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "Until now, the community page looked alive but led nowhere: nice topics, but to reply, you had to email. This was convenient for us as a team, but pointless for people who want to see others' experiences alongside their own.",
+      "Now on [/community](/community), you can open a thread, write under your name, and get replies that stay in the public database. The next visitor will see the same thread — no mailing lists and no 'where was this discussed?'.",
+      "## Why This Matters Alongside 1.5.1",
+      "The release of **Control Center**, **Security**, and **Recovery** is specifically about system maintenance. And maintenance without feedback quickly turns into a monologue. If QEMU hangs, the store didn't install VLC, or Recovery is confusing — it's better to say so in a thread than to lose the bug in a private email.",
+      "## Blog Separate from the Changelog",
+      "The changelog remains a version log: brief, bulleted, no extra fluff. The blog is different. Here we tell the story of **why** something appeared and how to use it. Not a copy of the changelog, but real entries.",
+      "If you just installed **1.5.1** — head over to the community, create a thread, or reply to someone else's. It's from these conversations that the next release usually grows."
     ]
   },
   {
@@ -1592,6 +2289,23 @@
       "Отдельный инструмент: точки восстановления, копии пользовательских данных, просмотр резервных копий и возврат после неудачного обновления. Перед крупным обновлением имеет смысл создать точку заранее.",
       "## Что дальше",
       "ISO **1.5.1** уже на странице загрузок; **1.5** остаётся в архиве. Если что-то сломалось или есть идея к 1.6 — пишите в [сообществе](/community): темы и ответы теперь сохраняются у всех."
+    ],
+    "title_en": "GT/OS 1.5.1: Control Center, Security, and Recovery",
+    "excerpt_en": "A separate Control Center with Diagnostics, Update Engine with safe rollback, Security in Settings, and Recovery for restore points — what's changed for the user.",
+    "date_label_en": "October 30, 2026",
+    "body_en": [
+      "Today marks the release of **GT/OS 1.5.1**. This isn't just a collection of minor tweaks: the system now has four pillars for PC maintenance — Control Center, Update Engine, Security, and Recovery.",
+      "## GT Control Center",
+      "A standalone system app. Access the control center from Start or by right-clicking 'This PC': devices and hardware, services, drivers, background processes, and a component status summary.",
+      "Inside it is **GT Diagnostics**: check disks and file systems, diagnose RAM, manage drivers, view error logs, and get a brief hardware report. Run a check — get a clear list of results, no terminal required.",
+      "## GT Update Engine",
+      "**Settings → Update Center** section. Here you'll find update checks, history, package dependencies, installation, and rollback. Rollback doesn't 'wipe everything': the system relies on a package manifest snapshot and restores only what changed — while respecting dependencies.",
+      "## GT Security",
+      "In **Settings → Security**: app permissions, system resource access control, startup management, auditing and event history, and user rights. A 'hard' mode restricts apps' excessive access to the system.",
+      "## GT Recovery",
+      "A separate tool: restore points, user data copies, backup browsing, and recovery after a failed update. It makes sense to create a point manually before a major update.",
+      "## What's Next",
+      "The **1.5.1** ISO is already on the downloads page; **1.5** remains in the archive. If something broke or you have an idea for 1.6 — write in the [community](/community): threads and replies are now saved for everyone."
     ]
   },
   {
@@ -1610,6 +2324,14 @@
       "В выпуске **1.5** мы убрали из магазина случайный мусор Alpine и оставили то, чем реально пользуются: Telegram, Chrome, VLC, GIMP, LibreOffice и ещё несколько привычных программ.",
       "Установка тянет пакеты через `apk` из репозиториев. Firefox открывается как настоящее окно Mozilla со своим профилем — не как заглушка внутри оболочки GT.",
       "Если после установки что-то не стартует, напишите в сообществе версию ISO и что именно произошло — так быстрее поймаем регрессию."
+    ],
+    "title_en": "Store with Real Apps",
+    "excerpt_en": "The catalog includes Telegram, Chrome, VLC, GIMP, and LibreOffice. Installation pulls packages from the network — not a GT shell-window replacement.",
+    "date_label_en": "October 28, 2026",
+    "body_en": [
+      "In the **1.5** release, we removed random Alpine clutter from the store and kept what people actually use: Telegram, Chrome, VLC, GIMP, LibreOffice, and several other familiar programs.",
+      "Installation pulls packages via `apk` from repositories. Firefox opens as a real Mozilla window with its own profile — not a placeholder inside the GT shell.",
+      "If something doesn't start after installation, let us know in the community with your ISO version and what exactly happened — that way we can catch regressions faster."
     ]
   },
   {
@@ -1627,6 +2349,14 @@
       "Мы делаем **GT/OS** как повседневную операционную систему, а не как красивую картинку поверх чужого дистрибутива.",
       "Под рабочим столом — настоящие файлы, сеть, терминал и установщик. Интерфейс свой: Пуск, док, параметры, магазин и зелёный акцент Glukhov Mikhail.",
       "Если вам близка эта идея — поставьте актуальный ISO и расскажите, чего не хватает. Именно так и появляется следующий выпуск."
+    ],
+    "title_en": "Why Build Our Own Desktop?",
+    "excerpt_en": "GT/OS is a complete system: files, network, and the Glukhov Mikhail green accent. Not just another shell on top of nothing.",
+    "date_label_en": "October 1, 2026",
+    "body_en": [
+      "We are building **GT/OS** as an everyday operating system, not as a pretty picture on top of someone else's distribution.",
+      "Under the desktop are real files, network, terminal, and installer. The interface is our own: Start, dock, settings, store, and the Glukhov Mikhail green accent.",
+      "If this idea resonates with you, install the latest ISO and tell us what's missing. That's exactly how the next release comes to be."
     ]
   }
 ]
