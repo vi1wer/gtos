@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
+  
+  
   <meta name="description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
   <meta name="theme-color" content="#061018">
   <meta property="og:site_name" content="GT/OS">
@@ -12,14 +14,18 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="Сообщество GT/OS">
   <meta property="og:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
-  <meta property="og:url" content="http://localhost/community?lang=ru">
-  <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
+  <meta property="og:url" content="https://vi1wer.github.io/gtos/community/">
+  <meta property="og:image" content="https://vi1wer.github.io/gtos/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Сообщество GT/OS">
   <meta name="twitter:description" content="GT/OS — своя настольная ОС: Пуск, док, магазин и параметры на Linux · Alpine · Qt 6. Скачайте ISO (BIOS + UEFI).">
-  <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
-  <link rel="canonical" href="http://localhost/community?lang=ru">
+  <meta name="twitter:image" content="https://vi1wer.github.io/gtos/static/img/gtos-promo-1.6.2.jpg">
+  <link rel="canonical" href="https://vi1wer.github.io/gtos/community/">
+  <link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/">
+  <link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/">
+  <link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/">
   <title>Сообщество GT/OS</title>
+  
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -86,11 +92,13 @@
     <div class="comm-top-inner">
       <p class="comm-eyebrow reveal">Сообщество GT/OS</p>
       <h1 class="reveal">Пишите темы — ответы видят все</h1>
-      <p class="comm-lead reveal">Сообщения сохраняются в общей базе. Любой может открыть тему и ответить.</p>
+      
+      <p class="comm-lead reveal">Живое общение — в GitHub Discussions. Ниже — архив тем с сайта (только чтение).</p>
       <div class="comm-top-actions reveal">
-        <a class="btn btn-primary" href="#new">Новая тема</a>
-        <a class="btn btn-quiet" href="#board">К обсуждениям</a>
+        <a class="btn btn-primary" href="https://github.com/vi1wer/gtos/discussions">Открыть Discussions ↗</a>
+        <a class="btn btn-quiet" href="#board">Смотреть архив</a>
       </div>
+      
     </div>
   </header>
 
@@ -183,22 +191,13 @@
     </section>
 
     <aside class="comm-side">
+      
       <div class="comm-side-block reveal" id="new">
-        <h3>Новая тема</h3>
-        <form class="comm-form" method="post" action="/gtos/community">
-          <label class="comm-hp" aria-hidden="true">Сайт <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-          <label>Имя
-            <input type="text" name="author" maxlength="40" placeholder="Как вас называть" required>
-          </label>
-          <label>Заголовок
-            <input type="text" name="title" maxlength="120" placeholder="О чём тема" required>
-          </label>
-          <label>Текст
-            <textarea name="body" rows="6" maxlength="4000" placeholder="Опишите вопрос или идею" required></textarea>
-          </label>
-          <button class="btn btn-primary btn-block" type="submit">Опубликовать</button>
-        </form>
+        <h3>Спросить или поделиться</h3>
+        <p>Публичный сайт статический — новые темы открываются на GitHub, там же отвечают.</p>
+        <p style="margin-top:14px"><a class="btn btn-primary btn-block" href="https://github.com/vi1wer/gtos/discussions">GitHub Discussions ↗</a></p>
       </div>
+      
       <div class="comm-side-block reveal">
         <h3>Сейчас в фокусе</h3>
         <ul class="comm-focus">

@@ -1,20 +1,1764 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vi1wer.github.io/gtos/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/download/</loc><changefreq>weekly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/product/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/blog/</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/blog/changelog-blog-english/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/blog/more-pages-bilingual/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/blog/site-language-server-side/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/blog/auto-language-ru-en/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/blog/stars-come-from-people/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/blog/try-gtos-16-star/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/changelog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/community/</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/support/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/developers/</loc><changefreq>monthly</changefreq><priority>0.65</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/requirements/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/whats-new/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://vi1wer.github.io/gtos/about/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vi1wer.github.io/gtos</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/product/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/product/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/product/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/product/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/product/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/product/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/product/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/product/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/download/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/download/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/download/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/download/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/changelog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/changelog/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/changelog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/changelog/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/community/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/community/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/about/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/about/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/about/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/about/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/whats-new/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/whats-new/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/whats-new/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/whats-new/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/tips/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/tips/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/tips/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/tips/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/requirements/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/requirements/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/requirements/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/requirements/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/requirements/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/requirements/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/requirements/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/requirements/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/privacy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/privacy/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/privacy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/privacy/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/accessibility/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/accessibility/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/support/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/support/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/support/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/support/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/developers/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/developers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/developers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/developers/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/developers/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/developers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/developers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/developers/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/find-try-share-gtos/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/find-try-share-gtos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/find-try-share-gtos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/find-try-share-gtos/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/find-try-share-gtos/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/find-try-share-gtos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/find-try-share-gtos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/find-try-share-gtos/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/changelog-blog-english/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/changelog-blog-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/changelog-blog-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/changelog-blog-english/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/changelog-blog-english/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/changelog-blog-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/changelog-blog-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/changelog-blog-english/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/more-pages-bilingual/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/more-pages-bilingual/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/more-pages-bilingual/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/more-pages-bilingual/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/more-pages-bilingual/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/more-pages-bilingual/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/more-pages-bilingual/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/more-pages-bilingual/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/site-language-server-side/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-language-server-side/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-language-server-side/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-language-server-side/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/site-language-server-side/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-language-server-side/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-language-server-side/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-language-server-side/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/auto-language-ru-en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/auto-language-ru-en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/auto-language-ru-en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/auto-language-ru-en/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/auto-language-ru-en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/auto-language-ru-en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/auto-language-ru-en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/auto-language-ru-en/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/stars-come-from-people/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/stars-come-from-people/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/stars-come-from-people/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/stars-come-from-people/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/stars-come-from-people/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/stars-come-from-people/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/stars-come-from-people/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/stars-come-from-people/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/try-gtos-16-star/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/try-gtos-16-star/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/try-gtos-16-star/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/try-gtos-16-star/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/try-gtos-16-star/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/try-gtos-16-star/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/try-gtos-16-star/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/try-gtos-16-star/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/icons-docs-maps-vscode/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/icons-docs-maps-vscode/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/icons-docs-maps-vscode/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/icons-docs-maps-vscode/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/icons-docs-maps-vscode/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/icons-docs-maps-vscode/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/icons-docs-maps-vscode/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/icons-docs-maps-vscode/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/start-power-menu-clicks/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/start-power-menu-clicks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/start-power-menu-clicks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/start-power-menu-clicks/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/start-power-menu-clicks/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/start-power-menu-clicks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/start-power-menu-clicks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/start-power-menu-clicks/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/wine-icon-404-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/wine-icon-404-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/wine-icon-404-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/wine-icon-404-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/wine-icon-404-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/wine-icon-404-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/wine-icon-404-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/wine-icon-404-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/daily-driver-pack/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/daily-driver-pack/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/daily-driver-pack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/daily-driver-pack/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/daily-driver-pack/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/daily-driver-pack/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/daily-driver-pack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/daily-driver-pack/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/settings-persist-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/settings-persist-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/settings-persist-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/settings-persist-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/settings-persist-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/settings-persist-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/settings-persist-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/settings-persist-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gt-browser-redesign/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gt-browser-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gt-browser-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gt-browser-redesign/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gt-browser-redesign/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gt-browser-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gt-browser-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gt-browser-redesign/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/taskbar-edge-preview-animation/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-edge-preview-animation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-edge-preview-animation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-edge-preview-animation/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/taskbar-edge-preview-animation/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-edge-preview-animation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-edge-preview-animation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-edge-preview-animation/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/browser-downloads-folder/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/browser-downloads-folder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/browser-downloads-folder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/browser-downloads-folder/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/browser-downloads-folder/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/browser-downloads-folder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/browser-downloads-folder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/browser-downloads-folder/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/explorer-open-exe-apps/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/explorer-open-exe-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/explorer-open-exe-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/explorer-open-exe-apps/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/explorer-open-exe-apps/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/explorer-open-exe-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/explorer-open-exe-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/explorer-open-exe-apps/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/notepad-draw-bluetooth-refresh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/notepad-draw-bluetooth-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/notepad-draw-bluetooth-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/notepad-draw-bluetooth-refresh/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/notepad-draw-bluetooth-refresh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/notepad-draw-bluetooth-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/notepad-draw-bluetooth-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/notepad-draw-bluetooth-refresh/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/dock-peek-edge-preview/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/dock-peek-edge-preview/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/dock-peek-edge-preview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/dock-peek-edge-preview/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/dock-peek-edge-preview/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/dock-peek-edge-preview/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/dock-peek-edge-preview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/dock-peek-edge-preview/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gt-browser-real-engine/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gt-browser-real-engine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gt-browser-real-engine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gt-browser-real-engine/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gt-browser-real-engine/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gt-browser-real-engine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gt-browser-real-engine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gt-browser-real-engine/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-install-7zip-notepad/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-install-7zip-notepad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-install-7zip-notepad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-install-7zip-notepad/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-install-7zip-notepad/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-install-7zip-notepad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-install-7zip-notepad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-install-7zip-notepad/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-many-screenshots/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-many-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-many-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-many-screenshots/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-many-screenshots/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-many-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-many-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-many-screenshots/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gtos-1-6-2-updates-and-app-page/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-6-2-updates-and-app-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-6-2-updates-and-app-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-6-2-updates-and-app-page/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gtos-1-6-2-updates-and-app-page/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-6-2-updates-and-app-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-6-2-updates-and-app-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-6-2-updates-and-app-page/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-icons-from-the-net/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-icons-from-the-net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-icons-from-the-net/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-icons-from-the-net/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-icons-from-the-net/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-icons-from-the-net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-icons-from-the-net/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-icons-from-the-net/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-that-scrolls-and-taskbar-as-a-line/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-that-scrolls-and-taskbar-as-a-line/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-that-scrolls-and-taskbar-as-a-line/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-that-scrolls-and-taskbar-as-a-line/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-that-scrolls-and-taskbar-as-a-line/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-that-scrolls-and-taskbar-as-a-line/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-that-scrolls-and-taskbar-as-a-line/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-that-scrolls-and-taskbar-as-a-line/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/taskbar-gt-items-and-taskmgr-menu/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-gt-items-and-taskmgr-menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-gt-items-and-taskmgr-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-gt-items-and-taskmgr-menu/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/taskbar-gt-items-and-taskmgr-menu/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-gt-items-and-taskmgr-menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-gt-items-and-taskmgr-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-gt-items-and-taskmgr-menu/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/secure-desk-and-label-motion/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-label-motion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/secure-desk-and-label-motion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-label-motion/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/secure-desk-and-label-motion/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-label-motion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/secure-desk-and-label-motion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-label-motion/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/taskbar-labels-when-open/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-labels-when-open/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-labels-when-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-labels-when-open/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/taskbar-labels-when-open/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-labels-when-open/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-labels-when-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-labels-when-open/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/taskbar-feels-yours-161/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-feels-yours-161/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-feels-yours-161/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-feels-yours-161/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/taskbar-feels-yours-161/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-feels-yours-161/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-feels-yours-161/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-feels-yours-161/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/taskbar-personalization-page/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-personalization-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-personalization-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-personalization-page/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/taskbar-personalization-page/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-personalization-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-personalization-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-personalization-page/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-progress-cursor-firefox/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-progress-cursor-firefox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-progress-cursor-firefox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-progress-cursor-firefox/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-progress-cursor-firefox/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-progress-cursor-firefox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-progress-cursor-firefox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-progress-cursor-firefox/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/real-desktop-shot-and-install-size/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/real-desktop-shot-and-install-size/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/real-desktop-shot-and-install-size/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/real-desktop-shot-and-install-size/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/real-desktop-shot-and-install-size/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/real-desktop-shot-and-install-size/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/real-desktop-shot-and-install-size/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/real-desktop-shot-and-install-size/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/taskbar-previews-and-pins/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-previews-and-pins/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-previews-and-pins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-previews-and-pins/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/taskbar-previews-and-pins/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/taskbar-previews-and-pins/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/taskbar-previews-and-pins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/taskbar-previews-and-pins/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/site-on-github-pages/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-on-github-pages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-on-github-pages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-on-github-pages/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/site-on-github-pages/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-on-github-pages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-on-github-pages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-on-github-pages/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-update-button-fit/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-update-button-fit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-update-button-fit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-update-button-fit/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-update-button-fit/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-update-button-fit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-update-button-fit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-update-button-fit/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/updates-center-no-freeze/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/updates-center-no-freeze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/updates-center-no-freeze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/updates-center-no-freeze/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/updates-center-no-freeze/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/updates-center-no-freeze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/updates-center-no-freeze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/updates-center-no-freeze/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-tiles-and-gimp-apk/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-tiles-and-gimp-apk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-tiles-and-gimp-apk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-tiles-and-gimp-apk/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-tiles-and-gimp-apk/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-tiles-and-gimp-apk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-tiles-and-gimp-apk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-tiles-and-gimp-apk/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/mobile-nav-panel/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/mobile-nav-panel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/mobile-nav-panel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/mobile-nav-panel/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/mobile-nav-panel/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/mobile-nav-panel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/mobile-nav-panel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/mobile-nav-panel/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/clover-large-and-updates-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/clover-large-and-updates-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/clover-large-and-updates-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/clover-large-and-updates-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/clover-large-and-updates-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/clover-large-and-updates-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/clover-large-and-updates-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/clover-large-and-updates-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-clean-and-gtos-icon/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-clean-and-gtos-icon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-clean-and-gtos-icon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-clean-and-gtos-icon/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-clean-and-gtos-icon/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-clean-and-gtos-icon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-clean-and-gtos-icon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-clean-and-gtos-icon/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/desk-icons-and-cursor-ldso/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/desk-icons-and-cursor-ldso/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/desk-icons-and-cursor-ldso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/desk-icons-and-cursor-ldso/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/desk-icons-and-cursor-ldso/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/desk-icons-and-cursor-ldso/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/desk-icons-and-cursor-ldso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/desk-icons-and-cursor-ldso/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/cursor-v8-snapshot-proot/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/cursor-v8-snapshot-proot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/cursor-v8-snapshot-proot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/cursor-v8-snapshot-proot/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/cursor-v8-snapshot-proot/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/cursor-v8-snapshot-proot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/cursor-v8-snapshot-proot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/cursor-v8-snapshot-proot/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/settings-about-and-cursor-perms/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/settings-about-and-cursor-perms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/settings-about-and-cursor-perms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/settings-about-and-cursor-perms/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/settings-about-and-cursor-perms/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/settings-about-and-cursor-perms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/settings-about-and-cursor-perms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/settings-about-and-cursor-perms/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/lock-screen-user-switch/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/lock-screen-user-switch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/lock-screen-user-switch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/lock-screen-user-switch/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/lock-screen-user-switch/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/lock-screen-user-switch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/lock-screen-user-switch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/lock-screen-user-switch/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/cursor-false-hsqs-apprun/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/cursor-false-hsqs-apprun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/cursor-false-hsqs-apprun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/cursor-false-hsqs-apprun/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/cursor-false-hsqs-apprun/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/cursor-false-hsqs-apprun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/cursor-false-hsqs-apprun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/cursor-false-hsqs-apprun/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/empty-feed-and-missing-symlinks/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/empty-feed-and-missing-symlinks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/empty-feed-and-missing-symlinks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/empty-feed-and-missing-symlinks/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/empty-feed-and-missing-symlinks/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/empty-feed-and-missing-symlinks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/empty-feed-and-missing-symlinks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/empty-feed-and-missing-symlinks/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/glibc-offline-and-notify-history/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/glibc-offline-and-notify-history/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/glibc-offline-and-notify-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/glibc-offline-and-notify-history/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/glibc-offline-and-notify-history/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/glibc-offline-and-notify-history/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/glibc-offline-and-notify-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/glibc-offline-and-notify-history/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/cursor-glibc-launch-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/cursor-glibc-launch-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/cursor-glibc-launch-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/cursor-glibc-launch-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/cursor-glibc-launch-fix/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/cursor-glibc-launch-fix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/cursor-glibc-launch-fix/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/cursor-glibc-launch-fix/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/terminal-banner-back/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/terminal-banner-back/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/terminal-banner-back/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/terminal-banner-back/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/terminal-banner-back/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/terminal-banner-back/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/terminal-banner-back/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/terminal-banner-back/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gt-browser-own-icon/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gt-browser-own-icon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gt-browser-own-icon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gt-browser-own-icon/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gt-browser-own-icon/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gt-browser-own-icon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gt-browser-own-icon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gt-browser-own-icon/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/installer-eula-scrollbar/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-eula-scrollbar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-eula-scrollbar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-eula-scrollbar/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/installer-eula-scrollbar/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-eula-scrollbar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-eula-scrollbar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-eula-scrollbar/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/installer-full-mockup/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-full-mockup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-full-mockup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-full-mockup/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/installer-full-mockup/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-full-mockup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-full-mockup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-full-mockup/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gtos-16-promo-installer/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-16-promo-installer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-16-promo-installer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-16-promo-installer/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gtos-16-promo-installer/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-16-promo-installer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-16-promo-installer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-16-promo-installer/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/installer-language-screen/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-language-screen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-language-screen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-language-screen/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/installer-language-screen/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-language-screen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-language-screen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-language-screen/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/installer-welcome-screen/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-welcome-screen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-welcome-screen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-welcome-screen/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/installer-welcome-screen/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/installer-welcome-screen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/installer-welcome-screen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/installer-welcome-screen/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/icons-without-pads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/icons-without-pads/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/icons-without-pads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/icons-without-pads/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/icons-without-pads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/icons-without-pads/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/icons-without-pads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/icons-without-pads/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/control-center-backups/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/control-center-backups/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/control-center-backups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/control-center-backups/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/control-center-backups/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/control-center-backups/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/control-center-backups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/control-center-backups/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/lock-screen-after-boot/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/lock-screen-after-boot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/lock-screen-after-boot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/lock-screen-after-boot/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/lock-screen-after-boot/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/lock-screen-after-boot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/lock-screen-after-boot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/lock-screen-after-boot/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gtos-16-foundation/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-16-foundation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-16-foundation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-16-foundation/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gtos-16-foundation/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-16-foundation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-16-foundation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-16-foundation/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/safe-mode-and-glukhov-mikhail/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/safe-mode-and-glukhov-mikhail/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/safe-mode-and-glukhov-mikhail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/safe-mode-and-glukhov-mikhail/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/safe-mode-and-glukhov-mikhail/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/safe-mode-and-glukhov-mikhail/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/safe-mode-and-glukhov-mikhail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/safe-mode-and-glukhov-mikhail/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/secure-desk-and-ops-156/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-ops-156/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/secure-desk-and-ops-156/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-ops-156/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/secure-desk-and-ops-156/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-ops-156/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/secure-desk-and-ops-156/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/secure-desk-and-ops-156/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/quick-settings-refresh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/quick-settings-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/quick-settings-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/quick-settings-refresh/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/quick-settings-refresh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/quick-settings-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/quick-settings-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/quick-settings-refresh/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-linux-windows-apps/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-linux-windows-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-linux-windows-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-linux-windows-apps/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-linux-windows-apps/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-linux-windows-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-linux-windows-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-linux-windows-apps/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gallery-photos-viewer/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gallery-photos-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gallery-photos-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gallery-photos-viewer/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gallery-photos-viewer/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gallery-photos-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gallery-photos-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gallery-photos-viewer/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/trash-drag-drop-menu/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/trash-drag-drop-menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/trash-drag-drop-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/trash-drag-drop-menu/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/trash-drag-drop-menu/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/trash-drag-drop-menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/trash-drag-drop-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/trash-drag-drop-menu/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/daily-driver-foundations-154/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/daily-driver-foundations-154/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/daily-driver-foundations-154/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/daily-driver-foundations-154/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/daily-driver-foundations-154/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/daily-driver-foundations-154/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/daily-driver-foundations-154/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/daily-driver-foundations-154/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/docs-openwith-devices/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/docs-openwith-devices/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/docs-openwith-devices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/docs-openwith-devices/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/docs-openwith-devices/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/docs-openwith-devices/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/docs-openwith-devices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/docs-openwith-devices/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gallery-weather-polish/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gallery-weather-polish/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gallery-weather-polish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gallery-weather-polish/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gallery-weather-polish/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gallery-weather-polish/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gallery-weather-polish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gallery-weather-polish/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gtos-1-5-4-photos-weather/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-4-photos-weather/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-5-4-photos-weather/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-4-photos-weather/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gtos-1-5-4-photos-weather/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-4-photos-weather/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-5-4-photos-weather/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-4-photos-weather/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gtos-1-5-3-everyday/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-3-everyday/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-5-3-everyday/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-3-everyday/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gtos-1-5-3-everyday/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-3-everyday/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-5-3-everyday/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-3-everyday/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/site-guide-pages-redesign/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-guide-pages-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-guide-pages-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-guide-pages-redesign/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/site-guide-pages-redesign/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-guide-pages-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-guide-pages-redesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-guide-pages-redesign/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/firefox-chrome-and-ram/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/firefox-chrome-and-ram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/firefox-chrome-and-ram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/firefox-chrome-and-ram/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/firefox-chrome-and-ram/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/firefox-chrome-and-ram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/firefox-chrome-and-ram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/firefox-chrome-and-ram/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-apps-open-again/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-apps-open-again/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-apps-open-again/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-apps-open-again/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-apps-open-again/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-apps-open-again/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-apps-open-again/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-apps-open-again/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/workspaces-that-work/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/workspaces-that-work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/workspaces-that-work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/workspaces-that-work/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/workspaces-that-work/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/workspaces-that-work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/workspaces-that-work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/workspaces-that-work/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/site-box-and-help-pages/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-box-and-help-pages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-box-and-help-pages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-box-and-help-pages/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/site-box-and-help-pages/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/site-box-and-help-pages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/site-box-and-help-pages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/site-box-and-help-pages/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/calc-cal-mail-store-refresh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/calc-cal-mail-store-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/calc-cal-mail-store-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/calc-cal-mail-store-refresh/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/calc-cal-mail-store-refresh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/calc-cal-mail-store-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/calc-cal-mail-store-refresh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/calc-cal-mail-store-refresh/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/recovery-in-control-center/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/recovery-in-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/recovery-in-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/recovery-in-control-center/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/recovery-in-control-center/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/recovery-in-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/recovery-in-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/recovery-in-control-center/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/power-manager-in-settings/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/power-manager-in-settings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/power-manager-in-settings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/power-manager-in-settings/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/power-manager-in-settings/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/power-manager-in-settings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/power-manager-in-settings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/power-manager-in-settings/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gtos-152-power-network-archive-fonts/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-152-power-network-archive-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-152-power-network-archive-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-152-power-network-archive-fonts/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gtos-152-power-network-archive-fonts/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-152-power-network-archive-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-152-power-network-archive-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-152-power-network-archive-fonts/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/no-more-freezes-settings/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/no-more-freezes-settings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/no-more-freezes-settings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/no-more-freezes-settings/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/no-more-freezes-settings/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/no-more-freezes-settings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/no-more-freezes-settings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/no-more-freezes-settings/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/os-feels-alive-again/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/os-feels-alive-again/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/os-feels-alive-again/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/os-feels-alive-again/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/os-feels-alive-again/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/os-feels-alive-again/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/os-feels-alive-again/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/os-feels-alive-again/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/control-center-device-tree/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/control-center-device-tree/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/control-center-device-tree/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/control-center-device-tree/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/control-center-device-tree/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/control-center-device-tree/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/control-center-device-tree/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/control-center-device-tree/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/support-page-remade/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/support-page-remade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/support-page-remade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/support-page-remade/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/support-page-remade/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/support-page-remade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/support-page-remade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/support-page-remade/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/support-for-151/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/support-for-151/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/support-for-151/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/support-for-151/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/support-for-151/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/support-for-151/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/support-for-151/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/support-for-151/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/task-manager-win11-feel/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/task-manager-win11-feel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/task-manager-win11-feel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/task-manager-win11-feel/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/task-manager-win11-feel/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/task-manager-win11-feel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/task-manager-win11-feel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/task-manager-win11-feel/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/kontrolnyy-centr-devices/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/kontrolnyy-centr-devices/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/kontrolnyy-centr-devices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/kontrolnyy-centr-devices/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/kontrolnyy-centr-devices/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/kontrolnyy-centr-devices/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/kontrolnyy-centr-devices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/kontrolnyy-centr-devices/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/control-center-like-settings/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/control-center-like-settings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/control-center-like-settings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/control-center-like-settings/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/control-center-like-settings/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/control-center-like-settings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/control-center-like-settings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/control-center-like-settings/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/community-is-alive/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/community-is-alive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/community-is-alive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/community-is-alive/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/community-is-alive/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/community-is-alive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/community-is-alive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/community-is-alive/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/gtos-1-5-1-control-center/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-1-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-5-1-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-1-control-center/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/gtos-1-5-1-control-center/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-1-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/gtos-1-5-1-control-center/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/gtos-1-5-1-control-center/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/store-real-apps/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-real-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-real-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-real-apps/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/store-real-apps/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/store-real-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/store-real-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/store-real-apps/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/blog/why-own-desktop/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/why-own-desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/why-own-desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/why-own-desktop/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/blog/why-own-desktop/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/blog/why-own-desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/blog/why-own-desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/blog/why-own-desktop/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/community/t/1/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/1/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/1/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/community/t/1/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/1/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/1/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/community/t/2/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/2/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/community/t/2/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/2/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/community/t/3/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/3/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/community/t/3/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/3/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/community/t/4/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/4/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/4/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/community/t/4/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/4/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/4/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/community/t/5/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/5/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/5/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/5/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/community/t/5/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/5/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/5/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/5/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/community/t/6/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/6/"/>
+  </url>
+  <url>
+    <loc>https://vi1wer.github.io/gtos/en/community/t/6/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/t/6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/t/6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/t/6/"/>
+  </url>
 </urlset>

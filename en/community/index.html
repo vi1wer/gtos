@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
+  
+  
   <meta name="description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="theme-color" content="#061018">
   <meta property="og:site_name" content="GT/OS">
@@ -12,14 +14,18 @@
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:title" content="GT/OS Community">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
-  <meta property="og:url" content="http://localhost/community?lang=en">
-  <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
+  <meta property="og:url" content="https://vi1wer.github.io/gtos/en/community/">
+  <meta property="og:image" content="https://vi1wer.github.io/gtos/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GT/OS Community">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
-  <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
-  <link rel="canonical" href="http://localhost/community?lang=en">
+  <meta name="twitter:image" content="https://vi1wer.github.io/gtos/static/img/gtos-promo-1.6.2.jpg">
+  <link rel="canonical" href="https://vi1wer.github.io/gtos/en/community/">
+  <link rel="alternate" hreflang="ru" href="https://vi1wer.github.io/gtos/community/">
+  <link rel="alternate" hreflang="en" href="https://vi1wer.github.io/gtos/en/community/">
+  <link rel="alternate" hreflang="x-default" href="https://vi1wer.github.io/gtos/community/">
   <title>GT/OS Community</title>
+  
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -86,11 +92,13 @@
     <div class="comm-top-inner">
       <p class="comm-eyebrow reveal">GT/OS Community</p>
       <h1 class="reveal">Start threads — everyone can see the replies</h1>
-      <p class="comm-lead reveal">Posts are stored in a shared database. Anyone can open a thread and reply.</p>
+      
+      <p class="comm-lead reveal">Live talk happens on GitHub Discussions. Below is a read-only archive from earlier site threads.</p>
       <div class="comm-top-actions reveal">
-        <a class="btn btn-primary" href="#new">New thread</a>
-        <a class="btn btn-quiet" href="#board">To discussions</a>
+        <a class="btn btn-primary" href="https://github.com/vi1wer/gtos/discussions">Open Discussions ↗</a>
+        <a class="btn btn-quiet" href="#board">Browse archive</a>
       </div>
+      
     </div>
   </header>
 
@@ -183,22 +191,13 @@
     </section>
 
     <aside class="comm-side">
+      
       <div class="comm-side-block reveal" id="new">
-        <h3>New thread</h3>
-        <form class="comm-form" method="post" action="/gtos/en/community">
-          <label class="comm-hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-          <label>Name
-            <input type="text" name="author" maxlength="40" placeholder="What should we call you" required>
-          </label>
-          <label>Title
-            <input type="text" name="title" maxlength="120" placeholder="What is this about" required>
-          </label>
-          <label>Text
-            <textarea name="body" rows="6" maxlength="4000" placeholder="Describe your question or idea" required></textarea>
-          </label>
-          <button class="btn btn-primary btn-block" type="submit">Publish</button>
-        </form>
+        <h3>Ask or share</h3>
+        <p>The public site is static — new threads open on GitHub, where everyone can reply.</p>
+        <p style="margin-top:14px"><a class="btn btn-primary btn-block" href="https://github.com/vi1wer/gtos/discussions">GitHub Discussions ↗</a></p>
       </div>
+      
       <div class="comm-side-block reveal">
         <h3>In focus now</h3>
         <ul class="comm-focus">
