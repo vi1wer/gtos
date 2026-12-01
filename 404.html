@@ -70,7 +70,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/gtos/static/css/site.css?v=home9">
   
-<link rel="stylesheet" href="/gtos/static/css/home-concept.css?v=4">
+<link rel="stylesheet" href="/gtos/static/css/home-concept.css?v=5">
 
 </head>
 <body class="page-home">
@@ -331,6 +331,17 @@ GT/OS 1.6.2
       <a class="hc-btn hc-btn-ghost" href="https://github.com/vi1wer/gtos">Звезда на GitHub ★</a>
       <a class="hc-btn hc-btn-ghost" href="https://github.com/vi1wer/gtos/discussions">Discussions</a>
     </div>
+
+    <div class="hc-share" data-share>
+      <p class="hc-kicker">Рассказать другу</p>
+      
+      <p class="hc-share-text" data-share-text>GT/OS — своя настольная ОС: Пуск, док, Магазин. Бесплатный ISO: https://vi1wer.github.io/gtos/</p>
+      
+      <div class="hc-share-actions">
+        <button type="button" class="hc-btn hc-btn-ghost" data-share-copy data-ok="Скопировано">Скопировать текст</button>
+        <button type="button" class="hc-btn hc-btn-ghost" data-share-link data-url="https://vi1wer.github.io/gtos/" data-ok="Скопировано">Скопировать ссылку</button>
+      </div>
+    </div>
   </section>
 </div>
 
@@ -361,6 +372,28 @@ GT/OS 1.6.2
     stage.style.setProperty("--rx", "6deg");
     stage.style.setProperty("--ry", "0deg");
   });
+
+  var share = document.querySelector("[data-share]");
+  if (share && navigator.clipboard) {
+    var flash = function (btn) {
+      var old = btn.textContent;
+      btn.textContent = btn.dataset.ok;
+      setTimeout(function () { btn.textContent = old; }, 1400);
+    };
+    var copyBtn = share.querySelector("[data-share-copy]");
+    var linkBtn = share.querySelector("[data-share-link]");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        var t = share.querySelector("[data-share-text]");
+        navigator.clipboard.writeText((t && t.textContent || "").trim()).then(function () { flash(copyBtn); });
+      });
+    }
+    if (linkBtn) {
+      linkBtn.addEventListener("click", function () {
+        navigator.clipboard.writeText(linkBtn.dataset.url || "").then(function () { flash(linkBtn); });
+      });
+    }
+  }
 })();
 </script>
 
