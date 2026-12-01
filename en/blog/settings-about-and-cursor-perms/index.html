@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="«О системе» в рамке и Cursor без Permission denied — GT/OS Blog">
+  <meta property="og:title" content="&#34;About System&#34; in a Frame and Cursor Without Permission Denied — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/settings-about-and-cursor-perms?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="«О системе» в рамке и Cursor без Permission denied — GT/OS Blog">
+  <meta name="twitter:title" content="&#34;About System&#34; in a Frame and Cursor Without Permission Denied — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/settings-about-and-cursor-perms?lang=en">
-  <title>«О системе» в рамке и Cursor без Permission denied — GT/OS Blog</title>
+  <title>&#34;About System&#34; in a Frame and Cursor Without Permission Denied — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-15">15 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>«О системе» в рамке и Cursor без Permission denied</h1>
-    <p class="blog-deck">Боковое меню Параметров получило прокрутку. Распаковка Cursor открыта всем пользователям сеанса.</p>
+    <p class="blog-kicker"><time datetime="2026-11-15">November 15, 2026</time> · Glukhov Mikhail</p>
+    <h1>&#34;About System&#34; in a Frame and Cursor Without Permission Denied</h1>
+    <p class="blog-deck">Settings sidebar menu got scrolling. Cursor extraction is open to all session users.</p>
     
     <ul class="blog-tags">
       
@@ -102,13 +102,13 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="«О системе» в рамке и Cursor без Permission denied">
+    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="&#34;About System&#34; in a Frame and Cursor Without Permission Denied">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Пункт «О системе» в Параметрах уезжал за нижний край окна: список разделов был длиннее панели и не умел прокручиваться. Теперь меню слева — во Flickable, а карточки железа на странице «О системе» стоят сеткой 2×2 и не выпирают за ширину.</p>
-<p>Cursor снова ругался на AppRun, но в логе рядом было честнее: Permission denied. Каталог после распаковки оставался закрытым для test2 и других учёток. Теперь права выставляются сразу, а при битой установке ремонт сносит старый каталог и собирает его заново из кэша AppImage. Сообщения в тостах укорочены — длинный хвост лога больше не расползается по карточке.</p>
+    <p>The &#34;About system&#34; item in Settings slipped past the bottom edge of the window: the section list was longer than the panel and couldn&#39;t scroll. Now the menu on the left is in a Flickable, and the hardware cards on the &#34;About system&#34; page are in a 2x2 grid and don&#39;t protrude past the width.</p>
+<p>Cursor complained about AppRun again, but the nearby log was more honest: Permission denied. The directory remained closed to test2 and other accounts after extraction. Now permissions are set immediately, and in case of a broken installation, the repair deletes the old directory and reassembles it from the AppImage cache. Toast messages have been shortened — the long log tail no longer spreads across the card.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

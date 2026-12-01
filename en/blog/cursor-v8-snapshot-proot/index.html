@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Cursor почти дошёл: история одного ярлыка — GT/OS Blog">
+  <meta property="og:title" content="Cursor Almost Made It: The Story of One Shortcut — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/cursor-v8-snapshot-proot?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cursor почти дошёл: история одного ярлыка — GT/OS Blog">
+  <meta name="twitter:title" content="Cursor Almost Made It: The Story of One Shortcut — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/cursor-v8-snapshot-proot?lang=en">
-  <title>Cursor почти дошёл: история одного ярлыка — GT/OS Blog</title>
+  <title>Cursor Almost Made It: The Story of One Shortcut — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-15">15 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Cursor почти дошёл: история одного ярлыка</h1>
-    <p class="blog-deck">glibc и AppRun уже работали, Electron стартовал — и падал, не найдя V8 snapshot. Виноват ярлык в usr/bin.</p>
+    <p class="blog-kicker"><time datetime="2026-11-15">November 15, 2026</time> · Glukhov Mikhail</p>
+    <h1>Cursor Almost Made It: The Story of One Shortcut</h1>
+    <p class="blog-deck">glibc and AppRun were already working, Electron started — and crashed, unable to find the V8 snapshot. A shortcut in usr/bin was to blame.</p>
     
     <ul class="blog-tags">
       
@@ -100,13 +100,13 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Cursor почти дошёл: история одного ярлыка">
+    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Cursor Almost Made It: The Story of One Shortcut">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>После всех починок Cursor наконец дошёл до самого Electron, и тот честно сказал: «Error mapping V8 startup snapshot file». Это хороший знак — библиотеки найдены, программа запустилась. Не хватило одного файла рядом с собой.</p>
-<p>AppImage запускает Electron через ярлык usr/bin/cursor. В proot программа спрашивает «где я лежу?» и получает путь ярлыка, а не настоящего файла, — и ищет свои ресурсы не в той папке. Теперь GT/OS запускает настоящий бинарник напрямую и на всякий случай кладёт ссылки на ресурсы рядом с ярлыком. Откройте Cursor ещё раз: на виртуалке без ускорения первое окно может появиться через пару минут.</p>
+    <p>After all the fixes, Cursor finally reached Electron itself, and it honestly said: &#34;Error mapping V8 startup snapshot file&#34;. This is a good sign — libraries found, program started. One file was missing nearby.</p>
+<p>AppImage launches Electron via a usr/bin/cursor shortcut. In proot, the program asks &#34;where am I?&#34; and gets the shortcut path instead of the real file — and looks for its resources in the wrong folder. Now GT/OS launches the actual binary directly and, just in case, places links to resources next to the shortcut. Open Cursor again: on a VM without acceleration, the first window might appear after a couple of minutes.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

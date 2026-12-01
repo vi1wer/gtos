@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Сторонние программы снова открываются — даже после перезагрузки — GT/OS Blog">
+  <meta property="og:title" content="Third-Party Apps Open Again — Even After a Reboot — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/store-apps-open-again?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Сторонние программы снова открываются — даже после перезагрузки — GT/OS Blog">
+  <meta name="twitter:title" content="Third-Party Apps Open Again — Even After a Reboot — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/store-apps-open-again?lang=en">
-  <title>Сторонние программы снова открываются — даже после перезагрузки — GT/OS Blog</title>
+  <title>Third-Party Apps Open Again — Even After a Reboot — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-10-31">31 октября 2026</time> · Команда GT/OS</p>
-    <h1>Сторонние программы снова открываются — даже после перезагрузки</h1>
-    <p class="blog-deck">Нажали «Открыть» у установленной из магазина программы, а она молчала? Теперь GT/OS сам замечает, что файлы пакета пропали, тихо догружает их из кэша и запускает приложение.</p>
+    <p class="blog-kicker"><time datetime="2026-10-31">October 31, 2026</time> · Команда GT/OS</p>
+    <h1>Third-Party Apps Open Again — Even After a Reboot</h1>
+    <p class="blog-deck">Clicked &#39;Open&#39; on an app installed from the store, but nothing happened? Now GT/OS detects if package files are missing, silently re-downloads them from the cache, and launches the app.</p>
     
     <ul class="blog-tags">
       
@@ -100,15 +100,15 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.5.2.jpg" alt="Сторонние программы снова открываются — даже после перезагрузки">
+    <img src="/gtos/static/img/gtos-promo-1.5.2.jpg" alt="Third-Party Apps Open Again — Even After a Reboot">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>У GT/OS корень системы живёт в оперативной памяти, а отметка «установлено» — на постоянном диске. Из‑за этого после перезагрузки случалась обидная асимметрия: магазин по‑прежнему предлагал «Открыть» программу, но её файлов на месте уже не было, и по клику ничего не происходило.</p>
-<p>Теперь при запуске мы проверяем, действительно ли бинарник на месте. Если нет — GT/OS не ругается непонятной ошибкой, а сам снимает отметку, догружает пакет (почти всегда это мгновенно, из локального кэша `apk`) и после установки сразу открывает приложение. Вы просто жмёте «Открыть», видите короткое «догружается…» и программа запускается.</p>
-<p>Если сети нет и в кэше пусто — честно скажем об этом и предложим поставить заново. Так «чужое» ПО перестаёт быть капризным и ведёт себя как родное.</p>
-<p>Отдельно починили сам запуск. Раньше старт Firefox и других внешних окон целиком держался на одной утилите `setsid`: если её на образе не оказывалось, кнопка «Открыть» молча ничего не делала. Теперь у запуска есть запасные пути (`nohup`, подоболочка), а в системный журнал пишется отметка о каждой попытке — так что «тихих» отказов больше нет.</p>
+    <p>In GT/OS, the system root lives in RAM, while the &#39;installed&#39; marker stays on the permanent disk. This caused a frustrating asymmetry after a reboot: the store would still offer to &#39;Open&#39; a program, but its files were gone, and clicking did nothing.</p>
+<p>Now, upon launch, we check if the binary is actually there. If not, GT/OS doesn&#39;t throw a cryptic error; instead, it clears the marker, re-downloads the package (almost always instant from the local `apk` cache), and opens the app immediately after installation. You just click &#39;Open,&#39; see a brief &#39;downloading...&#39; message, and the program starts.</p>
+<p>If there&#39;s no network and the cache is empty, we&#39;ll be honest and suggest a fresh install. This way, &#39;third-party&#39; software stops being temperamental and starts acting like native apps.</p>
+<p>We also fixed the launch process itself. Previously, starting Firefox and other external windows relied entirely on the `setsid` utility; if it wasn&#39;t on the image, the &#39;Open&#39; button silently did nothing. Now there are fallback paths (`nohup`, subshell), and every attempt is logged in the system journal — so there are no more &#39;silent&#39; failures.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

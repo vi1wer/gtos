@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Выключение из Пуска снова нажимается — GT/OS Blog">
+  <meta property="og:title" content="Shutdown from Start is clickable again — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/start-power-menu-clicks?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Выключение из Пуска снова нажимается — GT/OS Blog">
+  <meta name="twitter:title" content="Shutdown from Start is clickable again — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/start-power-menu-clicks?lang=en">
-  <title>Выключение из Пуска снова нажимается — GT/OS Blog</title>
+  <title>Shutdown from Start is clickable again — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-27">27 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Выключение из Пуска снова нажимается</h1>
-    <p class="blog-deck">Кнопка питания в Пуске открывала «Перезагрузка» и «Выключить», но ткнуть в пункты было нельзя — меню рисовалось поверх сетки приложений, а клики уходили под него.</p>
+    <p class="blog-kicker"><time datetime="2026-11-27">27 November 2026</time> · Glukhov Mikhail</p>
+    <h1>Shutdown from Start is clickable again</h1>
+    <p class="blog-deck">The power button in Start opened &#34;Restart&#34; and &#34;Shut Down,&#34; but you couldn&#39;t click the items — the menu was drawn over the app grid, and clicks went underneath it.</p>
     
     <ul class="blog-tags">
       
@@ -102,14 +102,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Выключение из Пуска снова нажимается">
+    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Shutdown from Start is clickable again">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Знакомый жест: Пуск → питание → выбрать «Выключить» или «Перезагрузка». Окно появлялось, но курсор его как будто не замечал: подсветки нет, клик ничего не делает.</p>
-<p>Причина была в вёрстке. Меню жило внутри крошечной кнопки 40×40 и вылезало вверх, прямо на список приложений. Сетка с её MouseArea перехватывала нажатия раньше, чем пункты питания.</p>
-<p>Меню перенесли на уровень самого окна Пуска, поверх контента, с нормальным z‑порядком. Снаружи меню закрывается кликом, а «Перезагрузка» и «Выключить» снова отвечают.</p>
+    <p>A familiar gesture: Start → power → select &#34;Shut Down&#34; or &#34;Restart.&#34; The window appeared, but the cursor seemed to ignore it: no highlight, a click does nothing.</p>
+<p>The reason was in the layout. The menu lived inside a tiny 40x40 button and popped up directly onto the app list. The grid with its MouseArea intercepted clicks before the power items could.</p>
+<p>The menu was moved to the level of the Start window itself, on top of the content, with a proper z-order. Outside the menu, it closes with a click, and &#34;Restart&#34; and &#34;Shut Down&#34; are responsive again.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

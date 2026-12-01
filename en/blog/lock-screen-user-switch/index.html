@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Смена пользователя прямо на экране блокировки — GT/OS Blog">
+  <meta property="og:title" content="User Switching Right on the Lock Screen — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/lock-screen-user-switch?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Смена пользователя прямо на экране блокировки — GT/OS Blog">
+  <meta name="twitter:title" content="User Switching Right on the Lock Screen — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/lock-screen-user-switch?lang=en">
-  <title>Смена пользователя прямо на экране блокировки — GT/OS Blog</title>
+  <title>User Switching Right on the Lock Screen — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-15">15 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Смена пользователя прямо на экране блокировки</h1>
-    <p class="blog-deck">Слева внизу — текущий вход и другие учётки. Нажатие плавно переключает профиль. Плюс починка «Пользователь не найден».</p>
+    <p class="blog-kicker"><time datetime="2026-11-15">November 15, 2026</time> · Glukhov Mikhail</p>
+    <h1>User Switching Right on the Lock Screen</h1>
+    <p class="blog-deck">Bottom left — current login and other accounts. Pressing smoothly switches the profile. Plus a fix for &#34;User not found&#34;.</p>
     
     <ul class="blog-tags">
       
@@ -102,13 +102,13 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Смена пользователя прямо на экране блокировки">
+    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="User Switching Right on the Lock Screen">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Раньше кнопка «Переключить сеанс» в Параметрах иногда отвечала «Пользователь не найден», хотя учётка test2 была на виду. Список брал людей и из файла профилей, и из папки /home, а переключение смотрело только в JSON — и в QML ещё ломалась проверка массива. Теперь профиль подхватывается из домашнего каталога, если его не было в списке, и сеанс переключается нормально.</p>
-<p>На экране блокировки, когда уже открыто поле пароля, слева внизу появляются аватары: сначала тот, под кем вы входите, затем остальные. Нажатие на другого пользователя плавно меняет аватар и имя — остаётся только ввести пароль этой учётки.</p>
+    <p>Previously, the &#34;Switch session&#34; button in Settings sometimes replied &#34;User not found&#34;, even though the test2 account was in plain sight. The list took people from both the profiles file and the /home folder, but switching only looked in the JSON — and in QML the array check was also broken. Now the profile is picked up from the home directory if it wasn&#39;t in the list, and the session switches normally.</p>
+<p>On the lock screen, when the password field is already open, avatars appear at the bottom left: first the one you&#39;re logging in as, then the others. Clicking on another user smoothly changes the avatar and name — you just have to enter the password for that account.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

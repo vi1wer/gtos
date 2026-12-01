@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Cursor в Магазине снова должен открываться — GT/OS Blog">
+  <meta property="og:title" content="Cursor in the Store should open again — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/cursor-glibc-launch-fix?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cursor в Магазине снова должен открываться — GT/OS Blog">
+  <meta name="twitter:title" content="Cursor in the Store should open again — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/cursor-glibc-launch-fix?lang=en">
-  <title>Cursor в Магазине снова должен открываться — GT/OS Blog</title>
+  <title>Cursor in the Store should open again — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-15">15 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Cursor в Магазине снова должен открываться</h1>
-    <p class="blog-deck">В glibc-слой добавили GUI-библиотеки, а Electron стартует с --no-sandbox — без этого Cursor на musl сразу падал.</p>
+    <p class="blog-kicker"><time datetime="2026-11-15">November 15, 2026</time> · Glukhov Mikhail</p>
+    <h1>Cursor in the Store should open again</h1>
+    <p class="blog-deck">GUI libraries were added to the glibc layer, and Electron starts with --no-sandbox — without this, Cursor on musl crashed immediately.</p>
     
     <ul class="blog-tags">
       
@@ -102,13 +102,13 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Cursor в Магазине снова должен открываться">
+    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Cursor in the Store should open again">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>AppImage Cursor — это Electron на glibc. На GT/OS он идёт через proot и Ubuntu base, но «голый» ubuntu-base без libX11/libnss, а sandbox Chromium под proot всё равно ломается.</p>
-<p>Теперь при первом setup в слой ставятся GUI-пакеты, а запуск всегда с --no-sandbox и отключённым GPU. Откройте Cursor из Магазина ещё раз — первый раз подождите докачку библиотек.</p>
+    <p>Cursor AppImage is Electron on glibc. On GT/OS it runs via proot and Ubuntu base, but &#39;bare&#39; ubuntu-base lacks libX11/libnss, and Chromium sandbox under proot breaks anyway.</p>
+<p>Now GUI packages are installed into the layer during the first setup, and launch is always with --no-sandbox and GPU disabled. Open Cursor from the Store again — wait for the libraries to download the first time.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

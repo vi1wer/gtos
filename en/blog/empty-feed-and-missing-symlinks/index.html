@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Пустая лента и потерянные ярлыки: две ошибки, которые прятались на виду — GT/OS Blog">
+  <meta property="og:title" content="Empty Feed and Lost Shortcuts: Two Errors Hiding in Plain Sight — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/empty-feed-and-missing-symlinks?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Пустая лента и потерянные ярлыки: две ошибки, которые прятались на виду — GT/OS Blog">
+  <meta name="twitter:title" content="Empty Feed and Lost Shortcuts: Two Errors Hiding in Plain Sight — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/empty-feed-and-missing-symlinks?lang=en">
-  <title>Пустая лента и потерянные ярлыки: две ошибки, которые прятались на виду — GT/OS Blog</title>
+  <title>Empty Feed and Lost Shortcuts: Two Errors Hiding in Plain Sight — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-15">15 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Пустая лента и потерянные ярлыки: две ошибки, которые прятались на виду</h1>
-    <p class="blog-deck">Центр уведомлений помнил всё, но ничего не показывал. Cursor не стартовал, потому что glibc-слой собирался на Windows и терял симлинки.</p>
+    <p class="blog-kicker"><time datetime="2026-11-15">November 15, 2026</time> · Glukhov Mikhail</p>
+    <h1>Empty Feed and Lost Shortcuts: Two Errors Hiding in Plain Sight</h1>
+    <p class="blog-deck">Notification Center remembered everything but showed nothing. Cursor wouldn&#39;t start because the glibc layer was built on Windows and lost symlinks.</p>
     
     <ul class="blog-tags">
       
@@ -102,14 +102,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Пустая лента и потерянные ярлыки: две ошибки, которые прятались на виду">
+    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Empty Feed and Lost Shortcuts: Two Errors Hiding in Plain Sight">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Самое обидное в этой истории — центр уведомлений всё это время честно помнил каждое сообщение. Список жил в памяти и сохранялся на диск, но карточки в ленте описывались одним словом там, где QML ждал готовый шаблон. Оболочка молча рисовала пустоту, и казалось, что уведомления просто исчезают. Теперь лента снова показывает и свежие, и старые сообщения, а убрать карточку можно только крестиком: случайный клик по уведомлению больше его не удаляет.</p>
-<p>С Cursor вышло похоже. Готовый glibc-слой мы собирали на Windows, а NTFS не умеет в Linux-симлинки, поэтому сборщик их пропускал. Внешне всё выглядело нормально: файлы на месте, проверки зелёные. Но Electron ищет не libX11.so.6.4.0, а короткое имя libX11.so.6, а загрузчик — ld-linux по своему привычному пути. Ни того, ни другого в образе не было, плюс файлы теряли бит исполнения.</p>
-<p>Теперь слой собирается потоково, из архива в архив, и 6 600 ярлыков доезжают до системы нетронутыми. Мы добавили библиотеки, которые требует сам VS Code: libsecret, libxkbfile, libxss. Старый сломанный слой распознаётся по номеру версии и при первом запуске перераспаковывается сам. Откройте Cursor из Магазина: первый раз подготовка займёт около минуты, дальше он стартует сразу.</p>
+    <p>The most frustrating part of this story is that the notification center honestly remembered every message all this time. The list lived in memory and was saved to disk, but the cards in the feed were described with a single word where QML expected a ready-made template. The shell silently drew emptiness, and it seemed that notifications were simply disappearing. Now the feed shows both fresh and old messages again, and you can only remove a card with the X: an accidental click on a notification no longer deletes it.</p>
+<p>Something similar happened with Cursor. We built the ready-made glibc layer on Windows, and NTFS doesn&#39;t know how to do Linux symlinks, so the builder skipped them. Outwardly, everything looked fine: files in place, checks green. But Electron doesn&#39;t look for libX11.so.6.4.0, it looks for the short name libX11.so.6, and the loader looks for ld-linux by its usual path. Neither was in the image, plus the files lost their execution bit.</p>
+<p>Now the layer is built in a stream, from archive to archive, and 6,600 shortcuts reach the system untouched. We added libraries that VS Code itself requires: libsecret, libxkbfile, libxss. The old broken layer is recognized by its version number and re-extracts itself on the first run. Open Cursor from the Store: the first time, preparation will take about a minute, after that it will start immediately.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

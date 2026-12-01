@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Обои и закрепления больше не откатываются — GT/OS Blog">
+  <meta property="og:title" content="Wallpapers and pins no longer roll back — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/settings-persist-fix?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Обои и закрепления больше не откатываются — GT/OS Blog">
+  <meta name="twitter:title" content="Wallpapers and pins no longer roll back — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/settings-persist-fix?lang=en">
-  <title>Обои и закрепления больше не откатываются — GT/OS Blog</title>
+  <title>Wallpapers and pins no longer roll back — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-18">18 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Обои и закрепления больше не откатываются</h1>
-    <p class="blog-deck">Поменяли тему или панель — а после перезапуска снова «как с завода». Разобрали, почему так было, и закрыли дыру.</p>
+    <p class="blog-kicker"><time datetime="2026-11-18">18 November 2026</time> · Glukhov Mikhail</p>
+    <h1>Wallpapers and pins no longer roll back</h1>
+    <p class="blog-deck">Changed the theme or the panel — and after a restart, it&#39;s back to &#34;factory settings.&#34; We figured out why this was happening and closed the gap.</p>
     
     <ul class="blog-tags">
       
@@ -102,14 +102,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Обои и закрепления больше не откатываются">
+    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Wallpapers and pins no longer roll back">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Знакомая картина: подобрали обои, закрепили нужные приложения на панели, ткнули пару переключателей в Параметрах — а после жёсткого закрытия окна или перезапуска всё снова как в первый день.</p>
-<p>Оказалось, при сбое монтирования постоянного диска init мог заново отформатировать том данных. Плюс файл настроек писался «в лоб» с обрезкой: если запись обрывалась, конфиг оставался пустым. Цвет акцентов при этом вообще не читался обратно.</p>
-<p>Теперь перед монтированием диск сначала чинится через fsck, форматирование разрешено только действительно пустому носителю, а desktop.conf сохраняется атомарно и дублируется в профиль пользователя. Обои, закрепления и остальные параметры должны переживать и перезапуск, и внезапное закрытие QEMU.</p>
+    <p>A familiar sight: you picked a wallpaper, pinned the right apps to the panel, flipped a couple of switches in Settings — and after a hard window close or restart, everything is back to day one.</p>
+<p>It turned out that during a persistent disk mount failure, init could reformat the data volume. Plus, the settings file was written &#34;head-on&#34; with truncation: if the write was interrupted, the config remained empty. The accent color wouldn&#39;t read back at all in that case.</p>
+<p>Now, before mounting, the disk is first repaired via fsck, formatting is allowed only for a truly empty medium, and desktop.conf is saved atomically and duplicated to the user profile. Wallpapers, pins, and other settings should survive both a restart and a sudden QEMU closure.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="7-Zip и Notepad++ снова ставятся из Магазина — GT/OS Blog">
+  <meta property="og:title" content="7-Zip and Notepad++ are being installed from the Store again — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/store-install-7zip-notepad?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="7-Zip и Notepad++ снова ставятся из Магазина — GT/OS Blog">
+  <meta name="twitter:title" content="7-Zip and Notepad++ are being installed from the Store again — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/store-install-7zip-notepad?lang=en">
-  <title>7-Zip и Notepad++ снова ставятся из Магазина — GT/OS Blog</title>
+  <title>7-Zip and Notepad++ are being installed from the Store again — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-17">17 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>7-Zip и Notepad++ снова ставятся из Магазина</h1>
-    <p class="blog-deck">Установка падала с пустым «не удалось установить»: чиним ссылки, Wine и запасной путь для Alpine-пакетов.</p>
+    <p class="blog-kicker"><time datetime="2026-11-17">17 November 2026</time> · Glukhov Mikhail</p>
+    <h1>7-Zip and Notepad++ are being installed from the Store again</h1>
+    <p class="blog-deck">Installation was failing with an empty &#34;failed to install&#34;: we&#39;re fixing links, Wine, and a fallback path for Alpine packages.</p>
     
     <ul class="blog-tags">
       
@@ -102,14 +102,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="7-Zip и Notepad++ снова ставятся из Магазина">
+    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="7-Zip and Notepad++ are being installed from the Store again">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Жмёте «Установить» у 7-Zip или Notepad++ — и через минуту тост «Установка не удалась» без нормальной причины. Так выходило сразу по нескольким мелочам, которые сложились в один неприятный жест.</p>
-<p>У Windows-сборки 7-Zip в каталоге висела мёртвая ссылка на 7za.exe (404). Notepad++ тянул старый архив, а Wine ставился в фазе «подготовка», где оболочка легко решала, что установщик завис. Alpine-пакет 7zip при этом зовёт бинарник 7zz, а не 7zip — и запасного пути «просто распаковать .apk в папку приложения» не было.</p>
-<p>Теперь установщик пишет понятную ошибку, не бросает Wine на полпути, а 7-Zip умеет встать даже если системный apk add упёрся в место: скачали пакет — распаковали в /var/lib/gtos/apps. Notepad++ снова с живой portable-ссылкой. Попробуйте поставить ещё раз — должно пройти до конца.</p>
+    <p>You press &#34;Install&#34; for 7-Zip or Notepad++ — and a minute later a toast saying &#34;Installation failed&#34; without a proper reason. This happened due to several small things that added up to one unpleasant experience.</p>
+<p>The Windows build of 7-Zip had a dead link to 7za.exe (404) in its catalog. Notepad++ was pulling an old archive, and Wine was being installed in the &#34;preparation&#34; phase, where the shell would easily decide that the installer had hung. The 7zip Alpine package calls the binary 7zz, not 7zip — and there was no fallback path for &#34;just unpack the .apk into the app folder.&#34;</p>
+<p>Now the installer writes a clear error, doesn&#39;t abandon Wine halfway, and 7-Zip can be installed even if the system apk add hits a space limit: download the package — unpack to /var/lib/gtos/apps. Notepad++ has a working portable link again. Try installing again — it should go through to the end.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

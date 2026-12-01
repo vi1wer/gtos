@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Почему экран блокировки «замирал» сразу после загрузки — GT/OS Blog">
+  <meta property="og:title" content="Why the lock screen &#39;froze&#39; immediately after boot — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/lock-screen-after-boot?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Почему экран блокировки «замирал» сразу после загрузки — GT/OS Blog">
+  <meta name="twitter:title" content="Why the lock screen &#39;froze&#39; immediately after boot — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/lock-screen-after-boot?lang=en">
-  <title>Почему экран блокировки «замирал» сразу после загрузки — GT/OS Blog</title>
+  <title>Why the lock screen &#39;froze&#39; immediately after boot — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-07">7 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Почему экран блокировки «замирал» сразу после загрузки</h1>
-    <p class="blog-deck">Если нажать на lock в первую секунду после сплэша — оболочка могла подвисать. Тяжёлую работу перенесли обратно в загрузку.</p>
+    <p class="blog-kicker"><time datetime="2026-11-07">November 7, 2026</time> · Glukhov Mikhail</p>
+    <h1>Why the lock screen &#39;froze&#39; immediately after boot</h1>
+    <p class="blog-deck">If you clicked the lock in the first second after the splash, the shell could hang. Heavy work was moved back to boot.</p>
     
     <ul class="blog-tags">
       
@@ -102,13 +102,13 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.5.6.jpg" alt="Почему экран блокировки «замирал» сразу после загрузки">
+    <img src="/gtos/static/img/gtos-promo-1.5.6.jpg" alt="Why the lock screen &#39;froze&#39; immediately after boot">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Сценарий простой: система только показала часы на экране блокировки, вы сразу кликаете или жмёте клавишу — и на мгновение всё стоит. Это не «сломанный» lock. Пока вы уже видели вход, оболочка ещё догоняла домашнюю папку, сеть, Wi‑Fi, список приложений и погоду через синхронные вызовы в том же потоке, что и анимация.</p>
-<p>Теперь эти фазы идут на сплэше. Экран блокировки появляется, когда подготовка уже закончена; клик по нему больше не конкурирует с curl и scan Wi‑Fi. Сетевой каталог магазина подтягивается чуть позже, уже спокойно, без гонки с первым нажатием.</p>
+    <p>The scenario is simple: the system just showed the clock on the lock screen, you immediately click or press a key — and for a moment everything stands still. This isn&#39;t a &#39;broken&#39; lock. While you already saw the login, the shell was still catching up with the home folder, network, Wi-Fi, app list, and weather via synchronous calls in the same thread as the animation.</p>
+<p>Now these phases happen during the splash. The lock screen appears when the preparation is already finished; clicking it no longer competes with curl and Wi-Fi scans. The Store&#39;s network catalog is pulled a bit later, calmly, without a race against the first click.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

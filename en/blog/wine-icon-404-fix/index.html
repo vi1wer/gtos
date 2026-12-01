@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Ошибка иконки Wine в магазине — GT/OS Blog">
+  <meta property="og:title" content="Wine icon error in the store — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/wine-icon-404-fix?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ошибка иконки Wine в магазине — GT/OS Blog">
+  <meta name="twitter:title" content="Wine icon error in the store — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/wine-icon-404-fix?lang=en">
-  <title>Ошибка иконки Wine в магазине — GT/OS Blog</title>
+  <title>Wine icon error in the store — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-18">18 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Ошибка иконки Wine в магазине</h1>
-    <p class="blog-deck">В журнале QML сыпался 404 на wine.png — иконка Wine тянулась с CDN, где её просто нет. Починили URL и заодно путь установки Wine.</p>
+    <p class="blog-kicker"><time datetime="2026-11-18">18 November 2026</time> · Glukhov Mikhail</p>
+    <h1>Wine icon error in the store</h1>
+    <p class="blog-deck">A 404 on wine.png was cluttering the QML log — the Wine icon was being pulled from a CDN where it simply doesn&#39;t exist. Fixed the URL and the Wine installation path as well.</p>
     
     <ul class="blog-tags">
       
@@ -104,14 +104,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Ошибка иконки Wine в магазине">
+    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Wine icon error in the store">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Если открывали карточку Wine в магазине или плитку Windows‑приложения, в serial логе мелькало: Image Error transferring …/wine.png — 404. Это не «сломался Wine», а битая ссылка на набор иконок: файла wine.png там нет.</p>
-<p>Теперь для Wine явно берём значок с WineHQ, а для неизвестных id больше не угадываем мёртвый png/{id}.png. Параллельно установка Wine ушла в glibc‑root на диске данных с включённым universe — apk в тесном live‑overlay часто не влезал и оставлял «не удалось подготовить».</p>
-<p>После обновления оболочки откройте магазин ещё раз: красной ошибки загрузки картинки быть не должно. Первый запуск .exe по‑прежнему может подождать, пока среда Wine докачается.</p>
+    <p>If you opened the Wine card in the store or a Windows app tile, the serial log showed: Image Error transferring …/wine.png — 404. This wasn&#39;t &#34;Wine is broken,&#34; but a broken link to an icon set: there&#39;s no wine.png file there.</p>
+<p>Now we explicitly take the icon from WineHQ for Wine, and for unknown IDs, we no longer guess dead png/{id}.png. In parallel, the Wine installation moved to glibc-root on the data disk with universe enabled — apk often couldn&#39;t fit in the tight live-overlay and left &#34;failed to prepare.&#34;</p>
+<p>After updating the shell, open the store again: there should be no red image loading error. The first launch of a .exe may still wait while the Wine environment downloads.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

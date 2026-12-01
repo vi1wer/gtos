@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Иконки магазина — из сети, не из образа — GT/OS Blog">
+  <meta property="og:title" content="Store icons — from the web, not the image — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/store-icons-from-the-net?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Иконки магазина — из сети, не из образа — GT/OS Blog">
+  <meta name="twitter:title" content="Store icons — from the web, not the image — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/store-icons-from-the-net?lang=en">
-  <title>Иконки магазина — из сети, не из образа — GT/OS Blog</title>
+  <title>Store icons — from the web, not the image — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-17">17 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Иконки магазина — из сети, не из образа</h1>
-    <p class="blog-deck">Свои значки у приложений больше не зависят от того, лежит ли пакет в live-образе. Их тянем из интернета и кладём в кэш.</p>
+    <p class="blog-kicker"><time datetime="2026-11-17">17 November 2026</time> · Glukhov Mikhail</p>
+    <h1>Store icons — from the web, not the image</h1>
+    <p class="blog-deck">App icons no longer depend on whether the package is in the live image. We pull them from the internet and put them in the cache.</p>
     
     <ul class="blog-tags">
       
@@ -102,14 +102,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.1.jpg" alt="Иконки магазина — из сети, не из образа">
+    <img src="/gtos/static/img/gtos-promo-1.6.1.jpg" alt="Store icons — from the web, not the image">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Раньше настоящие иконки появлялись только у Firefox и VLC — потому что только они уже лежали в rootfs, и сборщик мог вытащить PNG из пакета. Chromium, GIMP, Telegram и остальные показывали запасной значок оболочки.</p>
-<p>Теперь магазин сам скачивает иконки по сети в /usr/share/gtos/app-icons, а пока файл качается — Image может взять https напрямую. В образ больше не нужно паковать десятки PNG: место экономится, каталог выглядит живым.</p>
-<p>Заодно на безопасном столе между пунктами появилось нормальное расстояние — список больше не выглядит слипшимся.</p>
+    <p>Previously, real icons only appeared for Firefox and VLC — because only they were already in the rootfs, and the builder could pull the PNG from the package. Chromium, GIMP, Telegram, and others showed a fallback shell icon.</p>
+<p>Now the store downloads icons over the network to /usr/share/gtos/app-icons, and while the file is downloading — Image can take the https directly. There&#39;s no longer a need to pack dozens of PNGs into the image: space is saved, and the catalog looks alive.</p>
+<p>At the same time, proper spacing appeared between items on the safe desktop — the list no longer looks stuck together.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

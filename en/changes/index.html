@@ -136,116 +136,118 @@
     <article class="cl-release is-current reveal" id="v162">
       <header class="cl-release-head">
         <div>
-          <p class="cl-ver">1.6.2 · Текущий</p>
-          <h2>Центр обновлений и страница приложения</h2>
+          <p class="cl-ver">1.6.2 · Current</p>
+          <h2>Update Center and App Page</h2>
         </div>
-        <time>17 ноября 2026</time>
+        <time>17 November 2026</time>
       </header>
       <ul class="cl-items">
         
-        <li>Сайт и GitHub: превью при шаринге (Open Graph), sitemap/robots, Discussions, шаблоны issues — проще найти и обсудить GT/OS</li>
+        <li>Website and GitHub: Open Graph previews, sitemap/robots, Discussions, issue templates — easier to find and discuss GT/OS</li>
         
-        <li>Описание репозитория на английском; убран топик opensource (лицензия оболочки — all rights reserved, чтобы не вводить в заблуждение)</li>
+        <li>Repository description in English; removed &#34;opensource&#34; topic (shell license is all rights reserved, to avoid confusion)</li>
         
-        <li>Язык сайта: русский или английский рендерится на сервере (Jinja), без JS-словарей; выбор по языку браузера и кнопкам RU/EN</li>
+        <li>Website language: Russian or English rendered on the server (Jinja), no JS dictionaries; choice based on browser language and RU/EN buttons</li>
         
-        <li>Переведены страницы Блог, Сообщество, Изменения, Разработчикам, Поддержка и пункты «Ещё» (Что нового, Советы, Требования, Доступность, Конфиденциальность, О нас)</li>
+        <li>Translated pages: Blog, Community, Changes, Developers, Support, and &#34;More&#34; items (What&#39;s New, Tips, Requirements, Accessibility, Privacy, About Us)</li>
         
-        <li>Оболочка GT/OS сама выбирает русский или английский по языку системы (можно переключить)</li>
+        <li>All changelog items and blog post texts are available in English when EN is selected</li>
         
-        <li>Иконки: GT Document Viewer снова PDF‑лист (не фавикон docs.org); Maps — OpenStreetMap; VS Code — нормальный логотип; убран опасный fallback id.org</li>
+        <li>GT/OS shell automatically selects Russian or English based on system language (can be switched)</li>
         
-        <li>Пуск: меню питания (Перезагрузка / Выключить) снова нажимается — раньше всплывало поверх сетки приложений и клики проходили сквозь него</li>
+        <li>Icons: GT Document Viewer is a PDF sheet again (not docs.org favicon); Maps — OpenStreetMap; VS Code — normal logo; removed dangerous fallback id.org</li>
         
-        <li>Скачать: размер ISO от 1000 МБ и выше показывается в гигабайтах (например 1,0 ГБ вместо 1022,7 МБ)</li>
+        <li>Start: power menu (Restart / Shut down) is clickable again — previously it popped up over the app grid and clicks passed through it</li>
         
-        <li>Магазин: иконка Wine больше не падает с 404 — вместо отсутствующего png/wine.png берётся значок WineHQ; остальные неизвестные id тоже не бьют в мёртвый CDN</li>
+        <li>Download: ISO sizes from 1000 MB and up are shown in gigabytes (e.g., 1.0 GB instead of 1022.7 MB)</li>
         
-        <li>Wine: установка идёт в glibc-root на диске данных (с universe), а не в тесный live-overlay через apk — первый .exe должен дожидаться готовности среды</li>
+        <li>Store: Wine icon no longer 404s — WineHQ icon is used instead of missing png/wine.png; other unknown IDs also don&#39;t hit a dead CDN</li>
         
-        <li>Запуск .exe: отдельный gtos-wine-run — установка Wine (apk + запасной glibc), префикс, winetricks-основы, лог при ошибке и повтор через start /unix</li>
+        <li>Wine: installation goes to glibc-root on the data disk (with universe), not the cramped live-overlay via apk — the first .exe must wait for environment readiness</li>
         
-        <li>Ежедневный ПК: Экраны (xrandr), Принтеры (CUPS), VPN WireGuard, приложение «Камера», сон/гибернация со swap, LibreOffice ставится по умолчанию из магазина, Wine подтягивается при загрузке</li>
+        <li>Running .exe: separate gtos-wine-run — Wine installation (apk + fallback glibc), prefix, winetricks basics, error log, and retry via start /unix</li>
         
-        <li>Настройки больше не слетают: диск данных не переформатируется при сбое монтирования, desktop.conf пишется атомарно и подхватывает цвет/обои/закрепления после перезапуска</li>
+        <li>Daily PC: Displays (xrandr), Printers (CUPS), VPN WireGuard, Camera app, sleep/hibernation with swap, LibreOffice installed by default from the store, Wine pulled during boot</li>
         
-        <li>GT Browser: сайты вроде google.com снова открываются, а не скачиваются в «Загрузки» (ложное срабатывание на домен .com)</li>
+        <li>Settings no longer reset: data disk is not reformatted on mount failure, desktop.conf is written atomically and picks up colors/wallpapers/pins after restart</li>
         
-        <li>GT Browser: новый дизайн — вкладки сверху, умная адресная строка с замком, меню ⋮ с масштабом, всплывающие загрузки и страница «Новая вкладка» с быстрыми сайтами</li>
+        <li>GT Browser: sites like google.com open again instead of being downloaded to &#34;Downloads&#34; (false positive on .com domain)</li>
         
-        <li>Параметры → Панель задач: превью расположения над кнопками, полоска плавно переезжает при смене края</li>
+        <li>GT Browser: new design — tabs on top, smart address bar with lock, ⋮ menu with zoom, popup downloads, and New Tab page with quick links</li>
         
-        <li>GT Browser: загрузки файлов и приложений (.exe, AppImage, zip и др.) сохраняются в папку «Загрузки», с панелью прогресса</li>
+        <li>Settings → Taskbar: location preview above buttons, bar moves smoothly when changing edge</li>
         
-        <li>Firefox: папка загрузок по умолчанию — «Загрузки»; установщики и архивы сохраняются без лишних вопросов</li>
+        <li>GT Browser: file and app downloads (.exe, AppImage, zip, etc.) are saved to &#34;Downloads&#34; folder with a progress bar</li>
         
-        <li>Проводник: двойной щелчок запускает .exe и другие Windows‑программы через Wine (ставится сам при первом запуске)</li>
+        <li>Firefox: default download folder is &#34;Downloads&#34;; installers and archives are saved without extra prompts</li>
         
-        <li>Проводник: открываются AppImage, .sh, .jar, ярлыки .desktop, HTML в браузере и документы Office в LibreOffice</li>
+        <li>File Explorer: double-click launches .exe and other Windows programs via Wine (installs automatically on first launch)</li>
         
-        <li>Проводник: бинарники Linux без расширения и файлы с правами на выполнение тоже запускаются; в меню «Открыть с помощью» появились Wine и «Запустить»</li>
+        <li>File Explorer: opens AppImage, .sh, .jar, .desktop shortcuts, HTML in browser, and Office documents in LibreOffice</li>
         
-        <li>Блокнот: рабочие кнопки — заголовок, список, задача, жирный, курсив, зачёркнутый, код; отмена и повтор</li>
+        <li>File Explorer: Linux binaries without extension and files with execution permissions also launch; Wine and &#34;Run&#34; appeared in the &#34;Open with&#34; menu</li>
         
-        <li>Блокнот: поиск и замена (Ctrl+F / Ctrl+H) со счётчиком совпадений, перенос строк по желанию, Markdown‑предпросмотр рядом с текстом</li>
+        <li>Notepad: working buttons — header, list, task, bold, italic, strikethrough, code; undo and redo</li>
         
-        <li>Блокнот: «Открыть…» показывает все текстовые файлы домашней папки с фильтром, «Сохранить как» — с выбором папки и имени, недавние файлы в меню</li>
+        <li>Notepad: search and replace (Ctrl+F / Ctrl+H) with match counter, word wrap option, Markdown preview next to text</li>
         
-        <li>Блокнот: строка состояния со словами, строками, выделением и меткой «сохранено / не сохранено»</li>
+        <li>Notepad: &#34;Open...&#34; shows all text files in home folder with filter, &#34;Save As&#34; with folder and name selection, recent files in menu</li>
         
-        <li>Графика: кисть, маркер, линия, прямоугольник, эллипс и ластик, палитра из 16 цветов, ползунок толщины, заливка фигур</li>
+        <li>Notepad: status bar with word count, lines, selection, and &#34;saved / not saved&#34; label</li>
         
-        <li>Графика: отмена и повтор, цвет бумаги, открытие картинки как основы и сохранение рисунка в PNG в «Изображения»</li>
+        <li>Graphics: brush, marker, line, rectangle, ellipse, and eraser, 16-color palette, thickness slider, shape fill</li>
         
-        <li>Параметры → Bluetooth: новый экран с карточкой адаптера, анимацией поиска, значками устройств и уровнем заряда</li>
+        <li>Graphics: undo and redo, paper color, open image as base, and save drawing as PNG in &#34;Pictures&#34;</li>
         
-        <li>Bluetooth: поиск и подключение больше не замораживают интерфейс, появилась видимость для других устройств и понятный экран без адаптера</li>
+        <li>Settings → Bluetooth: new screen with adapter card, search animation, device icons, and battery level</li>
         
-        <li>Центр обновлений: крупный статус с анимированным кольцом — «всё актуально», «доступны обновления», «идёт установка»</li>
+        <li>Bluetooth: searching and connecting no longer freeze the UI, added visibility for other devices, and a clear screen when no adapter is present</li>
         
-        <li>Центр обновлений: одна главная кнопка, которая сама понимает, проверить или установить</li>
+        <li>Update Center: large status with animated ring — &#34;everything up to date&#34;, &#34;updates available&#34;, &#34;installing&#34;</li>
         
-        <li>Центр обновлений: список пакетов, ожидающих установки, и отдельная строка для новой оболочки GT/OS</li>
+        <li>Update Center: one main button that automatically decides whether to check or install</li>
         
-        <li>Центр обновлений: блок «Что нового», автопроверка, откат по снимку и история выпусков в виде ленты</li>
+        <li>Update Center: list of packages pending installation, and a separate line for the new GT/OS shell</li>
         
-        <li>Одинаковый Центр обновлений в Параметрах и в отдельном окне</li>
+        <li>Update Center: &#34;What&#39;s New&#34; block, auto-check, snapshot rollback, and release history as a timeline</li>
         
-        <li>Магазин: новая страница приложения — баннер в цвете приложения, крупная иконка, издатель и метки</li>
+        <li>Same Update Center in Settings and in a separate window</li>
         
-        <li>Магазин: полоса фактов (категория, размер, версия, способ запуска) и боковая карточка с установкой</li>
+        <li>Store: new app page — banner in app color, large icon, publisher, and tags</li>
         
-        <li>Магазин: превью «Как это выглядит», описание с «Читать полностью», возможности и «Что нового»</li>
+        <li>Store: facts bar (category, size, version, launch method) and sidebar card with installation</li>
         
-        <li>Магазин: закрепить установленное приложение на панели задач прямо со страницы</li>
+        <li>Store: &#34;How it looks&#34; preview, description with &#34;Read more&#34;, features, and &#34;What&#39;s New&#34;</li>
         
-        <li>Магазин: анимация появления страницы приложения и Центра обновлений</li>
+        <li>Store: pin installed app to taskbar directly from the page</li>
         
-        <li>Магазин: настоящие скриншоты приложений (Debian Screenshots + кэш) с просмотром на весь экран</li>
+        <li>Store: app page and Update Center appearance animations</li>
         
-        <li>Магазин: веб-приложения убраны — вместо них десктопные Discord, FreeTube, Figma, ONLYOFFICE, GitHub Desktop, ZapZap (WhatsApp); Spotify без стабильного Linux-клиента убран</li>
+        <li>Store: real app screenshots (Debian Screenshots + cache) with full-screen view</li>
         
-        <li>Панель задач: превью окон при наведении — больше не чёрная заглушка, а мини-интерфейс приложения с анимацией</li>
+        <li>Store: web apps removed — replaced by desktop Discord, FreeTube, Figma, ONLYOFFICE, GitHub Desktop, ZapZap (WhatsApp); Spotify removed due to lack of stable Linux client</li>
         
-        <li>Вход: после сплэша больше не мелькает рабочий стол перед экраном блокировки</li>
+        <li>Taskbar: window previews on hover — no longer a black placeholder, but a mini app interface with animation</li>
         
-        <li>Параметры → Учётные записи: обновлённое редактирование профиля — hero, имя, аватар и пароль</li>
+        <li>Login: desktop no longer flickers before the lock screen after the splash</li>
         
-        <li>Магазин: у приложений несколько реальных скриншотов (Debian Screenshots JSON), а не один кадр</li>
+        <li>Settings → Accounts: updated profile editing — hero, name, avatar, and password</li>
         
-        <li>Магазин: исправлена установка 7-Zip и Windows-приложений (Notepad++ и др.) — битые ссылки, Wine, распаковка .apk</li>
+        <li>Store: apps have multiple real screenshots (Debian Screenshots JSON) instead of one frame</li>
         
-        <li>GT Browser: настоящий движок Chromium (Qt WebEngine) — сайты с JavaScript и современной вёрсткой, видео, вход в аккаунты</li>
+        <li>Store: fixed 7-Zip and Windows app installation (Notepad++, etc.) — broken links, Wine, .apk unpacking</li>
         
-        <li>GT Browser: вкладки со своими страницами и значками сайтов, cookies и кэш сохраняются между перезагрузками</li>
+        <li>GT Browser: real Chromium engine (Qt WebEngine) — sites with JavaScript and modern layout, video, account login</li>
         
-        <li>GT Browser: в адресную строку можно писать запрос — откроется поиск; загрузки попадают в папку «Загрузки»</li>
+        <li>GT Browser: tabs with their own pages and site icons, cookies and cache persist between reboots</li>
         
-        <li>Панель задач: превью окна появляется через секунду после наведения и с мягкой анимацией</li>
+        <li>GT Browser: search queries can be entered in the address bar; downloads go to &#34;Downloads&#34; folder</li>
         
-        <li>Панель задач: в настройках расположения — живое превью; исправлен глюк при переключении «Внизу» → «Вверху»</li>
+        <li>Taskbar: window preview appears a second after hovering with a soft animation</li>
         
-        <li>Магазин: во время подготовки/установки пакета больше не орёт «зависло» тысячами секунд</li>
+        <li>Taskbar: live preview in location settings; fixed glitch when switching &#34;Bottom&#34; → &#34;Top&#34;</li>
+        
+        <li>Store: no longer screams &#34;frozen&#34; with thousands of seconds during package preparation/installation</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download">Download 1.6.2 →</a></p>
@@ -264,60 +266,60 @@
     <details class="cl-release reveal" id="v161">
       <summary>
         <span class="cl-ver">1.6.1</span>
-        <span class="cl-sum-title">Персонализация панели задач</span>
-        <time>16 ноября 2026</time>
+        <span class="cl-sum-title">Taskbar Personalization</span>
+        <time>16 November 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Магазин: иконки приложений подтягиваются из интернета в кэш (не только у предустановленных Firefox/VLC)</li>
+        <li>Store: app icons are fetched from the internet into cache (not just for pre-installed Firefox/VLC)</li>
         
-        <li>Безопасный стол: больше воздуха между пунктами меню</li>
+        <li>Secure Desktop: more spacing between menu items</li>
         
-        <li>Магазин: обложка больше не прибита к верху — прокручивается вместе с каталогом, сменяет подборку каждые 8 секунд</li>
+        <li>Store: cover is no longer pinned to the top — it scrolls with the catalog, changes selection every 8 seconds</li>
         
-        <li>Магазин: загрузка больше не зависает на 2% — прогресс идёт плавно и только вперёд</li>
+        <li>Store: download no longer hangs at 2% — progress moves smoothly and only forward</li>
         
-        <li>Магазин: новая страница приложения — особенности, похожие приложения и кнопка «Удалить»</li>
+        <li>Store: new app page — features, similar apps, and &#34;Uninstall&#34; button</li>
         
-        <li>Панель задач: стиль «Плашка» или «Линия» во всю ширину экрана</li>
+        <li>Taskbar: &#34;Dock&#34; or full-width &#34;Line&#34; style</li>
         
-        <li>Пуск открывается слева, если значки на панели выровнены по левому краю</li>
+        <li>Start menu opens on the left if taskbar icons are left-aligned</li>
         
-        <li>Раскладка: обновлённое меню языка и быстрое переключение Ctrl+Пробел / Win+Пробел с подсказкой на экране</li>
+        <li>Layout: updated language menu and quick switching with Ctrl+Space / Win+Space with on-screen hint</li>
         
-        <li>Цветные эмодзи во всех приложениях (шрифт Noto Color Emoji)</li>
+        <li>Color emojis in all apps (Noto Color Emoji font)</li>
         
-        <li>Безопасный стол: компактные пункты и минималистичные значки сети, спец. возможностей и питания</li>
+        <li>Secure Desktop: compact items and minimalist icons for network, accessibility, and power</li>
         
-        <li>Персонализация: большая кнопка «Панель задач» с отдельной страницей настроек</li>
+        <li>Personalization: large &#34;Taskbar&#34; button with a separate settings page</li>
         
-        <li>Панель: положение, выравнивание, размер, автоскрытие, элементы (задачи, виджеты, возобновить)</li>
+        <li>Taskbar: position, alignment, size, auto-hide, elements (tasks, widgets, resume)</li>
         
-        <li>Панель: объединение кнопок, уменьшенные значки, бейджи, мигание, угол «показать стол»</li>
+        <li>Taskbar: combine buttons, small icons, badges, flashing, &#34;show desktop&#34; corner</li>
         
-        <li>Настройки панели сохраняются в профиле рабочего стола</li>
+        <li>Taskbar settings are saved in the desktop profile</li>
         
-        <li>Сеть и Интернет: значок Wi‑Fi (DeskIconArt network), не глобус</li>
+        <li>Network and Internet: Wi-Fi icon (DeskIconArt network), not a globe</li>
         
-        <li>Панель задач: настоящие выпадающие списки в персонализации</li>
+        <li>Taskbar: real dropdown lists in personalization</li>
         
-        <li>Панель задач: исправлено раздувание при переключении «Слева» ↔ «По центру»</li>
+        <li>Taskbar: fixed bloating when switching &#34;Left&#34; ↔ &#34;Center&#34;</li>
         
-        <li>Панель задач: опция «Показывать метки окон»</li>
+        <li>Taskbar: &#34;Show window labels&#34; option</li>
         
-        <li>Панель задач: метки только у открытых приложений, не у пустых закрепов</li>
+        <li>Taskbar: labels only for open apps, not for empty pins</li>
         
-        <li>Панель задач: плавное появление меток окон</li>
+        <li>Taskbar: smooth appearance of window labels</li>
         
-        <li>Панель задач: «Элементы» — только приложения; настройки поведения — отдельно</li>
+        <li>Taskbar: &#34;Elements&#34; — apps only; behavior settings — separate</li>
         
-        <li>Диспетчер задач: контекстное меню по ПКМ — завершить, дерево, сведения</li>
+        <li>Task Manager: context menu on right-click — end task, process tree, details</li>
         
-        <li>Безопасный стол (Ctrl+Alt+Delete): чёрный CAD-экран, смена пароля, питание и пункты GT/OS</li>
+        <li>Secure Desktop (Ctrl+Alt+Delete): black CAD screen, change password, power, and GT/OS items</li>
         
-        <li>QEMU: VirGL (GPU/OpenGL) по умолчанию; откат — run.py --no-gl; WHPX — --whpx</li>
+        <li>QEMU: VirGL (GPU/OpenGL) by default; rollback — run.py --no-gl; WHPX — --whpx</li>
         
-        <li>Магазин: обновлённая страница приложения; VLC — настоящий VideoLAN, не заглушка GT</li>
+        <li>Store: updated app page; VLC — real VideoLAN, not GT placeholder</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -329,124 +331,124 @@
     <details class="cl-release reveal" id="v16">
       <summary>
         <span class="cl-ver">1.6</span>
-        <span class="cl-sum-title">UEFI, HiDPI и основа «настоящей» ОС</span>
-        <time>16 ноября 2026</time>
+        <span class="cl-sum-title">UEFI, HiDPI, and the Foundation of a &#34;Real&#34; OS</span>
+        <time>16 November 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Магазин: индикатор загрузки — МБ, скорость, остаток и предупреждение о зависании</li>
+        <li>Store: download indicator — MB, speed, remaining time, and freeze warning</li>
         
-        <li>Магазин: больше не залипает на 8% на этапе подготовки/apk</li>
+        <li>Store: no longer sticks at 8% during preparation/apk stage</li>
         
-        <li>Cursor: авто-repair битого V8 snapshot и флаги Electron/X11 при запуске</li>
+        <li>Cursor: auto-repair of broken V8 snapshot and Electron/X11 flags on launch</li>
         
-        <li>Firefox: нормальное закрытие с панели; быстрее завершает сеанс</li>
+        <li>Firefox: normal closing from the taskbar; ends session faster</li>
         
-        <li>Сайт: в hero — реальный скрин рабочего стола GT/OS</li>
+        <li>Website: real GT/OS desktop screenshot in the hero section</li>
         
-        <li>Установщик: размер установки и требуемое место считаются по образу, не заглушка</li>
+        <li>Installer: installation size and required space are calculated from the image, not a placeholder</li>
         
-        <li>Установщик: дискеты/loop/ram больше не предлагаются как целевой диск</li>
+        <li>Installer: floppy/loop/ram are no longer offered as target disks</li>
         
-        <li>Панель задач: предпросмотр окон при наведении — переключение и закрытие</li>
+        <li>Taskbar: window previews on hover — switching and closing</li>
         
-        <li>Панель задач: перетаскивание значков для закрепления и смены порядка</li>
+        <li>Taskbar: drag-and-drop icons to pin and change order</li>
         
-        <li>Лицензия: GT/OS — дистрибутив Linux, оболочка написана с нуля</li>
+        <li>License: GT/OS is a Linux distribution, shell written from scratch</li>
         
-        <li>Установщик: первый экран — промо с Землёй, слоганом и «Начать установку»</li>
+        <li>Installer: first screen — promo with Earth, slogan, and &#34;Start Installation&#34;</li>
         
-        <li>Свои обои welcome-экрана установщика (орбита, бирюзовый рассвет)</li>
+        <li>Custom wallpaper for installer welcome screen (orbit, turquoise dawn)</li>
         
-        <li>Welcome установщика без зелёной подложки и зелёного тона поверх обоев</li>
+        <li>Installer welcome without green background and green tone over wallpaper</li>
         
-        <li>Установщик: анимация welcome→язык; экран выбора языка с флагами и горными обоями</li>
+        <li>Installer: welcome→language animation; language selection screen with flags and mountain wallpaper</li>
         
-        <li>Промо GT/OS 1.6: орбитальный кадр вместо однотипного леса</li>
+        <li>GT/OS 1.6 Promo: orbital shot instead of the same old forest</li>
         
-        <li>Установщик: лицензия и выбор диска в цветах GT/OS; пропуск диска для QEMU</li>
+        <li>Installer: license and disk selection in GT/OS colors; skip disk for QEMU</li>
         
-        <li>Установщик целиком по макету: welcome → язык → лицензия → диск → параметры → прогресс</li>
+        <li>Installer entirely per design: welcome → language → license → disk → parameters → progress</li>
         
-        <li>Лицензия установщика: полноценный EULA и исправленный скроллбар</li>
+        <li>Installer license: full EULA and fixed scrollbar</li>
         
-        <li>Своя иконка встроенного браузера GT (окно + компас), глобус оставлен для сети</li>
+        <li>Custom icon for built-in GT browser (window + compass), globe kept for network</li>
         
-        <li>Терминал: снова полный neofetch-баннер и приглашение сразу под выводом</li>
+        <li>Terminal: full neofetch banner again and prompt right below output</li>
         
-        <li>Cursor из Магазина: GUI-библиотеки в glibc-слое и запуск с --no-sandbox</li>
+        <li>Cursor from Store: GUI libraries in glibc layer and launch with --no-sandbox</li>
         
-        <li>glibc для Cursor: готовый root в образе (без dpkg в госте), setup за секунды</li>
+        <li>glibc for Cursor: ready root in image (no dpkg in guest), setup in seconds</li>
         
-        <li>Центр уведомлений хранит историю на диске — тосты больше не стирают ленту</li>
+        <li>Notification Center stores history on disk — toasts no longer erase the timeline</li>
         
-        <li>Центр уведомлений снова показывает карточки (раньше лента рисовалась пустой); случайный клик больше не удаляет уведомление</li>
+        <li>Notification Center shows cards again (previously the timeline was drawn empty); accidental click no longer removes notification</li>
         
-        <li>Cursor: glibc-слой пересобран с симлинками библиотек и правами — Electron находит libX11/ld-linux; добавлены libsecret, libxkbfile, libxss</li>
+        <li>Cursor: glibc layer rebuilt with library symlinks and permissions — Electron finds libX11/ld-linux; added libsecret, libxkbfile, libxss</li>
         
-        <li>Cursor «нет AppRun»: установщик брал ложный squashfs-маркер внутри ELF — теперь выбирает настоящий образ; битая установка чинится из кэша при запуске</li>
+        <li>Cursor &#34;no AppRun&#34;: installer took false squashfs marker inside ELF — now selects real image; broken installation repaired from cache on launch</li>
         
-        <li>Смена пользователя: больше не «Пользователь не найден» для учёток из /home; на экране блокировки слева внизу — выбор пользователя с плавной сменой</li>
+        <li>User switching: no longer &#34;User not found&#34; for accounts from /home; user selection with smooth transition on the bottom left of the lock screen</li>
         
-        <li>Параметры: пункт «О системе» больше не вылезает за рамку (прокрутка меню); карточки «О системе» в сетке 2×2</li>
+        <li>Settings: &#34;About&#34; item no longer overflows (menu scroll); &#34;About&#34; cards in 2×2 grid</li>
         
-        <li>Cursor: Permission denied на squashfs-root — права a+rX и авто-ремонт; тосты не раздуваются длинным логом</li>
+        <li>Cursor: Permission denied on squashfs-root — a+rX permissions and auto-repair; toasts don&#39;t bloat with long logs</li>
         
-        <li>Cursor: «Error mapping V8 startup snapshot» под proot — Electron через glibc ld.so без proot (mmap V8 на нативной ФС)</li>
+        <li>Cursor: &#34;Error mapping V8 startup snapshot&#34; under proot — Electron via glibc ld.so without proot (mmap V8 on native FS)</li>
         
-        <li>Сайт: блок приложений — PNG, отрендеренные из геометрии DeskIconArt (не рисованные «похожие» SVG)</li>
+        <li>Website: app block — PNGs rendered from DeskIconArt geometry (not hand-drawn &#34;similar&#34; SVGs)</li>
         
-        <li>Магазин: чистый каталог без адресов и техмусора; кнопки «Установить» справа на карточках</li>
+        <li>Store: clean catalog without addresses and technical junk; &#34;Install&#34; buttons on the right of cards</li>
         
-        <li>Магазин: VS Code ставится как AppImage (больше не ломается на пустом Alpine code-oss); apk — с запасной загрузкой .apk</li>
+        <li>Store: VS Code installed as AppImage (no longer breaks on empty Alpine code-oss); apk — with fallback .apk download</li>
         
-        <li>Иконка GT/OS — клевер с промо 1.6 без круга, крупнее на сайте и в оболочке</li>
+        <li>GT/OS icon — clover from 1.6 promo without circle, larger on website and in shell</li>
         
-        <li>Центр обновлений: вкладка больше не зависает (лёгкий открытие, timeout на apk)</li>
+        <li>Update Center: tab no longer hangs (lightweight opening, timeout on apk)</li>
         
-        <li>Сайт: мобильное меню — боковая панель с крупными ссылками и CTA внизу</li>
+        <li>Website: mobile menu — sidebar with large links and CTA at the bottom</li>
         
-        <li>Магазин: новая вёрстка — шапка, крупная подборка, плитки приложений</li>
+        <li>Store: new layout — header, large selection, app tiles</li>
         
-        <li>Магазин: установка Alpine (GIMP и др.) больше не обрывается таймером через 12 с</li>
+        <li>Store: Alpine installation (GIMP, etc.) no longer interrupted by timer after 12s</li>
         
-        <li>Центр обновлений: новая лёгкая вёрстка; открытие больше не зависает (без авто-apk и тяжёлых иконок)</li>
+        <li>Update Center: new lightweight layout; opening no longer hangs (no auto-apk and heavy icons)</li>
         
-        <li>Оболочка: исправлена синтаксическая ошибка QML (чёрный экран / цикл перезапуска)</li>
+        <li>Shell: fixed QML syntax error (black screen / restart loop)</li>
         
-        <li>Магазин: кнопка «Обновить» больше не выезжает за край шапки</li>
+        <li>Store: &#34;Update&#34; button no longer overflows header edge</li>
         
-        <li>Сайт: клевер на favicon крупнее — почти на всю иконку</li>
+        <li>Website: clover on favicon larger — almost full icon size</li>
         
-        <li>Официальный сайт опубликован: https://vi1wer.github.io/gtos/</li>
+        <li>Official website published: https://vi1wer.github.io/gtos/</li>
         
-        <li>Сайт: favicon.ico в корне Pages + PNG — вкладка снова с клевером</li>
+        <li>Website: favicon.ico in Pages root + PNG — tab with clover again</li>
         
-        <li>ISO грузится в BIOS и UEFI; рядом с образом — файл .sha256</li>
+        <li>ISO boots in BIOS and UEFI; .sha256 file next to the image</li>
         
-        <li>Масштаб интерфейса 100/125/150/200% (HiDPI) в Параметрах</li>
+        <li>Interface scale 100/125/150/200% (HiDPI) in Settings</li>
         
-        <li>Первый запуск: 4 шага — учётка, язык, сеть, бэкапы/советы</li>
+        <li>First run: 4 steps — account, language, network, backups/tips</li>
         
-        <li>Центр обновлений: проверить → установить → установить и перезагрузить</li>
+        <li>Update Center: check → install → install and restart</li>
         
-        <li>Сон: после пробуждения сеть и звук поднимаются снова</li>
+        <li>Sleep: network and sound resume after waking up</li>
         
-        <li>Звук по умолчанию включён при старте сеанса</li>
+        <li>Sound enabled by default at session start</li>
         
-        <li>Safe Mode и Ctrl+Alt+Delete сохранены из 1.5.6</li>
+        <li>Safe Mode and Ctrl+Alt+Delete preserved from 1.5.6</li>
         
-        <li>Экран блокировки больше не подвисает при нажатии сразу после загрузки</li>
+        <li>Lock screen no longer hangs when clicked immediately after boot</li>
         
-        <li>Сплэш: тяжёлая подготовка на месте, полоска крутится без зависаний</li>
+        <li>Splash: heavy preparation in place, progress bar spins without hanging</li>
         
-        <li>«Установка», мышь и HID — иконки без цветных квадратов-подложек</li>
+        <li>&#34;Installation&#34;, mouse, and HID — icons without colored square backgrounds</li>
         
-        <li>Контрольный центр: отдельные значки для клавиатуры, мыши и устройств HID</li>
+        <li>Control Center: separate icons for keyboard, mouse, and HID devices</li>
         
-        <li>Контрольный центр → Бэкапы: статус, расписание и список копий; шрифт Montserrat на кнопках</li>
+        <li>Control Center → Backups: status, schedule, and list of copies; Montserrat font on buttons</li>
         
-        <li>В Магазине: Cursor (Linux AppImage) с нормальным прогрессом загрузки</li>
+        <li>In Store: Cursor (Linux AppImage) with normal download progress</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -458,30 +460,30 @@
     <details class="cl-release reveal" id="v156">
       <summary>
         <span class="cl-ver">1.5.6</span>
-        <span class="cl-sum-title">Безопасный стол и повседневные операции</span>
-        <time>3 ноября 2026</time>
+        <span class="cl-sum-title">Secure Desktop and Daily Operations</span>
+        <time>3 November 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Ctrl+Alt+Delete: полноэкранный безопасный стол поверх всех окон (также Ctrl+Alt+End / Backspace в QEMU)</li>
+        <li>Ctrl+Alt+Delete: full-screen secure desktop over all windows (also Ctrl+Alt+End / Backspace in QEMU)</li>
         
-        <li>Блокировка, смена пользователя, выход, диспетчер задач, перезагрузка и выключение из безопасного стола</li>
+        <li>Lock, switch user, sign out, task manager, restart, and shut down from the secure desktop</li>
         
-        <li>Индикатор незавершённых загрузок и операций в панели задач с прогрессом</li>
+        <li>Indicator of unfinished downloads and operations in the taskbar with progress</li>
         
-        <li>Резервное копирование по расписанию: ежедневно или еженедельно</li>
+        <li>Scheduled backup: daily or weekly</li>
         
-        <li>Экономия заряда и тихие часы в быстрых настройках</li>
+        <li>Battery saver and quiet hours in quick settings</li>
         
-        <li>Автоблокировка при бездействии (5 / 15 / 30 мин)</li>
+        <li>Auto-lock on inactivity (5 / 15 / 30 min)</li>
         
-        <li>Очистка диска: временные файлы и корзина одной кнопкой</li>
+        <li>Disk cleanup: temporary files and recycle bin with one button</li>
         
-        <li>Быстрая заметка по Meta+N — сохраняется в Документы</li>
+        <li>Quick note via Meta+N — saved to Documents</li>
         
-        <li>Безопасный режим загрузки: пункт Safe Mode в ISO/GRUB, python run.py --safe, перезагрузка из Ctrl+Alt+Delete</li>
+        <li>Secure boot mode: Safe Mode entry in ISO/GRUB, python run.py --safe, restart from Ctrl+Alt+Delete</li>
         
-        <li>Продукт опубликован от Glukhov Mikhail (вместо Glukhov Technologies)</li>
+        <li>Product published by Glukhov Mikhail (instead of Glukhov Technologies)</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -493,74 +495,74 @@
     <details class="cl-release reveal" id="v154">
       <summary>
         <span class="cl-ver">1.5.4</span>
-        <span class="cl-sum-title">Галерея и Погода</span>
-        <time>31 октября 2026</time>
+        <span class="cl-sum-title">Gallery and Weather</span>
+        <time>31 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Галерея: библиотека изображений, альбомы и избранное, полноэкранный просмотр и слайд-шоу</li>
+        <li>Gallery: image library, albums and favorites, full-screen view and slideshow</li>
         
-        <li>Галерея: сведения о файле, поворот и отражение; без зелёного затемнения при открытии снимка</li>
+        <li>Gallery: file details, rotate and flip; no green darkening when opening a shot</li>
         
-        <li>Контекстное меню Проводника: открытие в Галерее</li>
+        <li>File Explorer context menu: open in Gallery</li>
         
-        <li>Погода: текущая погода, почасовой прогноз на 24 часа и прогноз на 7 дней (Open-Meteo)</li>
+        <li>Weather: current weather, 24-hour hourly forecast, and 7-day forecast (Open-Meteo)</li>
         
-        <li>Погода: яркий интерфейс по коду погоды, прокрутка без выхода за рамки окна</li>
+        <li>Weather: vibrant interface based on weather code, scrolling within window bounds</li>
         
-        <li>Шторка уведомлений: красочный виджет погоды (без «битых» эмодзи) с переходом в Погоду</li>
+        <li>Notification shade: colorful weather widget (no broken emojis) with transition to Weather</li>
         
-        <li>Приложения переименованы: Галерея, Погода, Медиаплеер</li>
+        <li>Apps renamed: Gallery, Weather, Media Player</li>
         
-        <li>Английская раскладка в QEMU: XKB us + корректный маппинг клавиш</li>
+        <li>English layout in QEMU: XKB us + correct key mapping</li>
         
-        <li>Новые иконки DeskIconArt для Галереи и Погоды</li>
+        <li>New DeskIconArt icons for Gallery and Weather</li>
         
-        <li>Контрольный центр: двойной клик по устройству открывает окно «Свойства»</li>
+        <li>Control Center: double-click on a device opens &#34;Properties&#34; window</li>
         
-        <li>GT Document Viewer: просмотр PDF (рендер страниц через poppler)</li>
+        <li>GT Document Viewer: PDF viewing (page rendering via poppler)</li>
         
-        <li>«Открыть с помощью»: выбор любой программы из списка приложений</li>
+        <li>&#34;Open with&#34;: select any program from the app list</li>
         
-        <li>Неизвестный тип файла — белый листок; при открытии предлагается выбрать программу</li>
+        <li>Unknown file type — white sheet; suggests selecting a program when opened</li>
         
-        <li>Больше иконок DeskIconArt: PDF, USB, ZIP, шрифт, сеть, Bluetooth, питание и др.</li>
+        <li>More DeskIconArt icons: PDF, USB, ZIP, font, network, Bluetooth, power, etc.</li>
         
-        <li>Wi‑Fi: сети сохраняются и поднимаются после перезагрузки</li>
+        <li>Wi-Fi: networks are saved and resume after restart</li>
         
-        <li>poppler-utils, xclip, dbus/dunst и CUPS в образе</li>
+        <li>poppler-utils, xclip, dbus/dunst, and CUPS in the image</li>
         
-        <li>Общий буфер обмена с X11-приложениями (Firefox и др.)</li>
+        <li>Shared clipboard with X11 applications (Firefox, etc.)</li>
         
-        <li>Уведомления внешних приложений через dunst → шторка GT/OS</li>
+        <li>External app notifications via dunst → GT/OS notification shade</li>
         
-        <li>Ассоциации файлов «всегда открывать с…» сохраняются</li>
+        <li>&#34;Always open with...&#34; file associations are saved</li>
         
-        <li>Оболочка автоматически перезапускается при падении</li>
+        <li>Shell automatically restarts on crash</li>
         
-        <li>Печать через CUPS (lp); Magazin не считает пустой код apk успехом</li>
+        <li>Printing via CUPS (lp); Store doesn&#39;t count empty apk code as success</li>
         
-        <li>Обновление оболочки по сети (URL канала) + ISO/USB</li>
+        <li>Shell update over the network (channel URL) + ISO/USB</li>
         
-        <li>Несколько учётных записей: создание и переключение сеанса</li>
+        <li>Multiple user accounts: creation and session switching</li>
         
-        <li>Корзина: перетаскивание файлов и папок со стола и из Проводника</li>
+        <li>Recycle Bin: drag-and-drop files and folders from desktop and File Explorer</li>
         
-        <li>Корзина: контекстное меню (открыть, очистить, закрепить, свойства)</li>
+        <li>Recycle Bin: context menu (open, empty, pin, properties)</li>
         
-        <li>Галерея: аккуратный сайдбар альбомов и сетка снимков</li>
+        <li>Gallery: neat album sidebar and photo grid</li>
         
-        <li>Просмотр фото: панель как в Windows Photos, векторные иконки, зум и сведения</li>
+        <li>Photo viewer: panel like in Windows Photos, vector icons, zoom, and info</li>
         
-        <li>Галерея: масштаб фото колёсиком мыши</li>
+        <li>Gallery: photo zoom with mouse wheel</li>
         
-        <li>Галерея: увеличенное фото не выходит за рамки окна, можно двигать мышью</li>
+        <li>Gallery: zoomed photo stays within window bounds, can be moved with mouse</li>
         
-        <li>Магазин: установка не только Alpine — Linux (AppImage/deb) и Windows (Wine)</li>
+        <li>Store: installation of not just Alpine — Linux (AppImage/deb) and Windows (Wine)</li>
         
-        <li>Магазин: фильтр платформ Alpine / Linux / Windows / Веб</li>
+        <li>Store: platform filter Alpine / Linux / Windows / Web</li>
         
-        <li>Быстрые настройки: новый вид с иконками, громкостью и яркостью</li>
+        <li>Quick settings: new look with icons, volume, and brightness</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -573,41 +575,41 @@
       <summary>
         <span class="cl-ver">1.5.3</span>
         <span class="cl-sum-title">Media, Bluetooth, Backups, UEFI</span>
-        <time>31 октября 2026</time>
+        <time>31 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>GT Media Player: Play/Pause, Stop, перемотка, громкость, название и длительность; открытие медиа из Проводника</li>
+        <li>GT Media Player: Play/Pause, Stop, seek, volume, title, and duration; open media from File Explorer</li>
         
-        <li>Параметры → Bluetooth: реальное обнаружение через bluetoothctl, сопряжение, подключение/отключение и ошибки</li>
+        <li>Settings → Bluetooth: real discovery via bluetoothctl, pairing, connect/disconnect, and errors</li>
         
-        <li>Контрольный центр → Бэкапы: создание и восстановление копий Документов, Загрузок и рабочего стола</li>
+        <li>Control Center → Backups: creating and restoring copies of Documents, Downloads, and desktop</li>
         
-        <li>Рамки внешних окон (Firefox и др.) совпадают с заголовком QML‑окон: #2d2d2d, красный крестик, без Linux Clearlooks</li>
+        <li>External window frames (Firefox, etc.) match QML window headers: #2d2d2d, red cross, no Linux Clearlooks</li>
         
-        <li>Firefox: исправлен ложный «уже запущен»; QEMU 14 ГБ ОЗУ и увеличенные кэши браузера</li>
+        <li>Firefox: fixed false &#34;already running&#34;; QEMU 14 GB RAM and increased browser caches</li>
         
-        <li>Экран блокировки: анимации часов/логина/аватара на месте; обои JPEG не анимируются (это и давало зависание на TCG)</li>
+        <li>Lock screen: clock/login/avatar animations in place; JPEG wallpapers are not animated (this caused hangs on TCG)</li>
         
-        <li>Поиск в Пуске снова простой фильтр списка приложений, как раньше</li>
+        <li>Search in Start is a simple app list filter again, as before</li>
         
-        <li>Установщик: GPT + UEFI (и hybrid BIOS), автоопределение прошивки; режим Авто / UEFI / BIOS / Оба</li>
+        <li>Installer: GPT + UEFI (and hybrid BIOS), auto-detection of firmware; Auto / UEFI / BIOS / Both mode</li>
         
-        <li>Снимок экрана (PrtSc / Win+Shift+S) сохраняет настоящий PNG в «Изображения»</li>
+        <li>Screenshot (PrtSc / Win+Shift+S) saves real PNG to &#34;Pictures&#34;</li>
         
-        <li>Системная громкость в трее и Параметрах управляет ALSA (amixer Master/PCM)</li>
+        <li>System volume in tray and Settings controls ALSA (amixer Master/PCM)</li>
         
-        <li>Update Engine обновляет не только apk, но и оболочку/initrd с ISO или USB (gtos-shell-update)</li>
+        <li>Update Engine updates not only apk, but also shell/initrd from ISO or USB (gtos-shell-update)</li>
         
-        <li>Пароль сессии хранится как SHA‑256 с солью, не открытым текстом в desktop.conf</li>
+        <li>Session password stored as salted SHA-256, not plain text in desktop.conf</li>
         
-        <li>Сон: крышка ноутбука и кнопка «Усыпить сейчас» пишут mem/freeze в /sys/power/state</li>
+        <li>Sleep: laptop lid and &#34;Sleep now&#34; button write mem/freeze to /sys/power/state</li>
         
-        <li>Диагностика: проверка Wi‑Fi, звука, GPU, Bluetooth и USB‑носителя (отчёт в Документах)</li>
+        <li>Diagnostics: check Wi-Fi, sound, GPU, Bluetooth, and USB drive (report in Documents)</li>
         
-        <li>Сайт: переработаны «Что нового», «Продукт», поддержка/FAQ и служебные страницы под 1.5.3</li>
+        <li>Website: redesigned &#34;What&#39;s New&#34;, &#34;Product&#34;, support/FAQ, and service pages for 1.5.3</li>
         
-        <li>Выпуск 1.5.2 перенесён в архив загрузок</li>
+        <li>Release 1.5.2 moved to download archive</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -620,73 +622,73 @@
       <summary>
         <span class="cl-ver">1.5.2</span>
         <span class="cl-sum-title">Power, Network, Apps, Fluent tools</span>
-        <time>31 октября 2026</time>
+        <time>31 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>GT Power Manager: производительность, баланс, энергосбережение, крышка ноутбука и статистика батареи</li>
+        <li>GT Power Manager: performance, balance, power saving, laptop lid, and battery stats</li>
         
-        <li>Параметры → Система: быстрый вход в Power Manager и настройку крышки</li>
+        <li>Settings → System: quick access to Power Manager and lid settings</li>
         
-        <li>Параметры → Сеть: Wi‑Fi и Ethernet, сохранённые подключения, IP/DNS, трафик и диагностика</li>
+        <li>Settings → Network: Wi-Fi and Ethernet, saved connections, IP/DNS, traffic, and diagnostics</li>
         
-        <li>GT Archive Manager: ZIP, TAR, GZIP и 7Z — создать и распаковать</li>
+        <li>GT Archive Manager: ZIP, TAR, GZIP, and 7Z — create and extract</li>
         
-        <li>Проводник: «Сжать в архив» и «Распаковать» в контекстном меню</li>
+        <li>File Explorer: &#34;Compress to archive&#34; and &#34;Extract&#34; in context menu</li>
         
-        <li>GT Font Manager: превью .ttf/.otf при открытии шрифта и установка в систему</li>
+        <li>GT Font Manager: .ttf/.otf preview when opening a font and installation to the system</li>
         
-        <li>Исправлена ошибка загрузки интерфейса после обновления раздела «Сеть» (система снова стартует)</li>
+        <li>Fixed interface loading error after updating the &#34;Network&#34; section (system starts again)</li>
         
-        <li>GT Power Manager встроен в Параметры → Питание: режимы, крышка и батарея без отдельного окна</li>
+        <li>GT Power Manager built into Settings → Power: modes, lid, and battery without a separate window</li>
         
-        <li>GT Recovery перенесён в Контрольный центр; Power Manager и Recovery убраны из списка приложений Пуска</li>
+        <li>GT Recovery moved to Control Center; Power Manager and Recovery removed from Start app list</li>
         
-        <li>Центр уведомлений: убрана зелёная полоса поверх скругления; тосты и карточки обновлены</li>
+        <li>Notification Center: removed green bar over rounding; toasts and cards updated</li>
         
-        <li>Контекстное меню «Свойства»: окно как в проводнике — тип, размер, даты, атрибуты, ОКки</li>
+        <li>&#34;Properties&#34; context menu: window like in file explorer — type, size, dates, attributes, OK buttons</li>
         
-        <li>Firefox: стабильный запуск без dbus-run-session, software GL и ожидание на медленном TCG</li>
+        <li>Firefox: stable launch without dbus-run-session, software GL, and wait on slow TCG</li>
         
-        <li>Оболочка больше не полноэкранный слой поверх окон: Firefox и другие программы видны поверх рабочего стола</li>
+        <li>Shell is no longer a full-screen layer over windows: Firefox and other programs are visible over the desktop</li>
         
-        <li>Сторонние приложения показывают свою иконку из пакета, а не общую иконку GT/OS</li>
+        <li>Third-party apps show their icon from the package, not a generic GT/OS icon</li>
         
-        <li>Параметры → Приложения: поиск и фильтр «Приложения GT» / «Сторонние»</li>
+        <li>Settings → Apps: search and filter &#34;GT Apps&#34; / &#34;Third-party&#34;</li>
         
-        <li>Калькулятор: оператор больше не обнуляет дисплей; строка выражения и клавиатура</li>
+        <li>Calculator: operator no longer clears display; expression string and keyboard</li>
         
-        <li>Календарь: сетка дней, выбор даты и заметка дня с сохранением</li>
+        <li>Calendar: day grid, date selection, and day note with saving</li>
         
-        <li>Почта: папки, список черновиков из Документов и редактор в три колонки</li>
+        <li>Mail: folders, drafts list from Documents, and three-column editor</li>
         
-        <li>Магазин: поиск, категории-чипы, сетка карточек и страница приложения без «кислотного» кабинета</li>
+        <li>Store: search, category chips, card grid, and app page without &#34;acidic&#34; cabinet</li>
         
-        <li>Сайт: на главной снова коробка ISO с USB‑ключом вместо promo‑обложки</li>
+        <li>Website: ISO box with USB key back on the home page instead of promo cover</li>
         
-        <li>Сайт: футер на всю ширину экрана</li>
+        <li>Website: full-width footer</li>
         
-        <li>Сайт: страницы «Что нового», «Советы», «Требования», «Конфиденциальность» и «Доступность»</li>
+        <li>Website: &#34;What&#39;s New&#34;, &#34;Tips&#34;, &#34;Requirements&#34;, &#34;Privacy&#34;, and &#34;Accessibility&#34; pages</li>
         
-        <li>Док: кнопка «Свернуть все окна» с SVG‑иконкой (Win+D)</li>
+        <li>Dock: &#34;Minimize all windows&#34; button with SVG icon (Win+D)</li>
         
-        <li>Рабочие пространства: новая сетка превью, переименование и удаление столов</li>
+        <li>Workspaces: new preview grid, renaming, and deleting desktops</li>
         
-        <li>Рабочие пространства реально разделяют окна между столами; активное окно можно перенести</li>
+        <li>Workspaces actually separate windows between desktops; active window can be moved</li>
         
-        <li>Иконки рабочего стола свои у каждого пространства: на «Разработка» и других нет ярлыков основного стола</li>
+        <li>Desktop icons are unique to each workspace: &#34;Development&#34; and others don&#39;t have shortcuts from the main desktop</li>
         
-        <li>Магазин: сторонние программы снова открываются — если файлы пакета пропали после перезагрузки, они тихо догружаются из кэша и запускаются сами</li>
+        <li>Store: third-party programs open again — if package files are missing after reboot, they are silently re-downloaded from cache and launch automatically</li>
         
-        <li>Firefox и другие внешние программы запускаются надёжно даже без setsid (запасной путь nohup/подоболочка), раньше кнопка «Открыть» могла молча ничего не делать</li>
+        <li>Firefox and other external programs launch reliably even without setsid (fallback via nohup/subshell); previously the &#34;Open&#34; button could silently do nothing</li>
         
-        <li>Исправлено: Firefox снова реально стартует (ложный «уже запущен» из‑за самосовпадения pgrep)</li>
+        <li>Fixed: Firefox really starts again (false &#34;already running&#34; due to pgrep self-match)</li>
         
-        <li>Рамки внешних окон (Firefox и др.) в стиле GT/OS: тёмный Fluent‑заголовок вместо Linux Clearlooks</li>
+        <li>External window frames (Firefox, etc.) in GT/OS style: dark Fluent header instead of Linux Clearlooks</li>
         
-        <li>QEMU: 14 ГБ ОЗУ; Firefox получил увеличенные кэши и меньше content‑процессов — меньше лагов на TCG</li>
+        <li>QEMU: 14 GB RAM; Firefox received increased caches and fewer content processes — fewer lags on TCG</li>
         
-        <li>Выпуск 1.5.1 перенесён в архив загрузок</li>
+        <li>Release 1.5.1 moved to download archive</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -699,65 +701,65 @@
       <summary>
         <span class="cl-ver">1.5.1</span>
         <span class="cl-sum-title">Control Center, Security, Recovery</span>
-        <time>30 октября 2026</time>
+        <time>30 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>GT Control Center: устройства, службы, драйверы, фоновые процессы и состояние компонентов</li>
+        <li>GT Control Center: devices, services, drivers, background processes, and component status</li>
         
-        <li>GT Diagnostics внутри Control Center: диски, ОЗУ, драйверы, журнал ошибок и отчёт об оборудовании</li>
+        <li>GT Diagnostics inside Control Center: disks, RAM, drivers, error log, and hardware report</li>
         
-        <li>Открытие Control Center из Пуска и по ПКМ на «Мой компьютер»</li>
+        <li>Opening Control Center from Start and via RMB on &#39;My Computer&#39;</li>
         
-        <li>GT Update Engine в Параметры → Центр обновления: проверка, зависимости, установка и история</li>
+        <li>GT Update Engine in Settings → Update Center: checking, dependencies, installation, and history</li>
         
-        <li>Безопасный откат обновлений по снимку зависимостей пакетов, без слепого удаления</li>
+        <li>Safe update rollback via package dependency snapshots, without blind removal</li>
         
-        <li>GT Security в Параметры → Безопасность: разрешения, автозапуск, аудит и права пользователя</li>
+        <li>GT Security in Settings → Security: permissions, autostart, audit, and user rights</li>
         
-        <li>GT Recovery: точки восстановления, копии данных пользователя и возврат после неудачного обновления</li>
+        <li>GT Recovery: restore points, user data backups, and recovery after failed updates</li>
         
-        <li>Выпуск 1.5 перенесён в архив загрузок</li>
+        <li>Release 1.5 moved to download archive</li>
         
-        <li>Сайт: живое сообщество с темами и ответами в общей базе</li>
+        <li>Website: live community with topics and replies in a shared database</li>
         
-        <li>Сайт: полноценный блог с постами; промо выпуска на блоге и в списке изменений</li>
+        <li>Website: full blog with posts; release promo on the blog and in the changelog</li>
         
-        <li>Страница изменений: компактный журнал версий, архив свёрнут</li>
+        <li>Changelog page: compact version log, archive is collapsed</li>
         
-        <li>Control Center: диагностика внутри окна, без кнопки за краем экрана</li>
+        <li>Control Center: diagnostics inside the window, no button outside the screen edge</li>
         
-        <li>Control Center и Диспетчер задач оформлены как Параметры: боковая панель и карточки</li>
+        <li>Control Center and Task Manager styled as Settings: sidebar and cards</li>
         
-        <li>Блог: удобнее главная — свежий пост слева/справа и сетка остальных записей</li>
+        <li>Blog: more convenient home page — fresh post on the left/right and a grid for other entries</li>
         
-        <li>Контрольный центр: своя иконка, раздел «Устройства» с реальным деревом оборудования</li>
+        <li>Control Center: custom icon, &#39;Devices&#39; section with a real hardware tree</li>
         
-        <li>Диспетчер задач: таблица процессов как в Windows 11 — поиск, завершение, подсветка нагрузки</li>
+        <li>Task Manager: process table like in Windows 11 — search, terminate, load highlighting</li>
         
-        <li>Страница поддержки собрана заново: путь «поставить → разобраться → спросить», карта тем 1.5.1 и форма связи</li>
+        <li>Support page rebuilt: path &#39;install → understand → ask&#39;, 1.5.1 topic map, and contact form</li>
         
-        <li>Контрольный центр: новая иконка в стиле остальных значков; устройства — плотное дерево как в диспетчере устройств</li>
+        <li>Control Center: new icon in the style of other icons; devices — dense tree like in Device Manager</li>
         
-        <li>Блог: у постов разные обложки, а не один и тот же промо-кадр 1.5.1</li>
+        <li>Blog: posts have different covers instead of the same 1.5.1 promo frame</li>
         
-        <li>Эмулятор QEMU: 10 ГБ ОЗУ, постоянный диск от 16 ГБ; русская раскладка через X11</li>
+        <li>QEMU Emulator: 10 GB RAM, persistent disk from 16 GB; Russian layout via X11</li>
         
-        <li>Страница «Разработчикам»: сначала архив исходников, потом сборка и QEMU — не команды «из воздуха»</li>
+        <li>&#39;Developers&#39; page: source archive first, then build and QEMU — no commands &#39;out of thin air&#39;</li>
         
-        <li>Запуск приложений из магазина больше не блокирует интерфейс ожиданием в sys.run</li>
+        <li>Launching apps from the Store no longer blocks the interface by waiting in sys.run</li>
         
-        <li>Параметры: снова показывают содержимое разделов (починена пустая «Главная»)</li>
+        <li>Settings: showing section content again (fixed empty &#39;Home&#39; page)</li>
         
-        <li>Отзывчивость: убраны ping/du/iw с панели и из Параметров; батарея и Wi‑Fi читаются из /sys без shell; сеть без зависаний на 2 с</li>
+        <li>Responsiveness: removed ping/du/iw from the panel and Settings; battery and Wi-Fi are read from /sys without shell; network without 2s freezes</li>
         
-        <li>Контрольный центр открывается сразу с лёгкими данными, полный опрос железа — чуть позже</li>
+        <li>Control Center opens immediately with light data, full hardware polling — a bit later</li>
         
-        <li>Таймаут системных команд сокращён: длинный shell больше не держит весь интерфейс десятки секунд</li>
+        <li>System command timeout reduced: long shell no longer holds the entire interface for tens of seconds</li>
         
-        <li>Параметры грузят только открытый раздел — остальное не создаётся в памяти сразу</li>
+        <li>Settings load only the open section — everything else is not created in memory immediately</li>
         
-        <li>Панель и сеть опрашиваются реже и без лишнего shell — меньше подвисаний в эмуляторе</li>
+        <li>Panel and network polled less frequently and without unnecessary shell — fewer lags in the emulator</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -769,130 +771,130 @@
     <details class="cl-release reveal" id="v15">
       <summary>
         <span class="cl-ver">1.5</span>
-        <span class="cl-sum-title">Магазин, uptime и рабочие пространства</span>
-        <time>28 октября 2026</time>
+        <span class="cl-sum-title">Store, uptime, and workspaces</span>
+        <time>28 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Магазин GT: сторонние приложения (Firefox, VLC, GIMP, LibreOffice и др.)</li>
+        <li>GT Store: third-party apps (Firefox, VLC, GIMP, LibreOffice, etc.)</li>
         
-        <li>Терминал: uptime считается по /proc/uptime (с запасным таймером сессии)</li>
+        <li>Terminal: uptime calculated via /proc/uptime (with a fallback session timer)</li>
         
-        <li>Дата в панели больше не сливается с годом</li>
+        <li>Date in the panel no longer merges with the year</li>
         
-        <li>Кнопка «Рабочий стол» в доке открывает рабочие пространства, иконка outline</li>
+        <li>&#39;Desktop&#39; button in the dock opens workspaces, outline icon</li>
         
-        <li>Выпуск 1.4 перенесён в архив загрузок</li>
+        <li>Release 1.4 moved to download archive</li>
         
-        <li>ПКМ по иконке в доке: меню «закрепить / закрыть окно»</li>
+        <li>RMB on dock icon: &#39;pin / close window&#39; menu</li>
         
-        <li>Иконки рабочего стола больше не мигают при перетаскивании и открытии окон</li>
+        <li>Desktop icons no longer flicker when dragging and opening windows</li>
         
-        <li>Telegram из магазина открывает веб-клиент, а не Почту</li>
+        <li>Telegram from the Store opens the web client instead of Mail</li>
         
-        <li>Блокнот в зелёном стиле GT/OS</li>
+        <li>Notepad in green GT/OS style</li>
         
-        <li>Пуск: Montserrat Regular/SemiBold вместо подстановки DejaVu</li>
+        <li>Start: Montserrat Regular/SemiBold instead of DejaVu substitution</li>
         
-        <li>Меню Пуск поверх открытых окон</li>
+        <li>Start menu on top of open windows</li>
         
-        <li>Просмотр PNG/JPG: приложение «Фотографии» и контекстное меню для картинок</li>
+        <li>PNG/JPG viewing: &#39;Photos&#39; app and context menu for images</li>
         
-        <li>Раскладка РУС/ENG в правом нижнем углу, ввод кириллицы в полях</li>
+        <li>RUS/ENG layout in the bottom right corner, Cyrillic input in fields</li>
         
-        <li>Быстрые настройки, буфер обмена, умный док и «Этот компьютер» обновлены</li>
+        <li>Quick settings, clipboard, smart dock, and &#39;This PC&#39; updated</li>
         
-        <li>Магазин: новое боковое меню и страница «О приложении»</li>
+        <li>Store: new sidebar menu and &#39;About App&#39; page</li>
         
-        <li>Клевер без стебля; курсоры как в Windows (стрелка, рука, I‑beam, resize)</li>
+        <li>Clover without stem; cursors like in Windows (arrow, hand, I-beam, resize)</li>
         
-        <li>Индикатор РУС/ENG в правом нижнем углу без рамки</li>
+        <li>RUS/ENG indicator in the bottom right corner without a frame</li>
         
-        <li>Открытие приложений из магазина в отдельном окне со своим названием</li>
+        <li>Opening apps from the Store in a separate window with their own name</li>
         
-        <li>Индикатор РУС крупнее и с отступами над доком</li>
+        <li>RUS indicator is larger and with margins above the dock</li>
         
-        <li>Магазин: только нужные приложения (Telegram, Chrome, VLC, GIMP…), без мусора Alpine</li>
+        <li>Store: only necessary apps (Telegram, Chrome, VLC, GIMP...), no Alpine clutter</li>
         
-        <li>Установка из магазина качает реальные пакеты (apk) из репозиториев</li>
+        <li>Installation from the Store downloads real packages (apk) from repositories</li>
         
-        <li>Сайт: заново собраны страницы «Блог» и «Сообщество»</li>
+        <li>Website: &#39;Blog&#39; and &#39;Community&#39; pages rebuilt</li>
         
-        <li>Переключатель РУС/ENG перенесён в верхний левый угол панели</li>
+        <li>RUS/ENG switcher moved to the top left corner of the panel</li>
         
-        <li>Блог — редакционная вёрстка; сообщество — доска обсуждений; разработчикам — мастерская, не копия «Скачать»</li>
+        <li>Blog — editorial layout; Community — discussion board; Developers — workshop, not a &#39;Download&#39; copy</li>
         
-        <li>Сайт: единые кнопки-капсулы, круглая иконка GT; шапка не пропадает на внутренних страницах</li>
+        <li>Website: unified capsule buttons, circular GT icon; header doesn&#39;t disappear on inner pages</li>
         
-        <li>Сообщество: каналы в том же стиле карточек, что блок «Система целиком» на главной</li>
+        <li>Community: channels in the same card style as the &#39;Entire System&#39; block on the home page</li>
         
-        <li>Разработчикам снова компактная страница со скриптами и путями — удобнее для сборки</li>
+        <li>Developers: back to a compact page with scripts and paths — more convenient for building</li>
         
-        <li>В меню вместо «О нас» — «Ещё» с выпадающим списком (туда можно добавлять новые разделы)</li>
+        <li>In the menu, &#39;About Us&#39; replaced by &#39;More&#39; with a dropdown list (new sections can be added there)</li>
         
-        <li>Ядро linux-lts и firmware для ПК (Wi‑Fi, GPU, звук), а не только virt для QEMU</li>
+        <li>linux-lts kernel and firmware for PC (Wi-Fi, GPU, sound), not just virt for QEMU</li>
         
-        <li>ISO загружается с флешки (BIOS / Isolinux); установка копирует систему на диск и ставит GRUB</li>
+        <li>ISO boots from USB (BIOS / Isolinux); installation copies the system to disk and installs GRUB</li>
         
-        <li>В образе: Firefox, ALSA, wpa_supplicant; центр обновлений проверяет пакеты через apk</li>
+        <li>In the image: Firefox, ALSA, wpa_supplicant; Update Center checks packages via apk</li>
         
-        <li>Обои снова в образе после полной сборки (и при каждой следующей build/refresh_ui)</li>
+        <li>Wallpapers back in the image after full build (and each subsequent build/refresh_ui)</li>
         
-        <li>Сторонние приложения (Firefox и др.) видны в Пуске и в списке установленных</li>
+        <li>Third-party apps (Firefox, etc.) visible in Start and in the installed list</li>
         
-        <li>Firefox открывается как настоящее окно Mozilla (профиль в /var/lib/gtos, без заглушки GT)</li>
+        <li>Firefox opens as a real Mozilla window (profile in /var/lib/gtos, no GT stub)</li>
         
-        <li>Проводник: цветные иконки на ленте команд; в диспетчере задач — иконки в боковом меню</li>
+        <li>Explorer: colored icons on the command ribbon; Task Manager — icons in the sidebar menu</li>
         
-        <li>Загрузка модулей через modprobe (меньше ошибок в логе после перехода на linux-lts)</li>
+        <li>Module loading via modprobe (fewer log errors after switching to linux-lts)</li>
         
-        <li>В QEMU рабочий стол на software-рендере — без сбоев из‑за virtio_gpu без 3D</li>
+        <li>In QEMU, desktop on software rendering — no crashes due to virtio_gpu without 3D</li>
         
-        <li>Проводник снова открывается: убрано несуществующее свойство у иконок ленты</li>
+        <li>Explorer opens again: removed non-existent property from ribbon icons</li>
         
-        <li>В трее: уровень Wi‑Fi, громкости и батареи; цвет батареи меняется при разряде</li>
+        <li>In the tray: Wi-Fi level, volume, and battery; battery color changes when discharging</li>
         
-        <li>Кабель в трее — иконка монитора с RJ45 без подписи LAN; у громкости без процента снизу</li>
+        <li>Cable in the tray — monitor icon with RJ45 without LAN label; volume without percentage below</li>
         
-        <li>Иконка кабеля в трее перерисована: штекер RJ45 с защёлкой, не отдельный квадрат</li>
+        <li>Cable icon in the tray redrawn: RJ45 plug with latch, not a separate square</li>
         
-        <li>Быстрые настройки как панель: плитки, громкость, буфер и блок; сеть открывает список реальных Wi‑Fi</li>
+        <li>Quick settings as a panel: tiles, volume, clipboard, and block; network opens a list of real Wi-Fi</li>
         
-        <li>Иконка кабеля в трее — штекер RJ45 с контактами и хвостом провода</li>
+        <li>Cable icon in the tray — RJ45 plug with contacts and a cable tail</li>
         
-        <li>Лента проводника: цветные иконки DeskIconArt над Создать / Копировать / Вставить и др.</li>
+        <li>Explorer ribbon: colored DeskIconArt icons above Create / Copy / Paste, etc.</li>
         
-        <li>Firefox открывается от пользователя со своим профилем; Openbox даёт окнам крестик и заголовок</li>
+        <li>Firefox opens as user with its own profile; Openbox gives windows a cross and a title</li>
         
-        <li>Иконка кабеля в трее перерисована контуром монитора и штекера — больше не похожа на «П»</li>
+        <li>Cable icon in the tray redrawn with monitor and plug outlines — no longer looks like &#39;П&#39;</li>
         
-        <li>Сеть по кабелю в трее — порт RJ45 как в Windows/Material, без монитора</li>
+        <li>Wired network in the tray — RJ45 port like in Windows/Material, no monitor</li>
         
-        <li>Иконка кабеля в трее без размытия: простые фигуры вместо Canvas</li>
+        <li>Cable icon in the tray without blur: simple shapes instead of Canvas</li>
         
-        <li>Иконка кабеля в трее — монитор и штекер точно по образцу</li>
+        <li>Cable icon in the tray — monitor and plug exactly as sampled</li>
         
-        <li>Диспетчер задач: только окна и понятные программы, без потоков ядра; новый дизайн GT/OS</li>
+        <li>Task Manager: only windows and clear programs, no kernel threads; new GT/OS design</li>
         
-        <li>Параметры → Память: категории с полосками, контроль памяти и очистка — как в Windows</li>
+        <li>Settings → Storage: categories with bars, storage sense, and cleanup — like in Windows</li>
         
-        <li>В «Памяти» снова сверху цветная карта диска вместе с категориями</li>
+        <li>In &#39;Storage&#39;, colored disk map at the top along with categories</li>
         
-        <li>Экран загрузки: текстовый знак GT/OS с появлением и тонкая полоска туда‑сюда</li>
+        <li>Boot screen: GT/OS text sign appearing and a thin bar moving back and forth</li>
         
-        <li>Параметры → О системе: карточки диска/ОЗУ/ЦП/графики, сведения об устройстве и GT/OS</li>
+        <li>Settings → About: cards for disk/RAM/CPU/graphics, device info, and GT/OS</li>
         
-        <li>Загрузка больше не зависает: тяжёлый старт после анимации, плавный переход к блокировке</li>
+        <li>Booting no longer hangs: heavy start after animation, smooth transition to lock screen</li>
         
-        <li>Исправлен синтаксис Main.qml — рабочий стол снова запускается</li>
+        <li>Fixed Main.qml syntax — desktop starts again</li>
         
-        <li>Firefox: надёжный запуск от пользователя без сбоя setpriv</li>
+        <li>Firefox: reliable launch as user without setpriv failure</li>
         
-        <li>ПКМ по файлу/папке: меню как в Windows, лишние пункты скрыты (не серые)</li>
+        <li>RMB on file/folder: Windows-like menu, extra items hidden (not grayed out)</li>
         
-        <li>Firefox: profiles.ini, su-exec из /sbin, software GL — снова должен открываться</li>
+        <li>Firefox: profiles.ini, su-exec from /sbin, software GL — should open again</li>
         
-        <li>Центр уведомлений: новый дизайн — секции «Сейчас»/«Ранее», иконки и пустое состояние</li>
+        <li>Notification Center: new design — &#39;Now&#39;/&#39;Earlier&#39; sections, icons, and empty state</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -904,62 +906,62 @@
     <details class="cl-release reveal" id="v14">
       <summary>
         <span class="cl-ver">1.4</span>
-        <span class="cl-sum-title">Пуск Deepin, блокнот, проводник и браузер</span>
-        <time>28 октября 2026</time>
+        <span class="cl-sum-title">Deepin Start, Notepad, Explorer, and Browser</span>
+        <time>28 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Шрифты: Montserrat для интерфейса (кириллица вместо DejaVu), Syne для заголовков, Cascadia Mono для кода</li>
+        <li>Fonts: Montserrat for interface (Cyrillic instead of DejaVu), Syne for headers, Cascadia Mono for code</li>
         
-        <li>Обновлённый пуск: категории, список приложений, частое и недавно установленное</li>
+        <li>Updated Start: categories, app list, frequent and recently installed</li>
         
-        <li>Блокнот с вкладками, меню «Файл / Изменить / Просмотр» и сохранением по Ctrl+S</li>
+        <li>Notepad with tabs, &#39;File / Edit / View&#39; menu, and saving via Ctrl+S</li>
         
-        <li>Больше анимаций интерфейса: окна, док, панели, поиск и Alt+Tab</li>
+        <li>More interface animations: windows, dock, panels, search, and Alt+Tab</li>
         
-        <li>Проводник: вкладки папок и избранное в боковой панели</li>
+        <li>Explorer: folder tabs and favorites in the sidebar</li>
         
-        <li>Диспетчер задач: плавные графики ЦП и памяти, иконки приложений у процессов</li>
+        <li>Task Manager: smooth CPU and RAM graphs, app icons for processes</li>
         
-        <li>Браузер: улучшенный CSS-рендеринг страниц и панель закладок</li>
+        <li>Browser: improved CSS rendering of pages and bookmarks bar</li>
         
-        <li>Единые иконки приложений как на рабочем столе — в Пуске, доке, диспетчере и окнах</li>
+        <li>Unified app icons like on the desktop — in Start, dock, manager, and windows</li>
         
-        <li>Иконки DeskIconArt везде вместо цветных квадратов: магазин, параметры, проводник, поиск</li>
+        <li>DeskIconArt icons everywhere instead of colored squares: store, settings, explorer, search</li>
         
-        <li>Пуск в зелёной стилистике GT/OS, исправлено масштабирование иконок</li>
+        <li>Start in green GT/OS style, fixed icon scaling</li>
         
-        <li>Логотип GT — клевер акцентным цветом; кнопки питания и разворота без жёлтых артефактов</li>
+        <li>GT logo — clover in accent color; power and maximize buttons without yellow artifacts</li>
         
-        <li>Диспетчер задач: список процессов без иконок</li>
+        <li>Task Manager: process list without icons</li>
         
-        <li>Рабочий стол: создание файлов и папок, перетаскивание значков с сохранением позиций</li>
+        <li>Desktop: creating files and folders, dragging icons with saved positions</li>
         
-        <li>Подсказки при наведении на док; виртуальные столы перенесены в верхнюю панель</li>
+        <li>Tooltips on dock hover; virtual desktops moved to the top panel</li>
         
-        <li>Единая системная иконка для обновлений, Storage и конфиденциальности</li>
+        <li>Unified system icon for updates, Storage, and Privacy</li>
         
-        <li>Понятный экран загрузки с процентами; ВМ запускается с 5 ГБ ОЗУ</li>
+        <li>Clear boot screen with percentages; VM starts with 5 GB RAM</li>
         
-        <li>Установщик GT/OS 1.4: тёмный интерфейс, шаги слева, клевер и акцент системы</li>
+        <li>GT/OS 1.4 Installer: dark interface, steps on the left, clover, and system accent</li>
         
-        <li>Контекстное меню как в Windows: открыть, блокнот, вырезать/копировать, ярлык, свойства</li>
+        <li>Context menu like in Windows: open, notepad, cut/copy, shortcut, properties</li>
         
-        <li>Параметры → Главная: карточки устройства, сети, обновлений, звука и персонализации</li>
+        <li>Settings → Home: device, network, updates, sound, and personalization cards</li>
         
-        <li>Параметры: разделы Память, Конфиденциальность и Центр обновления вместо отдельных приложений</li>
+        <li>Settings: Storage, Privacy, and Update Center sections instead of separate apps</li>
         
-        <li>Раздел «О системе»: карточка GT/OS с клевером, ядром и зелёной кнопкой сохранения</li>
+        <li>&#39;About&#39; section: GT/OS card with clover, kernel, and green save button</li>
         
-        <li>Параметры: обновлены Центр обновления, Сеть, Приложения (список) и Учётные записи</li>
+        <li>Settings: updated Update Center, Network, Apps (list), and Accounts</li>
         
-        <li>В Параметрах везде акцент GT вместо синего Windows</li>
+        <li>GT accent everywhere in Settings instead of blue Windows</li>
         
-        <li>Верхняя панель: у правого края время, рядом дата («24 мая 2025 года»), затем уведомления и трей</li>
+        <li>Top panel: time at the right edge, date next to it (&#39;24 May 2025&#39;), then notifications and tray</li>
         
-        <li>Верхняя панель: монохромные иконки, батарея ноутбука, попап рабочих пространств вместо переключателей</li>
+        <li>Top panel: monochrome icons, laptop battery, workspaces popup instead of switchers</li>
         
-        <li>Мягкое затемнение сверху вместо полоски; добавлены новые обои рабочего стола</li>
+        <li>Soft dimming from the top instead of a bar; added new desktop wallpapers</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -971,38 +973,38 @@
     <details class="cl-release reveal" id="v13">
       <summary>
         <span class="cl-ver">1.3</span>
-        <span class="cl-sum-title">Центр уведомлений, диспетчер задач и умный док</span>
-        <time>27 октября 2026</time>
+        <span class="cl-sum-title">Notification Center, Task Manager, and Smart Dock</span>
+        <time>27 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Шторка уведомлений с историей (как в Windows)</li>
+        <li>Notification shade with history (like in Windows)</li>
         
-        <li>Диспетчер задач в стиле Windows 11: процессы, ЦП, память, автозагрузка</li>
+        <li>Task Manager in Windows 11 style: processes, CPU, memory, startup</li>
         
-        <li>Менеджер автозагрузки внутри диспетчера задач</li>
+        <li>Startup manager inside Task Manager</li>
         
-        <li>Браузер: вкладки, строка поиска Google и читаемый вид страниц</li>
+        <li>Browser: tabs, Google search bar, and readable page view</li>
         
-        <li>Главные страницы Google и Яндекса открываются с нормальной вёрсткой</li>
+        <li>Google and Yandex main pages open with normal layout</li>
         
-        <li>Верхняя панель: только трей и часы</li>
+        <li>Top panel: only tray and clock</li>
         
-        <li>GT Search (Win+S) и GT Command (Alt+Space)</li>
+        <li>GT Search (Win+S) and GT Command (Alt+Space)</li>
         
-        <li>Snap Layouts — раскладки окон</li>
+        <li>Snap Layouts — window layouts</li>
         
-        <li>Буфер обмена 2.0: закрепление и поиск (Win+V)</li>
+        <li>Clipboard 2.0: pinning and search (Win+V)</li>
         
-        <li>Виртуальные столы: Работа, Разработка, Развлечения</li>
+        <li>Virtual desktops: Work, Development, Entertainment</li>
         
-        <li>Центр обновлений GT, GT Storage и Центр конфиденциальности</li>
+        <li>GT Update Center, GT Storage, and Privacy Center</li>
         
-        <li>Медиаплеер: плейлисты и библиотека из ~/Музыка</li>
+        <li>Media Player: playlists and library from ~/Music</li>
         
-        <li>Умный док предлагает закрепить часто используемые приложения</li>
+        <li>Smart Dock suggests pinning frequently used apps</li>
         
-        <li>На сайте доступен архив ISO 1.2</li>
+        <li>ISO 1.2 archive available on the website</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -1014,38 +1016,38 @@
     <details class="cl-release reveal" id="v12">
       <summary>
         <span class="cl-ver">1.2</span>
-        <span class="cl-sum-title">Удобства как в Windows 10/11</span>
-        <time>26 октября 2026</time>
+        <span class="cl-sum-title">Conveniences like in Windows 10/11</span>
+        <time>26 October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Панель задач с открытыми окнами и индикатором активного приложения</li>
+        <li>Taskbar with open windows and active app indicator</li>
         
-        <li>Переключатель окон Alt+Tab</li>
+        <li>Alt+Tab window switcher</li>
         
-        <li>«Показать рабочий стол» (кнопка на панели / Win+D)</li>
+        <li>&#39;Show Desktop&#39; (taskbar button / Win+D)</li>
         
-        <li>История буфера обмена (Win+V)</li>
+        <li>Clipboard history (Win+V)</li>
         
-        <li>Календарь по клику на часы в трее</li>
+        <li>Calendar by clicking on the clock in the tray</li>
         
-        <li>Иконки на столе: Этот компьютер, Файлы, Корзина, Параметры</li>
+        <li>Desktop icons: This PC, Files, Recycle Bin, Settings</li>
         
-        <li>Снимок экрана (PrtSc / Win+Shift+S) с сохранением в «Изображения»</li>
+        <li>Screenshot (PrtSc / Win+Shift+S) saved to &#39;Pictures&#39;</li>
         
-        <li>Закрепление и открепление приложений на панели задач</li>
+        <li>Pinning and unpinning apps on the taskbar</li>
         
-        <li>Ночной свет и быстрое выключение звука («Без звука»)</li>
+        <li>Night light and quick mute (&#39;Silent&#39;)</li>
         
-        <li>Редактируемая адресная строка в проводнике</li>
+        <li>Editable address bar in Explorer</li>
         
-        <li>Горячие клавиши: Win+L (блокировка), Win+E (файлы), Win+I (параметры), Esc</li>
+        <li>Hotkeys: Win+L (lock), Win+E (files), Win+I (settings), Esc</li>
         
-        <li>Блокировка экрана и тёмное контекстное меню рабочего стола</li>
+        <li>Screen lock and dark desktop context menu</li>
         
-        <li>Свой экран загрузки и мастер первого пользователя</li>
+        <li>Custom boot screen and first-user wizard</li>
         
-        <li>На сайте: архив ISO 1.1, обновлённый футер и центр поддержки</li>
+        <li>On the website: ISO 1.1 archive, updated footer, and support center</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -1057,30 +1059,30 @@
     <details class="cl-release reveal" id="v11">
       <summary>
         <span class="cl-ver">1.1</span>
-        <span class="cl-sum-title">Повседневный рабочий стол</span>
-        <time>октябрь 2026</time>
+        <span class="cl-sum-title">Everyday Desktop</span>
+        <time>October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Графический установщик на диск из Пуска: язык → диск → пользователь → подтверждение</li>
+        <li>Graphical disk installer from Start: language → disk → user → confirmation</li>
         
-        <li>Установщик размечает диск, копирует систему и ставит загрузчик</li>
+        <li>Installer partitions the disk, copies the system, and installs the bootloader</li>
         
-        <li>Проводник в светлом стиле Windows: лента, адресная строка, «Быстрый доступ» и «Этот компьютер»</li>
+        <li>Explorer in light Windows style: ribbon, address bar, &#39;Quick Access&#39;, and &#39;This PC&#39;</li>
         
-        <li>Таблица файлов: имя, дата, тип и размер</li>
+        <li>File table: name, date, type, and size</li>
         
-        <li>Параметры в стиле Windows 11</li>
+        <li>Settings in Windows 11 style</li>
         
-        <li>Браузер: загрузка страниц по сети и показ с разметкой</li>
+        <li>Browser: loading pages over the network and displaying with layout</li>
         
-        <li>Сетевые и дисковые инструменты в образе (iproute2, curl, e2fsprogs и установка на том)</li>
+        <li>Network and disk tools in the image (iproute2, curl, e2fsprogs, and volume installation)</li>
         
-        <li>Постоянный том пользователя: файлы и настройки сохраняются между перезапусками</li>
+        <li>Persistent user volume: files and settings saved between reboots</li>
         
-        <li>Приветственный документ «Добро пожаловать в GT/OS 1.1» в Документах</li>
+        <li>&#39;Welcome to GT/OS 1.1&#39; greeting document in Documents</li>
         
-        <li>На сайте: инструкция ISO → USB (Ventoy/Rufus) → установка на ПК</li>
+        <li>On the website: ISO → USB instruction (Ventoy/Rufus) → PC installation</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>
@@ -1092,24 +1094,24 @@
     <details class="cl-release reveal" id="v10">
       <summary>
         <span class="cl-ver">1.0</span>
-        <span class="cl-sum-title">Первый публичный выпуск</span>
-        <time>октябрь 2026</time>
+        <span class="cl-sum-title">First Public Release</span>
+        <time>October 2026</time>
       </summary>
       <ul class="cl-items">
         
-        <li>Экспериментальная основа собственного рабочего стола GT/OS</li>
+        <li>Experimental foundation of own GT/OS desktop</li>
         
-        <li>Ядро Linux и оболочка на Qt 6 (QML), упакованные в initramfs</li>
+        <li>Linux kernel and shell on Qt 6 (QML), packed in initramfs</li>
         
-        <li>Официальный загрузочный ISO x86_64</li>
+        <li>Official bootable x86_64 ISO</li>
         
-        <li>Пуск и док с базовыми приложениями рабочего стола</li>
+        <li>Start and dock with basic desktop apps</li>
         
-        <li>Терминал с прямым доступом к системе</li>
+        <li>Terminal with direct system access</li>
         
-        <li>Проводник файлов в первой редакции</li>
+        <li>File Explorer in the first edition</li>
         
-        <li>Официальный сайт с загрузкой образа и описанием системы</li>
+        <li>Official website with image download and system description</li>
         
       </ul>
       <p class="cl-foot"><a href="/gtos/en/download#archive">ISO archive →</a></p>

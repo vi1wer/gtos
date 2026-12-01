@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Иконки как на столе — и Cursor без proot — GT/OS Blog">
+  <meta property="og:title" content="Icons Like on the Desktop — and Cursor Without proot — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/desk-icons-and-cursor-ldso?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Иконки как на столе — и Cursor без proot — GT/OS Blog">
+  <meta name="twitter:title" content="Icons Like on the Desktop — and Cursor Without proot — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/desk-icons-and-cursor-ldso?lang=en">
-  <title>Иконки как на столе — и Cursor без proot — GT/OS Blog</title>
+  <title>Icons Like on the Desktop — and Cursor Without proot — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-15">15 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Иконки как на столе — и Cursor без proot</h1>
-    <p class="blog-deck">На главной сайта — те же иконки, что рисует оболочка. Cursor обходит proot: V8 snapshot больше не ломается на mmap.</p>
+    <p class="blog-kicker"><time datetime="2026-11-15">November 15, 2026</time> · Glukhov Mikhail</p>
+    <h1>Icons Like on the Desktop — and Cursor Without proot</h1>
+    <p class="blog-deck">On the website&#39;s main page — the same icons that the shell draws. Cursor bypasses proot: V8 snapshot no longer breaks on mmap.</p>
     
     <ul class="blog-tags">
       
@@ -102,13 +102,13 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Иконки как на столе — и Cursor без proot">
+    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Icons Like on the Desktop — and Cursor Without proot">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Блок «Всё нужное уже на столе» больше не рисует чужие иконки от руки. Те же формы, что DeskIconArt в оболочке — папка, браузер с компасом, терминал, магазин — лежат SVG рядом с сайтом и с ассетами ОС.</p>
-<p>Cursor снова упирался в «Error mapping V8 startup snapshot». Это не «файл пропал»: Electron стартовал, а mmap файла снапшота ломался внутри proot. Теперь glibc-приложения вроде Cursor запускаются через родной ld-linux из Ubuntu-слоя, без proot — снапшот читается с обычного диска. Откройте Cursor ещё раз.</p>
+    <p>The &#34;Everything you need is already on the desktop&#34; block no longer draws someone else&#39;s icons by hand. The same shapes that DeskIconArt uses in the shell — folder, browser with a compass, terminal, store — sit as SVGs next to the website and OS assets.</p>
+<p>Cursor again hit &#34;Error mapping V8 startup snapshot&#34;. This isn&#39;t &#34;file missing&#34;: Electron started, but mmap of the snapshot file broke inside proot. Now glibc applications like Cursor run through the native ld-linux from the Ubuntu layer, without proot — the snapshot is read from a regular disk. Open Cursor again.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

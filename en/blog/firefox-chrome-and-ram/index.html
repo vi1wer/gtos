@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Firefox открывается, а рамка окна уже не «как у Linux» — GT/OS Blog">
+  <meta property="og:title" content="Firefox Opens, and the Window Border is No Longer &#39;Linux-style&#39; — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/firefox-chrome-and-ram?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Firefox открывается, а рамка окна уже не «как у Linux» — GT/OS Blog">
+  <meta name="twitter:title" content="Firefox Opens, and the Window Border is No Longer &#39;Linux-style&#39; — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/firefox-chrome-and-ram?lang=en">
-  <title>Firefox открывается, а рамка окна уже не «как у Linux» — GT/OS Blog</title>
+  <title>Firefox Opens, and the Window Border is No Longer &#39;Linux-style&#39; — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-10-31">31 октября 2026</time> · Команда GT/OS</p>
-    <h1>Firefox открывается, а рамка окна уже не «как у Linux»</h1>
-    <p class="blog-deck">Починили тихий отказ запуска Firefox, заменили Linux‑заголовок Openbox на тёмный chrome в стиле GT/OS и выделили браузеру больше памяти.</p>
+    <p class="blog-kicker"><time datetime="2026-10-31">October 31, 2026</time> · Команда GT/OS</p>
+    <h1>Firefox Opens, and the Window Border is No Longer &#39;Linux-style&#39;</h1>
+    <p class="blog-deck">Fixed the silent Firefox launch failure, replaced the Linux-style Openbox title bar with a dark GT/OS-style chrome, and allocated more memory to the browser.</p>
     
     <ul class="blog-tags">
       
@@ -100,14 +100,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.5.2.jpg" alt="Firefox открывается, а рамка окна уже не «как у Linux»">
+    <img src="/gtos/static/img/gtos-promo-1.5.2.jpg" alt="Firefox Opens, and the Window Border is No Longer &#39;Linux-style&#39;">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Когда Firefox наконец стартовал, сразу бросалось в глаза другое: заголовок окна выглядел как типичный Linux Clearlooks — чужой в GT/OS. Теперь внешние окна (Firefox, VLC и остальные) рисуются тёмной Fluent‑рамкой: спокойный заголовок, красный крестик при наведении, без «линуксовой» полоски снизу.</p>
-<p>Параллельно убрали причину, из‑за которой браузер молчал: проверка «уже запущен» через `pgrep -f` матчила саму командную строку оболочки и всегда отвечала «да». Firefox больше не притворяется, что он уже открыт.</p>
-<p>И ещё: эмулятору теперь 14 ГБ ОЗУ, а у Firefox увеличены кэши и урезано число content‑процессов — на программном TCG это заметно снижает дёрганье. Если всё ещё тяжело на тяжёлых сайтах — это цена эмуляции CPU, но памяти и кэша теперь хватает с запасом.</p>
+    <p>When Firefox finally launched, something else stood out immediately: the window title bar looked like typical Linux Clearlooks — a stranger in GT/OS. Now, external windows (Firefox, VLC, and others) are rendered with a dark Fluent-style border: a clean title bar, a red close button on hover, and no &#39;Linux-style&#39; strip at the bottom.</p>
+<p>Simultaneously, we removed the reason the browser remained silent: the &#39;already running&#39; check via `pgrep -f` was matching the shell&#39;s own command line and always returning &#39;yes&#39;. Firefox no longer pretends it&#39;s already open.</p>
+<p>And one more thing: the emulator now has 14 GB of RAM, while Firefox has increased caches and a reduced number of content processes — this significantly reduces stuttering on software TCG. If it&#39;s still heavy on demanding sites, that&#39;s the price of CPU emulation, but there&#39;s now plenty of memory and cache to spare.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

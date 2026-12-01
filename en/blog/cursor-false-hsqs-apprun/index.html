@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Почему у Cursor пропал AppRun — GT/OS Blog">
+  <meta property="og:title" content="Why Cursor Lost Its AppRun — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/cursor-false-hsqs-apprun?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Почему у Cursor пропал AppRun — GT/OS Blog">
+  <meta name="twitter:title" content="Why Cursor Lost Its AppRun — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/cursor-false-hsqs-apprun?lang=en">
-  <title>Почему у Cursor пропал AppRun — GT/OS Blog</title>
+  <title>Why Cursor Lost Its AppRun — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-15">15 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Почему у Cursor пропал AppRun</h1>
-    <p class="blog-deck">Сообщение «нет AppRun в squashfs-root» — не про glibc. Установщик распаковывал не тот кусок AppImage.</p>
+    <p class="blog-kicker"><time datetime="2026-11-15">November 15, 2026</time> · Glukhov Mikhail</p>
+    <h1>Why Cursor Lost Its AppRun</h1>
+    <p class="blog-deck">The message &#34;no AppRun in squashfs-root&#34; is not about glibc. The installer was extracting the wrong piece of the AppImage.</p>
     
     <ul class="blog-tags">
       
@@ -102,13 +102,13 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Почему у Cursor пропал AppRun">
+    <img src="/gtos/static/img/gtos-promo-1.6.jpg" alt="Why Cursor Lost Its AppRun">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>AppImage — это маленький ELF-загрузчик и следом сжатый squashfs с программой. Внутри загрузчика Cursor случайно встречаются те же четыре байта «hsqs», что и у настоящей файловой системы. Наш установщик брал первое совпадение, распаковывал мусор и оставлял каталог без AppRun. Сообщение об ошибке было честным — файла действительно не было.</p>
-<p>Теперь смещение проверяется по заголовку: версия squashfs 4, размер блока и длина хвоста файла. Ложные маркеры отбрасываются. Если у вас уже стоит битая копия, просто снова откройте Cursor из Магазина — оболочка перепакует её из кэша AppImage, без повторной загрузки на сотни мегабайт.</p>
+    <p>An AppImage is a small ELF loader followed by a compressed squashfs with the program. Inside the Cursor loader, the same four bytes &#34;hsqs&#34; as a real file system happen to occur by chance. Our installer took the first match, extracted garbage, and left a directory without AppRun. The error message was honest — the file really wasn&#39;t there.</p>
+<p>Now the offset is checked by the header: squashfs version 4, block size, and file tail length. False markers are discarded. If you already have a broken copy, just open Cursor from the Store again — the shell will repack it from the AppImage cache, without redownloading hundreds of megabytes.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

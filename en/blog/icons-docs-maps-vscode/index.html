@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Починили странные иконки Document Viewer, Maps и VS Code — GT/OS Blog">
+  <meta property="og:title" content="Fixed strange icons for Document Viewer, Maps, and VS Code — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/icons-docs-maps-vscode?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Починили странные иконки Document Viewer, Maps и VS Code — GT/OS Blog">
+  <meta name="twitter:title" content="Fixed strange icons for Document Viewer, Maps, and VS Code — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/icons-docs-maps-vscode?lang=en">
-  <title>Починили странные иконки Document Viewer, Maps и VS Code — GT/OS Blog</title>
+  <title>Fixed strange icons for Document Viewer, Maps, and VS Code — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-11-27">27 ноября 2026</time> · Glukhov Mikhail</p>
-    <h1>Починили странные иконки Document Viewer, Maps и VS Code</h1>
-    <p class="blog-deck">Вместо PDF и карты подтягивались чужие фавиконки с docs.org и maps.org. Убрали угадывание id.org и вернули нормальные значки.</p>
+    <p class="blog-kicker"><time datetime="2026-11-27">27 November 2026</time> · Glukhov Mikhail</p>
+    <h1>Fixed strange icons for Document Viewer, Maps, and VS Code</h1>
+    <p class="blog-deck">Instead of PDF and maps, third-party favicons from docs.org and maps.org were being pulled. We removed the id.org guessing and restored normal icons.</p>
     
     <ul class="blog-tags">
       
@@ -102,14 +102,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Починили странные иконки Document Viewer, Maps и VS Code">
+    <img src="/gtos/static/img/gtos-promo-1.6.2.jpg" alt="Fixed strange icons for Document Viewer, Maps, and VS Code">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>GT Document Viewer в заголовке окна показывал бирюзовый «сердечный G» — это фавикон случайного сайта docs.org. Maps на рабочем столе получил эмблему с руками с maps.org. Оба бага из одной строки: если своей ссылки нет, система угадывала домен как «имяприложения.org».</p>
-<p>Угадывание убрали. Встроенный просмотрщик документов снова рисует лист с плашкой PDF. Maps берёт значок OpenStreetMap (или компас, пока кэш качается). VS Code — официальный логотип с CDN, а не обломок терминальной иконки.</p>
-<p>Старый ядовитый кэш маленьких png в гостевой системе при обновлении оболочки сбрасывается, так что после перезагрузки картинки должны стать узнаваемыми без ручной чистки.</p>
+    <p>GT Document Viewer showed a turquoise &#34;heart G&#34; in the window title — a favicon from a random docs.org site. Maps on the desktop got an emblem with hands from maps.org. Both bugs came from one line: if there&#39;s no own link, the system guessed the domain as &#34;appname.org&#34;.</p>
+<p>The guessing was removed. The built-in document viewer again draws a sheet with a PDF label. Maps takes the OpenStreetMap icon (or a compass while the cache is loading). VS Code gets the official logo from the CDN, not a fragment of a terminal icon.</p>
+<p>The old toxic cache of small pngs in the guest system is reset when the shell is updated, so after a reboot, the images should become recognizable without manual cleaning.</p>
   </div>
 
   <footer class="blog-article-foot reveal">

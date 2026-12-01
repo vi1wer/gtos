@@ -10,16 +10,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Когда рабочий стол перестаёт «тормозить на 2 МБ» — GT/OS Blog">
+  <meta property="og:title" content="When the Desktop Stops &#39;Stuttering on 2 MB&#39; — GT/OS Blog">
   <meta property="og:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta property="og:url" content="http://localhost/blog/os-feels-alive-again?lang=en">
   <meta property="og:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Когда рабочий стол перестаёт «тормозить на 2 МБ» — GT/OS Blog">
+  <meta name="twitter:title" content="When the Desktop Stops &#39;Stuttering on 2 MB&#39; — GT/OS Blog">
   <meta name="twitter:description" content="GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI).">
   <meta name="twitter:image" content="http://localhost/static/img/gtos-promo-1.6.2.jpg">
   <link rel="canonical" href="http://localhost/blog/os-feels-alive-again?lang=en">
-  <title>Когда рабочий стол перестаёт «тормозить на 2 МБ» — GT/OS Blog</title>
+  <title>When the Desktop Stops &#39;Stuttering on 2 MB&#39; — GT/OS Blog</title>
   <link rel="icon" href="/gtos/static/img/favicon.ico?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/gtos/static/img/favicon-32.png?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="/gtos/static/img/favicon-16.png?v=5">
@@ -84,9 +84,9 @@
   <p class="blog-back"><a href="/gtos/en/blog">← All posts</a></p>
 
   <header class="blog-article-head reveal">
-    <p class="blog-kicker"><time datetime="2026-10-30">30 октября 2026</time> · Команда GT/OS</p>
-    <h1>Когда рабочий стол перестаёт «тормозить на 2 МБ»</h1>
-    <p class="blog-deck">Параметры и панель больше не гоняют тяжёлый shell на каждый тик. Интерфейс снова дышит — особенно в QEMU.</p>
+    <p class="blog-kicker"><time datetime="2026-10-30">October 30, 2026</time> · Команда GT/OS</p>
+    <h1>When the Desktop Stops &#39;Stuttering on 2 MB&#39;</h1>
+    <p class="blog-deck">Settings and the panel no longer run heavy shell commands on every tick. The interface breathes again — especially in QEMU.</p>
     
     <ul class="blog-tags">
       
@@ -100,14 +100,14 @@
 
   
   <figure class="blog-article-cover reveal">
-    <img src="/gtos/static/img/blog-cover-wallpaper.jpg" alt="Когда рабочий стол перестаёт «тормозить на 2 МБ»">
+    <img src="/gtos/static/img/blog-cover-wallpaper.jpg" alt="When the Desktop Stops &#39;Stuttering on 2 MB&#39;">
   </figure>
   
 
   <div class="blog-article-body reveal">
-    <p>Жалоба была простая: открыл <strong>Параметры</strong> — и вся система встала, будто памяти на два мегабайта. Дело оказалось не в размере диска и не в «мало ОЗУ».</p>
-<p>Панель каждые полторы секунды запускала shell: батарея, Wi‑Fi через iw, а сеть ещё и <strong>ping на две секунды</strong>. Плюс Память/О системе тянули du по каталогам. В эмуляторе это выглядит как полный фриз.</p>
-<p>Теперь статус читается из /proc и /sys без лишних процессов, диск — одним быстрым df, Контрольный центр сначала показывает лёгкую сводку. Параметры по-прежнему подгружают раздел целиком, но без фонового «удушья» всей ОС.</p>
+    <p>The complaint was simple: open <strong>Settings</strong> — and the whole system freezes, as if it only had two megabytes of RAM. It turned out it wasn&#39;t about disk size or &#39;low RAM.&#39;</p>
+<p>The panel was launching a shell every 1.5 seconds: battery, Wi-Fi via iw, and the network even did a <strong>two-second ping</strong>. Plus, RAM/About System were running `du` on directories. In the emulator, this looks like a total freeze.</p>
+<p>Now status is read from /proc and /sys without extra processes, disk info comes from a quick `df`, and the Control Center starts with a light summary. Settings still loads sections entirely, but without the background &#39;suffocation&#39; of the whole OS.</p>
   </div>
 
   <footer class="blog-article-foot reveal">
