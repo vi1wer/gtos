@@ -129,8 +129,8 @@ def main() -> int:
 
         static_src = ROOT / "static"
         shutil.copytree(static_src, DIST / "static")
-        # Макеты /concept и /concept-download не публикуем
-        for name in ("css/download-concept.css", "css/home-concept.css"):
+        # Макет /concept-download пока не публикуем
+        for name in ("css/download-concept.css",):
             p = DIST / "static" / name
             if p.is_file():
                 p.unlink()

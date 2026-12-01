@@ -575,7 +575,7 @@ def archives() -> list[dict]:
 @app.route("/")
 def home():
     return render_template(
-        "index-new.html",
+        "home-concept.html",
         page="home",
         title=("GT/OS — official site" if getattr(g, "lang", "ru") == "en" else "GT/OS — официальный сайт"),
         release=current_release(),
