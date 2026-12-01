@@ -1,0 +1,215 @@
+{% extends "base.html" %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/download-concept.css') }}?v=3">
+{% endblock %}
+{% block content %}
+<div class="dl">
+  <header class="dl-head">
+    <h1>{{ 'Download GT/OS' if en else 'Скачать GT/OS' }}</h1>
+    <p>{{ 'Free ISO image for 64-bit PCs. Try it live from a USB stick, install when ready.' if en else 'Бесплатный ISO‑образ для 64‑битных ПК. Попробуйте с флешки без установки, ставьте, когда будете готовы.' }}</p>
+  </header>
+
+  <div class="dl-layout">
+    <div class="dl-main">
+
+      <section class="dl-card dl-get" data-get>
+        <div class="dl-get-row">
+          <img src="{{ url_for('static', filename='img/gtos-clover-256.png') }}" width="48" height="48" alt="">
+          <div class="dl-get-info">
+            <h2>GT/OS <span data-f="id">{{ iso.id }}</span> <span class="dl-tag" data-f="tag">{{ iso.tag }}</span></h2>
+            <p class="dl-meta">
+              <span data-f="name">{{ iso.name }}</span> ·
+              <span data-f="size">{{ iso.size_label }}</span> · x86_64 · BIOS + UEFI
+            </p>
+          </div>
+          <label class="dl-ver">
+            <span>{{ 'Version' if en else 'Версия' }}</span>
+            <select data-ver>
+              {% for r in releases %}
+              <option value="{{ r.id }}"
+                data-url="{{ r.download_url if r.ready else '' }}"
+                data-name="{{ r.name }}"
+                data-size="{{ r.size_label }}"
+                data-tag="{{ r.tag }}"
+                data-sha="{{ r.sha256 or '' }}"
+                data-sha-url="{{ r.sha256_url or '' }}"
+                data-summary="{{ r.summary }}"
+                {% if r.current %}selected{% endif %}>{{ r.id }}{% if r.current %} — {{ r.tag }}{% endif %}</option>
+              {% endfor %}
+            </select>
+          </label>
+        </div>
+
+        <p class="dl-summary" data-f="summary">{{ iso.summary }}</p>
+
+        <div class="dl-actions">
+          <a class="dl-btn dl-btn-primary" data-f="btn"
+             href="{% if iso.ready %}{{ iso.download_url }}{% else %}#{% endif %}"
+             {% if not iso.ready %}aria-disabled="true"{% endif %}>
+            {{ 'Download ISO' if en else 'Скачать ISO' }}
+          </a>
+          <a class="dl-btn" data-f="shabtn" href="{{ iso.sha256_url or '#' }}" {% if not iso.sha256_url %}hidden{% endif %}>.sha256</a>
+          <a class="dl-btn dl-btn-link" href="https://github.com/vi1wer/gtos/releases">{{ 'GitHub mirror' if en else 'Зеркало на GitHub' }} ↗</a>
+        </div>
+
+        <div class="dl-sha" data-f="shabox" {% if not iso.sha256 %}hidden{% endif %}>
+          <span>SHA256</span>
+          <code data-f="sha">{{ iso.sha256 }}</code>
+          <button type="button" data-copy data-ok="{{ 'Copied' if en else 'Скопировано' }}">{{ 'Copy' if en else 'Копировать' }}</button>
+        </div>
+      </section>
+
+      <section class="dl-card">
+        <div class="dl-card-head">
+          <h2>{{ 'How to install' if en else 'Как установить' }}</h2>
+          <div class="dl-seg" role="tablist" data-seg>
+            <button type="button" role="tab" class="is-on" data-m="ventoy">Ventoy</button>
+            <button type="button" role="tab" data-m="rufus">Rufus</button>
+            <button type="button" role="tab" data-m="vm">{{ 'Virtual machine' if en else 'Виртуалка' }}</button>
+          </div>
+        </div>
+
+        <ol class="dl-steps" data-mpanel="ventoy">
+          <li>{{ 'Install' if en else 'Установите' }} <a href="https://www.ventoy.net/">Ventoy</a> {{ 'on a USB stick of 2 GB or more (the stick is wiped once).' if en else 'на флешку от 2 ГБ (флешка один раз очищается).' }}</li>
+          <li>{{ 'Copy the ISO onto the stick like a normal file.' if en else 'Скопируйте ISO на флешку как обычный файл.' }}</li>
+          <li>{{ 'Reboot, open the Boot Menu and pick the stick, then GT/OS in the Ventoy menu.' if en else 'Перезагрузитесь, откройте Boot Menu, выберите флешку, затем GT/OS в меню Ventoy.' }}</li>
+          <li>{{ 'On the live desktop: Start → “Install GT/OS”, choose a disk, create a user.' if en else 'На живом столе: Пуск → «Установка GT/OS», выберите диск, создайте пользователя.' }}</li>
+        </ol>
+        <ol class="dl-steps" data-mpanel="rufus" hidden>
+          <li>{{ 'Open' if en else 'Откройте' }} <a href="https://rufus.ie/">Rufus</a> {{ 'or balenaEtcher, select the ISO and the USB stick.' if en else 'или balenaEtcher, выберите ISO и флешку.' }}</li>
+          <li>{{ 'In Rufus choose “DD Image” mode when asked, then Start.' if en else 'В Rufus на вопрос о режиме выберите «DD‑образ» и нажмите «Старт».' }}</li>
+          <li>{{ 'Reboot, open the Boot Menu and pick the stick.' if en else 'Перезагрузитесь, откройте Boot Menu и выберите флешку.' }}</li>
+          <li>{{ 'On the live desktop: Start → “Install GT/OS”, choose a disk, create a user.' if en else 'На живом столе: Пуск → «Установка GT/OS», выберите диск, создайте пользователя.' }}</li>
+        </ol>
+        <div data-mpanel="vm" hidden>
+          <ol class="dl-steps">
+            <li>{{ 'Create a VM in VirtualBox, VMware or QEMU: Linux 64-bit, 4 GB RAM, 16 GB disk.' if en else 'Создайте ВМ в VirtualBox, VMware или QEMU: Linux 64‑bit, 4 ГБ ОЗУ, диск 16 ГБ.' }}</li>
+            <li>{{ 'Attach the ISO as the optical drive and start the VM.' if en else 'Подключите ISO как оптический привод и запустите ВМ.' }}</li>
+          </ol>
+          <pre class="dl-code">qemu-system-x86_64 -m 4G -enable-kvm -cdrom GTOS-{{ iso.id }}-x86_64.iso</pre>
+        </div>
+
+        <p class="dl-warn">
+          <b>{{ 'Installing erases the selected disk.' if en else 'Установка стирает выбранный диск.' }}</b>
+          {{ 'The live session changes nothing — back up first.' if en else 'Живой сеанс ничего не меняет — сделайте копию заранее.' }}
+        </p>
+      </section>
+
+      <section class="dl-card" id="archive">
+        <h2>{{ 'Previous releases' if en else 'Предыдущие выпуски' }}</h2>
+        <table class="dl-table">
+          <thead>
+            <tr>
+              <th>{{ 'Version' if en else 'Версия' }}</th>
+              <th>{{ 'What’s inside' if en else 'Что внутри' }}</th>
+              <th class="dl-r">{{ 'Size' if en else 'Размер' }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for r in archives %}
+            <tr{% if loop.index > 5 %} class="dl-more" hidden{% endif %}>
+              <td class="dl-nowrap"><b>{{ r.id }}</b></td>
+              <td>{{ r.summary }}</td>
+              <td class="dl-r dl-nowrap">
+                {% if r.ready %}<a href="{{ r.download_url }}">{{ r.size_label }} ↓</a>
+                {% else %}<span class="dl-muted">{{ 'not built' if en else 'нет сборки' }}</span>{% endif %}
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        {% if archives|length > 5 %}
+        <button type="button" class="dl-btn dl-btn-link dl-show" data-show>
+          {{ 'Show all' if en else 'Показать все' }} ({{ archives|length }})
+        </button>
+        {% endif %}
+      </section>
+    </div>
+
+    <aside class="dl-side">
+      <section class="dl-card">
+        <h3>{{ 'Requirements' if en else 'Требования' }}</h3>
+        <dl class="dl-req">
+          <dt>{{ 'CPU' if en else 'Процессор' }}</dt><dd>x86_64</dd>
+          <dt>{{ 'Memory' if en else 'Память' }}</dt><dd>{{ '4 GB' if en else '4 ГБ' }}</dd>
+          <dt>{{ 'Disk' if en else 'Диск' }}</dt><dd>{{ '16 GB' if en else '16 ГБ' }}</dd>
+          <dt>{{ 'USB stick' if en else 'Флешка' }}</dt><dd>{{ '2 GB' if en else '2 ГБ' }}</dd>
+          <dt>{{ 'Firmware' if en else 'Прошивка' }}</dt><dd>BIOS / UEFI</dd>
+        </dl>
+      </section>
+
+      <section class="dl-card">
+        <h3>{{ 'Boot Menu key' if en else 'Клавиша Boot Menu' }}</h3>
+        <ul class="dl-keys">
+          {% for brand, key in [('Lenovo','F12'),('Dell','F12'),('HP','F9'),('ASUS','F8 / Esc'),('Acer','F12'),('MSI','F11'),('Gigabyte','F12'),('Huawei','F12')] %}
+          <li><span>{{ brand }}</span><kbd>{{ key }}</kbd></li>
+          {% endfor %}
+        </ul>
+        <p class="dl-muted dl-small">{{ 'Press repeatedly right after power-on.' if en else 'Нажимайте несколько раз сразу после включения.' }}</p>
+      </section>
+
+      <section class="dl-card">
+        <h3>{{ 'Need help?' if en else 'Нужна помощь?' }}</h3>
+        <ul class="dl-links">
+          <li><a href="{{ url_for('support') }}">{{ 'Support center' if en else 'Центр поддержки' }}</a></li>
+          <li><a href="{{ url_for('community') }}">{{ 'Ask the community' if en else 'Спросить в сообществе' }}</a></li>
+          <li><a href="{{ url_for('changelog') }}">{{ 'Changelog' if en else 'Список изменений' }}</a></li>
+          <li><a href="{{ url_for('developers') }}">{{ 'Sources and QEMU' if en else 'Исходники и QEMU' }}</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+</div>
+
+<script>
+(function () {
+  var card = document.querySelector("[data-get]");
+  if (card) {
+    var f = function (k) { return card.querySelector('[data-f="' + k + '"]'); };
+    var sel = card.querySelector("[data-ver]");
+    sel.addEventListener("change", function () {
+      var o = sel.options[sel.selectedIndex].dataset;
+      f("id").textContent = sel.value;
+      f("tag").textContent = o.tag;
+      f("name").textContent = o.name;
+      f("size").textContent = o.size;
+      f("summary").textContent = o.summary;
+      f("sha").textContent = o.sha;
+      f("shabox").hidden = !o.sha;
+      f("shabtn").hidden = !o.shaUrl;
+      f("shabtn").href = o.shaUrl || "#";
+      var btn = f("btn");
+      if (o.url) { btn.href = o.url; btn.removeAttribute("aria-disabled"); }
+      else { btn.href = "#"; btn.setAttribute("aria-disabled", "true"); }
+    });
+    var copy = card.querySelector("[data-copy]");
+    copy.addEventListener("click", function () {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(f("sha").textContent.trim()).then(function () {
+        var old = copy.textContent;
+        copy.textContent = copy.dataset.ok;
+        setTimeout(function () { copy.textContent = old; }, 1500);
+      });
+    });
+  }
+
+  var seg = document.querySelector("[data-seg]");
+  if (seg) {
+    seg.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        seg.querySelectorAll("button").forEach(function (x) { x.classList.toggle("is-on", x === b); });
+        document.querySelectorAll("[data-mpanel]").forEach(function (p) { p.hidden = p.dataset.mpanel !== b.dataset.m; });
+      });
+    });
+  }
+
+  var show = document.querySelector("[data-show]");
+  if (show) {
+    show.addEventListener("click", function () {
+      document.querySelectorAll(".dl-more").forEach(function (r) { r.hidden = false; });
+      show.remove();
+    });
+  }
+})();
+</script>
+{% endblock %}

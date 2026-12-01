@@ -21,6 +21,7 @@ from flask import (
     abort,
     flash,
     g,
+    has_app_context,
     jsonify,
     make_response,
     redirect,
@@ -307,6 +308,7 @@ RELEASES = [
         "tag": "Текущий",
         "current": True,
         "summary": "Новый Центр обновлений и переработанная страница приложения в Магазине.",
+        "summary_en": "New Update Center and a redesigned app page in the Store.",
         "filename": "GTOS-1.6.2-x86_64.iso",
     },
     {
@@ -315,6 +317,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Настройка панели задач, магазин с живой обложкой, раскладка и эмодзи.",
+        "summary_en": "Taskbar customization, Store with a live cover, keyboard layout and emoji.",
         "filename": "GTOS-1.6.1-x86_64.iso",
     },
     {
@@ -323,6 +326,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "UEFI+BIOS, HiDPI, онбординг, обновления, SHA256, сон с сетью, звук.",
+        "summary_en": "UEFI+BIOS, HiDPI, onboarding, updates, SHA256, sleep with network, sound.",
         "filename": "GTOS-1.6-x86_64.iso",
     },
     {
@@ -331,6 +335,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Ctrl+Alt+Delete, индикатор операций, бэкапы по расписанию, экономия заряда и тихие часы.",
+        "summary_en": "Ctrl+Alt+Delete, operations indicator, scheduled backups, battery saver and quiet hours.",
         "filename": "GTOS-1.5.6-x86_64.iso",
     },
     {
@@ -339,6 +344,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Wi‑Fi с памятью, буфер X11, D-Bus-уведомления, ассоциации файлов, CUPS, мультипользователи.",
+        "summary_en": "Wi‑Fi with memory, X11 clipboard, D-Bus notifications, file associations, CUPS, multiple users.",
         "filename": "GTOS-1.5.4-x86_64.iso",
     },
     {
@@ -347,6 +353,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Медиа, Bluetooth, бэкапы; UEFI/GPT, PNG‑снимки, ALSA, сон и обновление оболочки.",
+        "summary_en": "Media, Bluetooth, backups; UEFI/GPT, PNG screenshots, ALSA, sleep and shell updates.",
         "filename": "GTOS-1.5.3-x86_64.iso",
     },
     {
@@ -355,6 +362,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "GT Power Manager, обновлённая сеть в Параметрах, GT Archive Manager и GT Font Manager.",
+        "summary_en": "GT Power Manager, refreshed network in Settings, GT Archive Manager and GT Font Manager.",
         "filename": "GTOS-1.5.2-x86_64.iso",
     },
     {
@@ -363,6 +371,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "GT Control Center и Diagnostics, Update Engine с безопасным откатом, GT Security и GT Recovery.",
+        "summary_en": "GT Control Center and Diagnostics, Update Engine with safe rollback, GT Security and GT Recovery.",
         "filename": "GTOS-1.5.1-x86_64.iso",
     },
     {
@@ -371,6 +380,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Магазин с Telegram, Chrome, VLC и другими нужными приложениями; uptime в терминале и доработанная верхняя панель.",
+        "summary_en": "Store with Telegram, Chrome, VLC and other essentials; uptime in the terminal and a polished top bar.",
         "filename": "GTOS-1.5-x86_64.iso",
     },
     {
@@ -379,6 +389,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Пуск Deepin, блокнот с вкладками, шрифты сайта, проводник с избранным, графики в диспетчере и браузер с CSS и закладками.",
+        "summary_en": "Deepin-style Start, tabbed notepad, site fonts, file manager with favorites, charts in Task Manager and a browser with CSS and bookmarks.",
         "filename": "GTOS-1.4-x86_64.iso",
     },
     {
@@ -387,6 +398,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "GT Search, Snap Layouts, буфер 2.0, виртуальные столы, Центр обновлений, Storage и конфиденциальность.",
+        "summary_en": "GT Search, Snap Layouts, Clipboard 2.0, virtual desktops, Update Center, Storage and privacy.",
         "filename": "GTOS-1.3-x86_64.iso",
     },
     {
@@ -395,6 +407,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Двенадцать удобств как в Windows: панель задач, Alt+Tab, буфер Win+V, снимки, блокировка, ночной свет и горячие клавиши.",
+        "summary_en": "Twelve Windows-style comforts: taskbar, Alt+Tab, Win+V clipboard, screenshots, lock screen, night light and hotkeys.",
         "filename": "GTOS-1.2-x86_64.iso",
     },
     {
@@ -403,6 +416,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Повседневный стол: установщик на диск, проводник в стиле Windows, параметры, браузер по сети и постоянный том.",
+        "summary_en": "An everyday desktop: disk installer, Windows-style file manager, settings, a networked browser and a persistent volume.",
         "filename": "GTOS-1.1-x86_64.iso",
     },
     {
@@ -411,6 +425,7 @@ RELEASES = [
         "tag": "Архив",
         "current": False,
         "summary": "Первый публичный выпуск: Linux + Qt 6, Пуск, док, терминал, проводник и официальный ISO x86_64.",
+        "summary_en": "First public release: Linux + Qt 6, Start, dock, terminal, file manager and the official x86_64 ISO.",
         "filename": "GTOS-1.0-x86_64.iso",
     },
 ]
@@ -474,17 +489,19 @@ def localized_post(post: dict, lang: str | None = None) -> dict:
 CHANGELOG = load_changelog()
 
 
-def human_size(num: int) -> str:
+def human_size(num: int, en: bool = False) -> str:
     if num <= 0:
         return "—"
+    sep = "." if en else ","
+    gb_u, mb_u, kb_u = ("GB", "MB", "KB") if en else ("ГБ", "МБ", "КБ")
     mb = num / (1024 * 1024)
     if mb >= 1000:
         gb = num / (1024 * 1024 * 1024)
-        return f"{gb:.1f}".replace(".", ",") + " ГБ"
+        return f"{gb:.1f}".replace(".", sep) + f" {gb_u}"
     if mb >= 1:
-        return f"{mb:.1f}".replace(".", ",") + " МБ"
+        return f"{mb:.1f}".replace(".", sep) + f" {mb_u}"
     kb = num / 1024
-    return f"{kb:.0f} КБ"
+    return f"{kb:.0f} {kb_u}"
 
 
 def release_download_url(meta: dict, name: str | None = None) -> str:
@@ -496,6 +513,7 @@ def release_download_url(meta: dict, name: str | None = None) -> str:
 
 
 def release_info(meta: dict) -> dict:
+    en = has_app_context() and getattr(g, "lang", "ru") == "en"
     iso = OUT / meta["filename"]
     size = iso.stat().st_size if iso.is_file() else 0
     sha_path = Path(str(iso) + ".sha256")
@@ -512,11 +530,20 @@ def release_info(meta: dict) -> dict:
         size_label = "GitHub Releases"
         size_bytes_label = ""
     else:
-        size_label = human_size(size) if size else "собирается…"
-        size_bytes_label = f"{size:,} байт".replace(",", " ") if size else ""
+        size_label = human_size(size, en) if size else ("building…" if en else "собирается…")
+        size_bytes_label = (
+            (f"{size:,} bytes" if en else f"{size:,} байт".replace(",", " ")) if size else ""
+        )
     sha_name = sha_path.name if sha_path.is_file() else (meta["filename"] + ".sha256" if SITE_PUBLIC else "")
+    localized = {}
+    if en:
+        localized = {
+            "tag": "Current" if meta.get("current") else "Archive",
+            "summary": meta.get("summary_en") or meta["summary"],
+        }
     return {
         **meta,
+        **localized,
         "ready": ready,
         "bytes": size,
         "size_label": size_label,
@@ -554,6 +581,32 @@ def home():
         release=current_release(),
         iso=current_release(),
         releases=all_releases(),
+    )
+
+
+@app.route("/concept")
+def home_concept():
+    """Макет новой главной."""
+    return render_template(
+        "home-concept.html",
+        page="concept",
+        title=_title("GT/OS — new home concept", "GT/OS — концепт главной"),
+        release=current_release(),
+    )
+
+
+@app.route("/concept-download")
+def download_concept():
+    """Макет новой страницы «Скачать»."""
+    current = current_release()
+    return render_template(
+        "download-concept.html",
+        page="concept-download",
+        title=_title("Download GT/OS — concept", "Скачать GT/OS — концепт"),
+        release=current,
+        releases=all_releases(),
+        archives=archives(),
+        iso=current,
     )
 
 

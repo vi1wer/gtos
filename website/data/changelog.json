@@ -5,6 +5,9 @@
     "tag": "Текущий",
     "title": "Центр обновлений и страница приложения",
     "changes": [
+      "Сайт: макет новой главной страницы на /concept — живой «аврора»-фон, наклоняемый скриншот стола, бенто-карточки, шаги установки и орбита приложений (текущая главная не тронута)",
+      "Сайт: макет новой страницы «Скачать» на /concept-download — компактный: кнопка скачивания с выбором версии и SHA256 сразу под заголовком, короткая инструкция (Ventoy / Rufus / виртуалка), справа требования и клавиши Boot Menu, архив — таблицей",
+      "Скачать (EN): описания выпусков, метки «Current / Archive» и размеры файлов (MB / GB) теперь на английском",
       "Сайт и GitHub: превью при шаринге (Open Graph), sitemap/robots, Discussions, шаблоны issues — проще найти и обсудить GT/OS",
       "Описание репозитория на английском; убран топик opensource (лицензия оболочки — all rights reserved, чтобы не вводить в заблуждение)",
       "Язык сайта: русский или английский рендерится на сервере (Jinja), без JS-словарей; выбор по языку браузера и кнопкам RU/EN",
@@ -63,6 +66,9 @@
     "tag_en": "Current",
     "title_en": "Update Center and App Page",
     "changes_en": [
+      "Website: a new home page concept at /concept — animated aurora background, tilting desktop screenshot, bento cards, install steps and an app orbit (the current home page is unchanged)",
+      "Website: a compact Download page concept at /concept-download — download button with version picker and SHA256 right under the title, short install steps (Ventoy / Rufus / VM), requirements and Boot Menu keys in a sidebar, archive as a table",
+      "Download (EN): release descriptions, Current / Archive labels and file sizes (MB / GB) are now in English",
       "Website and GitHub: Open Graph previews, sitemap/robots, Discussions, issue templates — easier to find and discuss GT/OS",
       "Repository description in English; removed \"opensource\" topic (shell license is all rights reserved, to avoid confusion)",
       "Website language: Russian or English rendered on the server (Jinja), no JS dictionaries; choice based on browser language and RU/EN buttons",

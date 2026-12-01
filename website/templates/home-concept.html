@@ -1,0 +1,219 @@
+{% extends "base.html" %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home-concept.css') }}?v=4">
+{% endblock %}
+{% block content %}
+<div class="hc">
+
+  <section class="hc-hero">
+    <div class="hc-aurora" aria-hidden="true">
+      <span class="hc-blob hc-blob-a"></span>
+      <span class="hc-blob hc-blob-b"></span>
+      <span class="hc-blob hc-blob-c"></span>
+      <span class="hc-grid"></span>
+    </div>
+
+    <div class="hc-hero-copy">
+      <a class="hc-pill" href="{{ url_for('whats_new') }}">
+        <span class="hc-pill-dot"></span>
+        GT/OS {{ release.id }} · {{ 'what’s new' if en else 'что нового' }} →
+      </a>
+      {% if en %}
+      <h1 class="hc-title">Your desk.<br><span class="hc-title-glow">Your system.</span></h1>
+      <p class="hc-lead">A desktop OS built from scratch on Linux and Qt 6 — Start, dock, Store and Settings that feel like home, not like a theme on someone else’s distro.</p>
+      {% else %}
+      <h1 class="hc-title">Свой стол.<br><span class="hc-title-glow">Своя система.</span></h1>
+      <p class="hc-lead">Настольная ОС, собранная с нуля на Linux и Qt 6: Пуск, док, Магазин и Параметры, которые ощущаются как дом — а не как тема поверх чужого дистрибутива.</p>
+      {% endif %}
+      <div class="hc-cta">
+        <a class="hc-btn hc-btn-main" href="{{ url_for('download') }}">
+          {{ 'Download' if en else 'Скачать' }} {{ release.id }}
+          <small>ISO · x86_64 · BIOS + UEFI</small>
+        </a>
+        <a class="hc-btn hc-btn-ghost" href="#hc-tour">{{ 'Take the tour' if en else 'Смотреть тур' }} ↓</a>
+      </div>
+    </div>
+
+    <div class="hc-stage" data-tilt>
+      <div class="hc-screen">
+        <img
+          src="{{ url_for('static', filename='img/gtos-desktop-shot-2560.jpg') }}?v=home7"
+          width="2560" height="1414" decoding="async" fetchpriority="high"
+          alt="{{ 'GT/OS desktop' if en else 'Рабочий стол GT/OS' }} {{ release.id }}">
+        <span class="hc-screen-shine" aria-hidden="true"></span>
+      </div>
+      <div class="hc-float hc-float-a">
+        <img src="{{ url_for('static', filename='img/desk-icons/store.png') }}" width="34" height="34" alt="">
+        <div><b>{{ 'GT Store' if en else 'Магазин GT' }}</b><span>{{ 'Firefox installed' if en else 'Firefox установлен' }}</span></div>
+      </div>
+      <div class="hc-float hc-float-b">
+        <span class="hc-ring" aria-hidden="true"></span>
+        <div><b>{{ 'Up to date' if en else 'Всё актуально' }}</b><span>{{ 'Update Center' if en else 'Центр обновлений' }}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hc-strip" aria-label="{{ 'Key facts' if en else 'Коротко' }}">
+    <div><b>{{ release.id }}</b><span>{{ 'current release' if en else 'текущий выпуск' }}</span></div>
+    <div><b>12+</b><span>{{ 'built-in apps' if en else 'своих приложений' }}</span></div>
+    <div><b>BIOS · UEFI</b><span>{{ 'boots both' if en else 'грузится везде' }}</span></div>
+    <div><b>RU · EN</b><span>{{ 'follows your system' if en else 'по языку системы' }}</span></div>
+  </section>
+
+  <section class="hc-tour" id="hc-tour">
+    <header class="hc-head hc-in">
+      <p class="hc-kicker">{{ 'Inside' if en else 'Внутри' }}</p>
+      <h2>{{ 'Everything a day needs — in one calm desk.' if en else 'Всё, что нужно на день, — на одном спокойном столе.' }}</h2>
+    </header>
+
+    <div class="hc-bento">
+      <article class="hc-card hc-card-xl hc-in">
+        <div class="hc-card-copy">
+          <p class="hc-kicker">{{ 'Start & dock' if en else 'Пуск и док' }}</p>
+          <h3>{{ 'One green button. Everything else is a click away.' if en else 'Одна зелёная кнопка. Остальное — в один клик.' }}</h3>
+          <p>{{ 'Win opens Start, Win+S searches, Alt+Tab switches. Habits from Windows just work.' if en else 'Win открывает Пуск, Win+S ищет, Alt+Tab переключает. Привычки из Windows просто работают.' }}</p>
+        </div>
+        <div class="hc-dock" aria-hidden="true">
+          <span class="hc-dock-gt">GT</span>
+          {% for ico in ['files','browser','term','store','settings','music'] %}
+          <img src="{{ url_for('static', filename='img/desk-icons/' ~ ico ~ '.png') }}" width="40" height="40" alt="">
+          {% endfor %}
+        </div>
+      </article>
+
+      <article class="hc-card hc-in">
+        <img class="hc-card-ico" src="{{ url_for('static', filename='img/desk-icons/store.png') }}" width="48" height="48" alt="">
+        <h3>{{ 'GT Store' if en else 'Магазин GT' }}</h3>
+        <p>{{ 'Alpine packages, AppImage, Firefox, LibreOffice and Cursor — with real screenshots.' if en else 'Пакеты Alpine, AppImage, Firefox, LibreOffice и Cursor — с настоящими скриншотами.' }}</p>
+      </article>
+
+      <article class="hc-card hc-in">
+        <img class="hc-card-ico" src="{{ url_for('static', filename='img/desk-icons/files.png') }}" width="48" height="48" alt="">
+        <h3>{{ 'Files that open anything' if en else 'Проводник открывает всё' }}</h3>
+        <p>{{ 'Double-click .exe via Wine, AppImage, Office docs, media — no terminal needed.' if en else 'Двойной клик по .exe через Wine, AppImage, документам и медиа — без терминала.' }}</p>
+      </article>
+
+      <article class="hc-card hc-card-tall hc-in">
+        <img class="hc-card-ico" src="{{ url_for('static', filename='img/desk-icons/settings.png') }}" width="48" height="48" alt="">
+        <h3>{{ 'Settings in plain words' if en else 'Параметры простым языком' }}</h3>
+        <ul class="hc-list">
+          <li>{{ 'Wi‑Fi, Ethernet, VPN' if en else 'Wi‑Fi, Ethernet, VPN' }}</li>
+          <li>{{ 'Bluetooth & devices' if en else 'Bluetooth и устройства' }}</li>
+          <li>{{ 'Displays & printers' if en else 'Экраны и принтеры' }}</li>
+          <li>{{ 'Power, sleep, lid' if en else 'Питание, сон, крышка' }}</li>
+          <li>{{ 'Taskbar personalization' if en else 'Персонализация панели' }}</li>
+        </ul>
+      </article>
+
+      <article class="hc-card hc-in">
+        <img class="hc-card-ico" src="{{ url_for('static', filename='img/desk-icons/monitor.png') }}" width="48" height="48" alt="">
+        <h3>{{ 'Care built in' if en else 'Обслуживание из коробки' }}</h3>
+        <p>{{ 'Control Center, backups, Recovery points and updates with rollback.' if en else 'Контрольный центр, бэкапы, точки Recovery и обновления с откатом.' }}</p>
+      </article>
+
+      <article class="hc-card hc-card-wide hc-term-card hc-in">
+        <div class="hc-card-copy">
+          <h3>{{ 'A real system underneath' if en else 'Под столом — настоящая система' }}</h3>
+          <p>{{ 'Files persist, the network is real, the terminal answers honestly.' if en else 'Файлы сохраняются, сеть настоящая, терминал отвечает честно.' }}</p>
+        </div>
+        <pre class="hc-term" aria-hidden="true"><span class="hc-p">misha@gt-os</span>:~$ uname -sr
+Linux 6.x
+<span class="hc-p">misha@gt-os</span>:~$ gtos --version
+GT/OS {{ release.id }}
+<span class="hc-p">misha@gt-os</span>:~$ <i class="hc-caret"></i></pre>
+      </article>
+
+      <article class="hc-card hc-in">
+        <img class="hc-card-ico" src="{{ url_for('static', filename='img/desk-icons/globe.png') }}" width="48" height="48" alt="">
+        <h3>{{ 'Speaks your language' if en else 'Говорит на вашем языке' }}</h3>
+        <p>{{ 'Russian or English — picked from the system on first boot, switchable anytime.' if en else 'Русский или английский — по языку системы при первом запуске, переключается в любой момент.' }}</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="hc-steps">
+    <header class="hc-head hc-in">
+      <p class="hc-kicker">{{ 'Install' if en else 'Установка' }}</p>
+      <h2>{{ 'From USB stick to your desk in three steps.' if en else 'От флешки до стола — три шага.' }}</h2>
+    </header>
+    <ol class="hc-steps-list">
+      <li class="hc-in">
+        <span class="hc-step-n">01</span>
+        <h3>{{ 'Download' if en else 'Скачайте' }}</h3>
+        <p>{{ 'Grab the ISO and check its SHA256.' if en else 'Возьмите ISO и проверьте SHA256.' }}</p>
+      </li>
+      <li class="hc-in">
+        <span class="hc-step-n">02</span>
+        <h3>{{ 'Write' if en else 'Запишите' }}</h3>
+        <p>{{ 'Ventoy or Rufus in DD mode — any 2 GB stick.' if en else 'Ventoy или Rufus в режиме DD — любая флешка от 2 ГБ.' }}</p>
+      </li>
+      <li class="hc-in">
+        <span class="hc-step-n">03</span>
+        <h3>{{ 'Install' if en else 'Установите' }}</h3>
+        <p>{{ 'Boot, open “Install GT/OS”, pick a disk. Done.' if en else 'Загрузитесь, откройте «Установка GT/OS», выберите диск. Готово.' }}</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="hc-apps">
+    <div class="hc-orbit" aria-hidden="true">
+      <img class="hc-orbit-core" src="{{ url_for('static', filename='img/gtos-clover.png') }}" width="120" height="120" alt="">
+      {% for ico in ['files','browser','term','store','settings','mail','notes','cal','music','photos','weather','monitor'] %}
+      <img class="hc-orbit-ico" style="--i:{{ loop.index0 }}" src="{{ url_for('static', filename='img/desk-icons/' ~ ico ~ '.png') }}" width="44" height="44" alt="">
+      {% endfor %}
+    </div>
+    <div class="hc-apps-copy hc-in">
+      <p class="hc-kicker">{{ 'Apps' if en else 'Приложения' }}</p>
+      {% if en %}
+      <h2>Twelve apps on day one.<br>The Store for the rest.</h2>
+      <p>Files, browser, terminal, mail, notes, calendar, media, gallery, weather, task manager — designed together, so nothing looks borrowed.</p>
+      {% else %}
+      <h2>Двенадцать приложений с первого дня.<br>Остальное — в Магазине.</h2>
+      <p>Файлы, браузер, терминал, почта, заметки, календарь, медиа, галерея, погода, диспетчер задач — нарисованы вместе, поэтому ничего не выглядит чужим.</p>
+      {% endif %}
+      <a class="hc-link" href="{{ url_for('product') }}">{{ 'See the product' if en else 'Смотреть продукт' }} →</a>
+    </div>
+  </section>
+
+  <section class="hc-final">
+    <div class="hc-final-glow" aria-hidden="true"></div>
+    <img class="hc-final-mark" src="{{ url_for('static', filename='img/gtos-clover.png') }}" width="88" height="88" alt="">
+    <h2>{{ 'Ready to sit at your own desk?' if en else 'Готовы сесть за свой стол?' }}</h2>
+    <p>{{ 'Free ISO. Five minutes to install. No account needed.' if en else 'Бесплатный ISO. Пять минут на установку. Без аккаунта.' }}</p>
+    <div class="hc-cta hc-cta-center">
+      <a class="hc-btn hc-btn-main" href="{{ url_for('download') }}">{{ 'Download GT/OS' if en else 'Скачать GT/OS' }} {{ release.id }}</a>
+      <a class="hc-btn hc-btn-ghost" href="{{ url_for('community') }}">{{ 'Join the community' if en else 'В сообщество' }}</a>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  var items = document.querySelectorAll(".hc-in");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("is-on"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add("is-on"); });
+  }
+
+  var stage = document.querySelector("[data-tilt]");
+  if (!stage || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  stage.addEventListener("pointermove", function (e) {
+    var r = stage.getBoundingClientRect();
+    var x = (e.clientX - r.left) / r.width - 0.5;
+    var y = (e.clientY - r.top) / r.height - 0.5;
+    stage.style.setProperty("--rx", (-y * 8).toFixed(2) + "deg");
+    stage.style.setProperty("--ry", (x * 10).toFixed(2) + "deg");
+  });
+  stage.addEventListener("pointerleave", function () {
+    stage.style.setProperty("--rx", "6deg");
+    stage.style.setProperty("--ry", "0deg");
+  });
+})();
+</script>
+{% endblock %}
