@@ -102,6 +102,12 @@ sha256sum -c GTOS-1.6.2-x86_64.iso.sha256
 | Display | 1280×720 | 1920×1080 |
 | Firmware | BIOS or UEFI | UEFI |
 
+## Sharing (low effort)
+
+Ready-to-paste posts (RU/EN): [`docs/share-kit.md`](docs/share-kit.md).
+
+When you publish a **GitHub Release**, an Action opens an **Announcements** Discussion automatically — no manual changelog post needed.
+
 ## Build from source
 
 ```bash

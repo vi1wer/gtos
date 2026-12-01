@@ -5,6 +5,8 @@
     "tag": "Текущий",
     "title": "Центр обновлений и страница приложения",
     "changes": [
+      "Сайт: на главной блок «Рассказать другу» — копирует короткий текст или ссылку в один клик",
+      "Репозиторий: при публикации Release GitHub Action сам открывает Discussion в Announcements; готовые тексты для постов — в docs/share-kit.md",
       "Сайт: карточки при шаринге и поисковики больше не ведут на localhost — правильные Open Graph, canonical и hreflang RU/EN",
       "Сайт: полный sitemap на русском и английском; на главной — разметка SoftwareApplication для поиска",
       "Сообщество на публичном сайте: новые темы открываются в GitHub Discussions (статический архив на месте)",
@@ -69,6 +71,8 @@
     "tag_en": "Current",
     "title_en": "Update Center and App Page",
     "changes_en": [
+      "Website: “Tell a friend” on the home page — copies a short blurb or the link in one click",
+      "Repo: publishing a Release opens an Announcements Discussion via GitHub Action; ready-to-paste posts live in docs/share-kit.md",
       "Website: share cards and search no longer point at localhost — correct Open Graph, canonical and RU/EN hreflang",
       "Website: full Russian+English sitemap; SoftwareApplication markup on the home page for search",
       "Community on the public site: new threads open in GitHub Discussions (static archive stays on the page)",

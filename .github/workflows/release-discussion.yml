@@ -1,0 +1,122 @@
+# При публикации Release открывает Discussion в Announcements.
+# Тебе не нужно писать пост вручную — только отвечать, если кто-то спросит.
+name: Release → Discussion
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to announce (default: latest release)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  discussions: write
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Announcements discussion
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const name = context.repo.repo;
+
+            let release = context.payload.release;
+            if (!release) {
+              const tag = '${{ inputs.tag }}'.trim();
+              if (tag) {
+                const { data } = await github.rest.repos.getReleaseByTag({ owner, repo: name, tag });
+                release = data;
+              } else {
+                const { data } = await github.rest.repos.getLatestRelease({ owner, repo: name });
+                release = data;
+              }
+            }
+
+            const tag = release.tag_name || release.name || "latest";
+            const ver = tag.replace(/^v/, "");
+            const htmlUrl = release.html_url;
+            const site = "https://vi1wer.github.io/gtos/";
+            const iso = release.html_url;
+            const notes = (release.body || "").trim();
+            const notesBlock = notes
+              ? `\n\n### Notes\n\n${notes.slice(0, 3500)}`
+              : "";
+
+            const title = `GT/OS ${ver} is out`;
+            const body = [
+              `**GT/OS ${ver}** is available.`,
+              ``,
+              `- Website: ${site}`,
+              `- Release / ISO: ${htmlUrl}`,
+              `- English site: ${site}en/`,
+              ``,
+              `Bootable ISO · BIOS + UEFI · x86_64.`,
+              `Try live from USB (Ventoy / Rufus) or in QEMU (\`python run.py\`).`,
+              notesBlock,
+              ``,
+              `---`,
+              `Questions → this thread or [Q&A](https://github.com/${owner}/${name}/discussions/categories/q-a).`,
+              `Show your desktop → [Show and tell](https://github.com/${owner}/${name}/discussions/categories/show-and-tell).`,
+            ].join("\n");
+
+            const repoQuery = `
+              query($owner: String!, $name: String!) {
+                repository(owner: $owner, name: $name) {
+                  id
+                  discussionCategories(first: 20) {
+                    nodes { id name slug }
+                  }
+                }
+              }`;
+            const repoData = await github.graphql(repoQuery, { owner, name });
+            const repo = repoData.repository;
+            const category =
+              repo.discussionCategories.nodes.find((c) => c.slug === "announcements") ||
+              repo.discussionCategories.nodes.find((c) => c.name === "Announcements");
+            if (!category) {
+              throw new Error("Announcements category not found");
+            }
+
+            // Не плодим дубликаты, если Action перезапустили
+            const existing = await github.graphql(
+              `query($owner: String!, $name: String!, $q: String!) {
+                repository(owner: $owner, name: $name) {
+                  discussions(first: 10, orderBy: { field: CREATED_AT, direction: DESC }) {
+                    nodes { title url }
+                  }
+                }
+              }`,
+              { owner, name, q: title }
+            );
+            const dup = existing.repository.discussions.nodes.find((d) => d.title === title);
+            if (dup) {
+              core.info(`Already announced: ${dup.url}`);
+              return;
+            }
+
+            const created = await github.graphql(
+              `mutation($repoId: ID!, $categoryId: ID!, $title: String!, $body: String!) {
+                createDiscussion(input: {
+                  repositoryId: $repoId,
+                  categoryId: $categoryId,
+                  title: $title,
+                  body: $body
+                }) {
+                  discussion { url }
+                }
+              }`,
+              {
+                repoId: repo.id,
+                categoryId: category.id,
+                title,
+                body,
+              }
+            );
+            core.info(`Discussion: ${created.createDiscussion.discussion.url}`);

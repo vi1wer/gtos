@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block head %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/home-concept.css') }}?v=4">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home-concept.css') }}?v=5">
 {% endblock %}
 {% block jsonld %}
 <script type="application/ld+json">
@@ -220,6 +220,19 @@ GT/OS {{ release.id }}
       <a class="hc-btn hc-btn-ghost" href="{{ GH_REPO }}">{{ 'Star on GitHub' if en else 'Звезда на GitHub' }} ★</a>
       <a class="hc-btn hc-btn-ghost" href="{{ GH_DISCUSSIONS }}">{{ 'Discussions' if en else 'Discussions' }}</a>
     </div>
+
+    <div class="hc-share" data-share>
+      <p class="hc-kicker">{{ 'Tell a friend' if en else 'Рассказать другу' }}</p>
+      {% if en %}
+      <p class="hc-share-text" data-share-text>GT/OS — a desktop OS with its own Start, dock and Store. Free ISO: https://vi1wer.github.io/gtos/en/</p>
+      {% else %}
+      <p class="hc-share-text" data-share-text>GT/OS — своя настольная ОС: Пуск, док, Магазин. Бесплатный ISO: https://vi1wer.github.io/gtos/</p>
+      {% endif %}
+      <div class="hc-share-actions">
+        <button type="button" class="hc-btn hc-btn-ghost" data-share-copy data-ok="{{ 'Copied' if en else 'Скопировано' }}">{{ 'Copy text' if en else 'Скопировать текст' }}</button>
+        <button type="button" class="hc-btn hc-btn-ghost" data-share-link data-url="{{ abs_public_url('/', lang) }}" data-ok="{{ 'Copied' if en else 'Скопировано' }}">{{ 'Copy link' if en else 'Скопировать ссылку' }}</button>
+      </div>
+    </div>
   </section>
 </div>
 
@@ -250,6 +263,28 @@ GT/OS {{ release.id }}
     stage.style.setProperty("--rx", "6deg");
     stage.style.setProperty("--ry", "0deg");
   });
+
+  var share = document.querySelector("[data-share]");
+  if (share && navigator.clipboard) {
+    var flash = function (btn) {
+      var old = btn.textContent;
+      btn.textContent = btn.dataset.ok;
+      setTimeout(function () { btn.textContent = old; }, 1400);
+    };
+    var copyBtn = share.querySelector("[data-share-copy]");
+    var linkBtn = share.querySelector("[data-share-link]");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        var t = share.querySelector("[data-share-text]");
+        navigator.clipboard.writeText((t && t.textContent || "").trim()).then(function () { flash(copyBtn); });
+      });
+    }
+    if (linkBtn) {
+      linkBtn.addEventListener("click", function () {
+        navigator.clipboard.writeText(linkBtn.dataset.url || "").then(function () { flash(linkBtn); });
+      });
+    }
+  }
 })();
 </script>
 {% endblock %}
