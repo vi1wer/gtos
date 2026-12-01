@@ -1,4 +1,19 @@
 {% extends "base.html" %}
+{% block jsonld %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ post.title|tojson }},
+  "description": {{ (post.excerpt or '')|tojson }},
+  "datePublished": {{ post.date|tojson }},
+  "author": {"@type": "Person", "name": {{ (post.author or 'Glukhov Mikhail')|tojson }}},
+  "image": {{ (og_image if og_image is defined else og_image_default)|tojson }},
+  "mainEntityOfPage": {{ canonical_url|tojson }},
+  "inLanguage": {{ lang|tojson }}
+}
+</script>
+{% endblock %}
 {% block content %}
 <article class="blog-page blog-article">
   <p class="blog-back"><a href="{{ url_for('blog') }}">{{ '← All posts' if en else '← Все посты' }}</a></p>

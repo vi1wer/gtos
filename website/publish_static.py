@@ -10,7 +10,9 @@ import os
 import re
 import shutil
 import sys
+from datetime import date
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "site-dist"
@@ -20,6 +22,8 @@ os.environ.setdefault("GTOS_SITE_PUBLIC", "1")
 os.environ.pop("GTOS_SITE_PREFIX", None)
 
 PAGES_PREFIX = "/gtos"
+PAGES_ORIGIN = "https://vi1wer.github.io"
+PAGES_BASE = f"{PAGES_ORIGIN}{PAGES_PREFIX}"
 
 # Импорт после env — app читает флаги при загрузке
 sys.path.insert(0, str(ROOT))
@@ -54,12 +58,20 @@ def apply_pages_prefix(html: str) -> str:
             parts.append(chunk)
         return f'{attr}{", ".join(parts)}{quote}'
 
-    return re.sub(
+    html = re.sub(
         r'(srcset=["\'])([^"\']*)(["\'])',
         _srcset,
         html,
         flags=re.IGNORECASE,
     )
+    # Страховка: test_client мог оставить localhost в OG/canonical
+    html = re.sub(
+        r"https?://(?:127\.0\.0\.1|localhost)(?::\d+)?",
+        PAGES_BASE,
+        html,
+        flags=re.IGNORECASE,
+    )
+    return html
 
 
 def write_page(url_path: str, html: str) -> None:
@@ -95,6 +107,53 @@ def collect_routes() -> list[str]:
         if slug:
             routes.append(f"/blog/{slug}")
     return routes
+
+
+def public_loc(route: str, lang: str) -> str:
+    if route == "/":
+        path = "/en/" if lang == "en" else "/"
+    else:
+        path = f"/en{route}/" if lang == "en" else f"{route}/"
+    return PAGES_BASE + ("" if path == "/" else path)
+
+
+def write_sitemap(routes: list[str]) -> None:
+    today = date.today().isoformat()
+    # Не дублируем /changes рядом с /changelog
+    skip = {"/changes"}
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
+        '        xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    ]
+    for route in routes:
+        if route in skip:
+            continue
+        ru = public_loc(route, "ru")
+        en = public_loc(route, "en")
+        priority = "1.0" if route == "/" else ("0.9" if route in ("/download", "/product") else "0.7")
+        if route.startswith("/blog/") and route != "/blog":
+            priority = "0.6"
+        for loc in (ru, en):
+            lines.append("  <url>")
+            lines.append(f"    <loc>{escape(loc)}</loc>")
+            lines.append(f"    <lastmod>{today}</lastmod>")
+            lines.append(f"    <priority>{priority}</priority>")
+            lines.append(
+                f'    <xhtml:link rel="alternate" hreflang="ru" href="{escape(ru)}"/>'
+            )
+            lines.append(
+                f'    <xhtml:link rel="alternate" hreflang="en" href="{escape(en)}"/>'
+            )
+            lines.append(
+                f'    <xhtml:link rel="alternate" hreflang="x-default" href="{escape(ru)}"/>'
+            )
+            lines.append("  </url>")
+    lines.append("</urlset>")
+    text = "\n".join(lines) + "\n"
+    (DIST / "sitemap.xml").write_text(text, encoding="utf-8", newline="\n")
+    (ROOT / "static" / "sitemap.xml").write_text(text, encoding="utf-8", newline="\n")
+    print(f"  sitemap.xml ({len(routes) - len(skip)} routes × 2 langs)")
 
 
 def main() -> int:
@@ -143,6 +202,8 @@ def main() -> int:
             (DIST / "api" / "store" / "catalog.json").write_bytes(api.data)
             print("  api/store/catalog.json")
 
+        write_sitemap(routes)
+
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     home = (DIST / "index.html").read_text(encoding="utf-8")
     if home.startswith("\ufeff"):
@@ -155,11 +216,10 @@ def main() -> int:
         shutil.copy2(ico, DIST / "favicon.ico")
         print("  favicon.ico (root)")
 
-    for name in ("robots.txt", "sitemap.xml"):
-        src = ROOT / "static" / name
-        if src.is_file():
-            shutil.copy2(src, DIST / name)
-            print(f"  {name} (root)")
+    robots = ROOT / "static" / "robots.txt"
+    if robots.is_file():
+        shutil.copy2(robots, DIST / "robots.txt")
+        print("  robots.txt (root)")
 
     print("OK", DIST)
     return 0

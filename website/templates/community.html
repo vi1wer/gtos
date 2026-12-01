@@ -5,11 +5,20 @@
     <div class="comm-top-inner">
       <p class="comm-eyebrow reveal">{{ 'GT/OS Community' if en else 'Сообщество GT/OS' }}</p>
       <h1 class="reveal">{{ 'Start threads — everyone can see the replies' if en else 'Пишите темы — ответы видят все' }}</h1>
+      {% if SITE_PUBLIC %}
+      <p class="comm-lead reveal">{{ 'Live talk happens on GitHub Discussions. Below is a read-only archive from earlier site threads.' if en else 'Живое общение — в GitHub Discussions. Ниже — архив тем с сайта (только чтение).' }}</p>
+      <div class="comm-top-actions reveal">
+        <a class="btn btn-primary" href="{{ GH_DISCUSSIONS }}">{{ 'Open Discussions' if en else 'Открыть Discussions' }} ↗</a>
+        <a class="btn btn-quiet" href="#board">{{ 'Browse archive' if en else 'Смотреть архив' }}</a>
+      </div>
+      {% else %}
       <p class="comm-lead reveal">{{ 'Posts are stored in a shared database. Anyone can open a thread and reply.' if en else 'Сообщения сохраняются в общей базе. Любой может открыть тему и ответить.' }}</p>
       <div class="comm-top-actions reveal">
         <a class="btn btn-primary" href="#new">{{ 'New thread' if en else 'Новая тема' }}</a>
         <a class="btn btn-quiet" href="#board">{{ 'To discussions' if en else 'К обсуждениям' }}</a>
+        <a class="btn btn-quiet" href="{{ GH_DISCUSSIONS }}">GitHub Discussions ↗</a>
       </div>
+      {% endif %}
     </div>
   </header>
 
@@ -50,6 +59,13 @@
     </section>
 
     <aside class="comm-side">
+      {% if SITE_PUBLIC %}
+      <div class="comm-side-block reveal" id="new">
+        <h3>{{ 'Ask or share' if en else 'Спросить или поделиться' }}</h3>
+        <p>{{ 'The public site is static — new threads open on GitHub, where everyone can reply.' if en else 'Публичный сайт статический — новые темы открываются на GitHub, там же отвечают.' }}</p>
+        <p style="margin-top:14px"><a class="btn btn-primary btn-block" href="{{ GH_DISCUSSIONS }}">GitHub Discussions ↗</a></p>
+      </div>
+      {% else %}
       <div class="comm-side-block reveal" id="new">
         <h3>{{ 'New thread' if en else 'Новая тема' }}</h3>
         <form class="comm-form" method="post" action="{{ url_for('community') }}">
@@ -66,6 +82,7 @@
           <button class="btn btn-primary btn-block" type="submit">{{ 'Publish' if en else 'Опубликовать' }}</button>
         </form>
       </div>
+      {% endif %}
       <div class="comm-side-block reveal">
         <h3>{{ 'In focus now' if en else 'Сейчас в фокусе' }}</h3>
         <ul class="comm-focus">

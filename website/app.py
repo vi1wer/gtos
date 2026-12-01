@@ -14,7 +14,14 @@ import json
 # Публичный сайт (GitHub Pages): ISO с Releases, префикс /gtos
 SITE_PUBLIC = os.environ.get("GTOS_SITE_PUBLIC", "").strip() in ("1", "true", "yes")
 SITE_PREFIX = (os.environ.get("GTOS_SITE_PREFIX") or ("/gtos" if SITE_PUBLIC else "")).rstrip("/")
+# Абсолютные URL для OG/canonical всегда на прод (даже когда url_for без префикса при freeze)
+SITE_PUBLIC_ORIGIN = (
+    os.environ.get("GTOS_SITE_ORIGIN") or "https://vi1wer.github.io"
+).rstrip("/")
+SITE_PUBLIC_BASE = f"{SITE_PUBLIC_ORIGIN}/gtos"
 GH_RELEASE_DL = "https://github.com/vi1wer/gtos/releases/download"
+GH_DISCUSSIONS = "https://github.com/vi1wer/gtos/discussions"
+GH_REPO = "https://github.com/vi1wer/gtos"
 
 from flask import (
     Flask,
@@ -223,8 +230,47 @@ def _title(en: str, ru: str) -> str:
 
 app.jinja_env.globals["avatar_letter"] = avatar_letter
 app.jinja_env.globals["format_when"] = format_when
-app.jinja_env.globals["render_blog_body"] = render_blog_body
 app.jinja_env.globals["SITE_PUBLIC"] = SITE_PUBLIC
+app.jinja_env.globals["SITE_PUBLIC_BASE"] = SITE_PUBLIC_BASE
+app.jinja_env.globals["GH_DISCUSSIONS"] = GH_DISCUSSIONS
+app.jinja_env.globals["GH_REPO"] = GH_REPO
+
+
+def public_path_for(path: str | None = None, lang: str | None = None) -> str:
+    """Путь на публичном сайте: / , /product/ , /en/ , /en/blog/foo/"""
+    path = path if path is not None else (request.path if has_app_context() and request else "/")
+    if not path.startswith("/"):
+        path = "/" + path
+    if path != "/" and path.endswith("/"):
+        path = path.rstrip("/") or "/"
+    lang = lang or (getattr(g, "lang", "ru") if has_app_context() else "ru")
+    if lang == "en":
+        return "/en/" if path == "/" else f"/en{path}/"
+    return "/" if path == "/" else f"{path}/"
+
+
+def abs_public_url(path: str | None = None, lang: str | None = None) -> str:
+    """Абсолютный URL страницы (для OG/canonical)."""
+    rel = public_path_for(path, lang)
+    if SITE_PUBLIC:
+        return SITE_PUBLIC_BASE + ("/" if rel == "/" else rel)
+    if has_app_context() and request:
+        return request.url_root.rstrip("/") + ("/" if rel == "/" else rel)
+    return rel
+
+
+def abs_static_url(filename: str) -> str:
+    if SITE_PUBLIC:
+        return f"{SITE_PUBLIC_BASE}/static/{filename.lstrip('/')}"
+    if has_app_context() and request:
+        return flask_url_for("static", filename=filename, _external=True)
+    return f"/static/{filename.lstrip('/')}"
+
+
+app.jinja_env.globals["render_blog_body"] = render_blog_body
+app.jinja_env.globals["abs_public_url"] = abs_public_url
+app.jinja_env.globals["abs_static_url"] = abs_static_url
+app.jinja_env.globals["public_path_for"] = public_path_for
 
 
 def detect_lang() -> str:
@@ -277,10 +323,15 @@ def _inject_lang():
             return "/en/"
         return "/en" + path
 
+    path = request.path if request else "/"
     return {
         "lang": lang,
         "en": lang == "en",
         "url_for": template_url_for,
+        "canonical_url": abs_public_url(path, lang),
+        "hreflang_ru": abs_public_url(path, "ru"),
+        "hreflang_en": abs_public_url(path, "en"),
+        "og_image_default": abs_static_url("img/gtos-promo-1.6.2.jpg"),
         "meta_description_default": (
             "GT/OS — a desktop OS of your own: Start, dock, Store and Settings on Linux · Alpine · Qt 6. Download the ISO (BIOS + UEFI)."
             if lang == "en"
@@ -680,12 +731,16 @@ def blog_post(slug: str):
     if not post:
         abort(404)
     post = localized_post(post)
+    cover = post.get("cover") or "img/gtos-promo-1.6.2.jpg"
     return render_template(
         "blog_post.html",
         page="blog",
         title=_title(f"{post['title']} — GT/OS Blog", f"{post['title']} — блог GT/OS"),
         release=current_release(),
         post=post,
+        meta_description=post.get("excerpt") or None,
+        og_image=abs_static_url(cover),
+        og_type="article",
     )
 
 

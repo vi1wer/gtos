@@ -4,22 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% set meta_desc = meta_description if meta_description is defined and meta_description else meta_description_default %}
+  {% set share_image = og_image if og_image is defined and og_image else og_image_default %}
+  {% set share_type = og_type if og_type is defined and og_type else 'website' %}
   <meta name="description" content="{{ meta_desc }}">
   <meta name="theme-color" content="#061018">
   <meta property="og:site_name" content="GT/OS">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{{ share_type }}">
   <meta property="og:locale" content="{{ 'en_US' if en else 'ru_RU' }}">
   <meta property="og:locale:alternate" content="{{ 'ru_RU' if en else 'en_US' }}">
   <meta property="og:title" content="{{ title }}">
   <meta property="og:description" content="{{ meta_desc }}">
-  <meta property="og:url" content="{{ request.url if request is defined else 'https://vi1wer.github.io/gtos/' }}">
-  <meta property="og:image" content="{{ url_for('static', filename='img/gtos-promo-1.6.2.jpg', _external=True) if request is defined else 'https://vi1wer.github.io/gtos/static/img/gtos-promo-1.6.2.jpg' }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:image" content="{{ share_image }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ title }}">
   <meta name="twitter:description" content="{{ meta_desc }}">
-  <meta name="twitter:image" content="{{ url_for('static', filename='img/gtos-promo-1.6.2.jpg', _external=True) if request is defined else 'https://vi1wer.github.io/gtos/static/img/gtos-promo-1.6.2.jpg' }}">
-  <link rel="canonical" href="{{ canonical_url if canonical_url is defined else (request.url if request is defined else 'https://vi1wer.github.io/gtos/') }}">
+  <meta name="twitter:image" content="{{ share_image }}">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="alternate" hreflang="ru" href="{{ hreflang_ru }}">
+  <link rel="alternate" hreflang="en" href="{{ hreflang_en }}">
+  <link rel="alternate" hreflang="x-default" href="{{ hreflang_ru }}">
   <title>{{ title }}</title>
+  {% block jsonld %}{% endblock %}
   <link rel="icon" href="{{ url_for('static', filename='img/favicon.ico') }}?v=5" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='img/favicon-32.png') }}?v=5">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='img/favicon-16.png') }}?v=5">

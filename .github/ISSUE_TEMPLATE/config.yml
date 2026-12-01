@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GT/OS website / Сайт
+    url: https://vi1wer.github.io/gtos/
+    about: Download the ISO, read the blog, try the live desktop story.
+  - name: Discussions / Обсуждения
+    url: https://github.com/vi1wer/gtos/discussions
+    about: Questions, ideas, and show-and-tell — prefer Discussions over issues.
+  - name: Download ISO
+    url: https://github.com/vi1wer/gtos/releases/latest
+    about: Latest bootable image (BIOS + UEFI).

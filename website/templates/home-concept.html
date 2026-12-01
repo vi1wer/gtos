@@ -2,6 +2,41 @@
 {% block head %}
 <link rel="stylesheet" href="{{ url_for('static', filename='css/home-concept.css') }}?v=4">
 {% endblock %}
+{% block jsonld %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "GT/OS",
+      "url": "{{ abs_public_url('/', lang) }}",
+      "inLanguage": ["ru", "en"],
+      "description": {{ meta_description_default|tojson }}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "GT/OS",
+      "applicationCategory": "OperatingSystem",
+      "operatingSystem": "Linux",
+      "softwareVersion": "{{ release.id }}",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "url": "{{ abs_public_url('/download', lang) }}",
+      "downloadUrl": "https://github.com/vi1wer/gtos/releases/latest",
+      "image": "{{ abs_static_url('img/gtos-desktop-shot-2560.jpg') }}",
+      "author": {
+        "@type": "Person",
+        "name": "Glukhov Mikhail"
+      }
+    }
+  ]
+}
+</script>
+{% endblock %}
 {% block content %}
 <div class="hc">
 
@@ -182,7 +217,8 @@ GT/OS {{ release.id }}
     <p>{{ 'Free ISO. Five minutes to install. No account needed.' if en else 'Бесплатный ISO. Пять минут на установку. Без аккаунта.' }}</p>
     <div class="hc-cta hc-cta-center">
       <a class="hc-btn hc-btn-main" href="{{ url_for('download') }}">{{ 'Download GT/OS' if en else 'Скачать GT/OS' }} {{ release.id }}</a>
-      <a class="hc-btn hc-btn-ghost" href="{{ url_for('community') }}">{{ 'Join the community' if en else 'В сообщество' }}</a>
+      <a class="hc-btn hc-btn-ghost" href="{{ GH_REPO }}">{{ 'Star on GitHub' if en else 'Звезда на GitHub' }} ★</a>
+      <a class="hc-btn hc-btn-ghost" href="{{ GH_DISCUSSIONS }}">{{ 'Discussions' if en else 'Discussions' }}</a>
     </div>
   </section>
 </div>

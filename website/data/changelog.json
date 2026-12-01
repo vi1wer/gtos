@@ -5,6 +5,9 @@
     "tag": "Текущий",
     "title": "Центр обновлений и страница приложения",
     "changes": [
+      "Сайт: карточки при шаринге и поисковики больше не ведут на localhost — правильные Open Graph, canonical и hreflang RU/EN",
+      "Сайт: полный sitemap на русском и английском; на главной — разметка SoftwareApplication для поиска",
+      "Сообщество на публичном сайте: новые темы открываются в GitHub Discussions (статический архив на месте)",
       "Сайт: новая главная на / — живой «аврора»-фон, наклоняемый скриншот стола, бенто-карточки, шаги установки и орбита приложений (прежняя главная — /legacy-home)",
       "Сайт: макет новой страницы «Скачать» на /concept-download — компактный: кнопка скачивания с выбором версии и SHA256 сразу под заголовком, короткая инструкция (Ventoy / Rufus / виртуалка), справа требования и клавиши Boot Menu, архив — таблицей",
       "Скачать (EN): описания выпусков, метки «Current / Archive» и размеры файлов (MB / GB) теперь на английском",
@@ -66,6 +69,9 @@
     "tag_en": "Current",
     "title_en": "Update Center and App Page",
     "changes_en": [
+      "Website: share cards and search no longer point at localhost — correct Open Graph, canonical and RU/EN hreflang",
+      "Website: full Russian+English sitemap; SoftwareApplication markup on the home page for search",
+      "Community on the public site: new threads open in GitHub Discussions (static archive stays on the page)",
       "Website: new home page at / — animated aurora background, tilting desktop screenshot, bento cards, install steps and an app orbit (previous home at /legacy-home)",
       "Website: a compact Download page concept at /concept-download — download button with version picker and SHA256 right under the title, short install steps (Ventoy / Rufus / VM), requirements and Boot Menu keys in a sidebar, archive as a table",
       "Download (EN): release descriptions, Current / Archive labels and file sizes (MB / GB) are now in English",
